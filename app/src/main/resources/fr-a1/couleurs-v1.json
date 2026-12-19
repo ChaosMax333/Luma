@@ -1,0 +1,842 @@
+[
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "rouge",
+   "german": "rot"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist rot.",
+    "target": "Le mur est rouge."
+   },
+   {
+    "source": "Ich streiche die Bank rot.",
+    "target": "Je peins le banc en rouge."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "bleu",
+   "german": "blau"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist blau.",
+    "target": "Le mur est bleu."
+   },
+   {
+    "source": "Ich streiche die Bank blau.",
+    "target": "Je peins le banc en bleu."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "jaune",
+   "german": "gelb"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist gelb.",
+    "target": "Le mur est jaune."
+   },
+   {
+    "source": "Ich streiche die Bank gelb.",
+    "target": "Je peins le banc en jaune."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "vert",
+   "german": "grün"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist grün.",
+    "target": "Le mur est vert."
+   },
+   {
+    "source": "Ich streiche die Bank grün.",
+    "target": "Je peins le banc en vert."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "noir",
+   "german": "schwarz"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist schwarz.",
+    "target": "Le mur est noir."
+   },
+   {
+    "source": "Ich streiche die Bank schwarz.",
+    "target": "Je peins le banc en noir."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "blanc",
+   "german": "weiß"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist weiß.",
+    "target": "Le mur est blanc."
+   },
+   {
+    "source": "Ich streiche die Bank weiß.",
+    "target": "Je peins le banc en blanc."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "gris",
+   "german": "grau"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist grau.",
+    "target": "Le mur est gris."
+   },
+   {
+    "source": "Ich streiche die Bank grau.",
+    "target": "Je peins le banc en gris."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "rose",
+   "german": "rosa"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist rosa.",
+    "target": "Le mur est rose."
+   },
+   {
+    "source": "Ich streiche die Bank rosa.",
+    "target": "Je peins le banc en rose."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "violet",
+   "german": "violett"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist violett.",
+    "target": "Le mur est violet."
+   },
+   {
+    "source": "Ich streiche die Bank violett.",
+    "target": "Je peins le banc en violet."
+   }
+  ]
+ },
+ {
+  "part": "Farbe",
+  "band": 1,
+  "entry": {
+   "term": "marron",
+   "german": "braun"
+  },
+  "examples": [
+   {
+    "source": "Die Wand ist braun.",
+    "target": "Le mur est marron."
+   },
+   {
+    "source": "Ich streiche die Bank braun.",
+    "target": "Je peins le banc en marron."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "clair",
+   "german": "hell"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist hell.",
+    "target": "Le tissu est clair."
+   },
+   {
+    "source": "Dieser Vorhang ist hell.",
+    "target": "Ce rideau est clair."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "foncé",
+   "german": "dunkel"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist dunkel.",
+    "target": "Le tissu est foncé."
+   },
+   {
+    "source": "Dieser Vorhang ist dunkel.",
+    "target": "Ce rideau est foncé."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "beige",
+   "german": "beige"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist beige.",
+    "target": "Le tissu est beige."
+   },
+   {
+    "source": "Dieser Vorhang ist beige.",
+    "target": "Ce rideau est beige."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "turquoise",
+   "german": "türkis"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist türkis.",
+    "target": "Le tissu est turquoise."
+   },
+   {
+    "source": "Dieser Vorhang ist türkis.",
+    "target": "Ce rideau est turquoise."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "doré",
+   "german": "golden"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist golden.",
+    "target": "Le tissu est doré."
+   },
+   {
+    "source": "Dieser Vorhang ist golden.",
+    "target": "Ce rideau est doré."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "argenté",
+   "german": "silbern"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist silbern.",
+    "target": "Le tissu est argenté."
+   },
+   {
+    "source": "Dieser Vorhang ist silbern.",
+    "target": "Ce rideau est argenté."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "rayé",
+   "german": "gestreift"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist gestreift.",
+    "target": "Le tissu est rayé."
+   },
+   {
+    "source": "Dieser Vorhang ist gestreift.",
+    "target": "Ce rideau est rayé."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "uni",
+   "german": "einfarbig"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist einfarbig.",
+    "target": "Le tissu est uni."
+   },
+   {
+    "source": "Dieser Vorhang ist einfarbig.",
+    "target": "Ce rideau est uni."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "à pois",
+   "german": "gepunktet"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist gepunktet.",
+    "target": "Le tissu est à pois."
+   },
+   {
+    "source": "Dieser Vorhang ist gepunktet.",
+    "target": "Ce rideau est à pois."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "à carreaux",
+   "german": "kariert"
+  },
+  "examples": [
+   {
+    "source": "Der Stoff ist kariert.",
+    "target": "Le tissu est à carreaux."
+   },
+   {
+    "source": "Dieser Vorhang ist kariert.",
+    "target": "Ce rideau est à carreaux."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "cercle",
+   "gender": "m",
+   "article": "le",
+   "plural": "cercles",
+   "mass": false,
+   "forms": "maskulin · Plural · les cercles",
+   "term": "le cercle",
+   "german": "der Kreis"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Kreis.",
+    "target": "Je dessine le cercle."
+   },
+   {
+    "source": "Siehst du den Kreis?",
+    "target": "Tu vois le cercle ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "triangle",
+   "gender": "m",
+   "article": "le",
+   "plural": "triangles",
+   "mass": false,
+   "forms": "maskulin · Plural · les triangles",
+   "term": "le triangle",
+   "german": "das Dreieck"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Dreieck.",
+    "target": "Je dessine le triangle."
+   },
+   {
+    "source": "Siehst du das Dreieck?",
+    "target": "Tu vois le triangle ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "carré",
+   "gender": "m",
+   "article": "le",
+   "plural": "carrés",
+   "mass": false,
+   "forms": "maskulin · Plural · les carrés",
+   "term": "le carré",
+   "german": "das Quadrat"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Quadrat.",
+    "target": "Je dessine le carré."
+   },
+   {
+    "source": "Siehst du das Quadrat?",
+    "target": "Tu vois le carré ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "rectangle",
+   "gender": "m",
+   "article": "le",
+   "plural": "rectangles",
+   "mass": false,
+   "forms": "maskulin · Plural · les rectangles",
+   "term": "le rectangle",
+   "german": "das Rechteck"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Rechteck.",
+    "target": "Je dessine le rectangle."
+   },
+   {
+    "source": "Siehst du das Rechteck?",
+    "target": "Tu vois le rectangle ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "ligne",
+   "gender": "f",
+   "article": "la",
+   "plural": "lignes",
+   "mass": false,
+   "forms": "feminin · Plural · les lignes",
+   "term": "la ligne",
+   "german": "die Linie"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne die Linie.",
+    "target": "Je dessine la ligne."
+   },
+   {
+    "source": "Siehst du die Linie?",
+    "target": "Tu vois la ligne ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "point",
+   "gender": "m",
+   "article": "le",
+   "plural": "points",
+   "mass": false,
+   "forms": "maskulin · Plural · les points",
+   "term": "le point",
+   "german": "der Punkt"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Punkt.",
+    "target": "Je dessine le point."
+   },
+   {
+    "source": "Siehst du den Punkt?",
+    "target": "Tu vois le point ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "étoile",
+   "gender": "f",
+   "article": "l’",
+   "plural": "étoiles",
+   "mass": false,
+   "forms": "feminin · Plural · les étoiles",
+   "term": "l’étoile",
+   "german": "der Stern"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Stern.",
+    "target": "Je dessine l’étoile."
+   },
+   {
+    "source": "Siehst du den Stern?",
+    "target": "Tu vois l’étoile ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "cœur",
+   "gender": "m",
+   "article": "le",
+   "plural": "cœurs",
+   "mass": false,
+   "forms": "maskulin · Plural · les cœurs",
+   "term": "le cœur",
+   "german": "das Herz"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Herz.",
+    "target": "Je dessine le cœur."
+   },
+   {
+    "source": "Siehst du das Herz?",
+    "target": "Tu vois le cœur ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "flèche",
+   "gender": "f",
+   "article": "la",
+   "plural": "flèches",
+   "mass": false,
+   "forms": "feminin · Plural · les flèches",
+   "term": "la flèche",
+   "german": "der Pfeil"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Pfeil.",
+    "target": "Je dessine la flèche."
+   },
+   {
+    "source": "Siehst du den Pfeil?",
+    "target": "Tu vois la flèche ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "croix",
+   "gender": "f",
+   "article": "la",
+   "plural": "croix",
+   "mass": false,
+   "forms": "feminin · Plural · les croix",
+   "term": "la croix",
+   "german": "das Kreuz"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Kreuz.",
+    "target": "Je dessine la croix."
+   },
+   {
+    "source": "Siehst du das Kreuz?",
+    "target": "Tu vois la croix ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "crayon",
+   "gender": "m",
+   "article": "le",
+   "plural": "crayons",
+   "mass": false,
+   "forms": "maskulin · Plural · les crayons",
+   "term": "le crayon",
+   "german": "der Bleistift"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Bleistift.",
+    "target": "Montre-moi le crayon."
+   },
+   {
+    "source": "Wo ist der Bleistift?",
+    "target": "Où est le crayon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "gomme",
+   "gender": "f",
+   "article": "la",
+   "plural": "gommes",
+   "mass": false,
+   "forms": "feminin · Plural · les gommes",
+   "term": "la gomme",
+   "german": "der Radiergummi"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Radiergummi.",
+    "target": "Montre-moi la gomme."
+   },
+   {
+    "source": "Wo ist der Radiergummi?",
+    "target": "Où est la gomme ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "pinceau",
+   "gender": "m",
+   "article": "le",
+   "plural": "pinceaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les pinceaux",
+   "term": "le pinceau",
+   "german": "der Pinsel"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Pinsel.",
+    "target": "Montre-moi le pinceau."
+   },
+   {
+    "source": "Wo ist der Pinsel?",
+    "target": "Où est le pinceau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "palette",
+   "gender": "f",
+   "article": "la",
+   "plural": "palettes",
+   "mass": false,
+   "forms": "feminin · Plural · les palettes",
+   "term": "la palette",
+   "german": "die Palette"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir die Palette.",
+    "target": "Montre-moi la palette."
+   },
+   {
+    "source": "Wo ist die Palette?",
+    "target": "Où est la palette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "feutre",
+   "gender": "m",
+   "article": "le",
+   "plural": "feutres",
+   "mass": false,
+   "forms": "maskulin · Plural · les feutres",
+   "term": "le feutre",
+   "german": "der Filzstift"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Filzstift.",
+    "target": "Montre-moi le feutre."
+   },
+   {
+    "source": "Wo ist der Filzstift?",
+    "target": "Où est le feutre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "feuille",
+   "gender": "f",
+   "article": "la",
+   "plural": "feuilles",
+   "mass": false,
+   "forms": "feminin · Plural · les feuilles",
+   "term": "la feuille",
+   "german": "das Blatt"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir das Blatt.",
+    "target": "Montre-moi la feuille."
+   },
+   {
+    "source": "Wo ist das Blatt?",
+    "target": "Où est la feuille ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "dessin",
+   "gender": "m",
+   "article": "le",
+   "plural": "dessins",
+   "mass": false,
+   "forms": "maskulin · Plural · les dessins",
+   "term": "le dessin",
+   "german": "die Zeichnung"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir die Zeichnung.",
+    "target": "Montre-moi le dessin."
+   },
+   {
+    "source": "Wo ist die Zeichnung?",
+    "target": "Où est le dessin ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "photo",
+   "gender": "f",
+   "article": "la",
+   "plural": "photos",
+   "mass": false,
+   "forms": "feminin · Plural · les photos",
+   "term": "la photo",
+   "german": "die Fotografie"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir die Fotografie.",
+    "target": "Montre-moi la photo."
+   },
+   {
+    "source": "Wo ist die Fotografie?",
+    "target": "Où est la photo ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "cadre",
+   "gender": "m",
+   "article": "le",
+   "plural": "cadres",
+   "mass": false,
+   "forms": "maskulin · Plural · les cadres",
+   "term": "le cadre",
+   "german": "der Rahmen"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Rahmen.",
+    "target": "Montre-moi le cadre."
+   },
+   {
+    "source": "Wo ist der Rahmen?",
+    "target": "Où est le cadre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "couleur",
+   "gender": "f",
+   "article": "la",
+   "plural": "couleurs",
+   "mass": false,
+   "forms": "feminin · Plural · les couleurs",
+   "term": "la couleur",
+   "german": "die Farbe"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir die Farbe.",
+    "target": "Montre-moi la couleur."
+   },
+   {
+    "source": "Wo ist die Farbe?",
+    "target": "Où est la couleur ?"
+   }
+  ]
+ }
+]

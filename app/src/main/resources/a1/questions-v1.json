@@ -1,0 +1,310 @@
+[
+  {
+    "pos": "Fragewort",
+    "en": "The question begins with “*”.",
+    "de": "Die Frage beginnt mit „*“.",
+    "more": "Can you make a question with “*”?",
+    "other": "Kannst du mit „*“ eine Frage bilden?",
+    "words": [
+      {
+        "term": "who",
+        "german": "wer",
+        "example": "Who is at the door?",
+        "translation": "Wer ist an der Tür?"
+      },
+      {
+        "term": "what",
+        "german": "was",
+        "example": "What is in your bag?",
+        "translation": "Was ist in deiner Tasche?"
+      },
+      {
+        "term": "where",
+        "german": "wo",
+        "example": "Where is my key?",
+        "translation": "Wo ist mein Schlüssel?"
+      },
+      {
+        "term": "when",
+        "german": "wann",
+        "example": "When is your birthday?",
+        "translation": "Wann ist dein Geburtstag?"
+      },
+      {
+        "term": "why",
+        "german": "warum",
+        "example": "Why are you late?",
+        "translation": "Warum kommst du zu spät?"
+      },
+      {
+        "term": "how",
+        "german": "wie",
+        "example": "How do you spell it?",
+        "translation": "Wie schreibt man das?"
+      },
+      {
+        "term": "which",
+        "german": "welche",
+        "example": "Which bag is yours?",
+        "translation": "Welche Tasche gehört dir?"
+      },
+      {
+        "term": "whose",
+        "german": "wessen",
+        "example": "Whose coat is this?",
+        "translation": "Wessen Mantel ist das?"
+      },
+      {
+        "term": "how many",
+        "german": "wie viele",
+        "example": "How many apples do you need?",
+        "translation": "Wie viele Äpfel brauchst du?",
+        "other": "Kannst du mit „wie viele“ eine Frage bilden?"
+      },
+      {
+        "term": "how often",
+        "german": "wie oft",
+        "example": "How often do you swim?",
+        "translation": "Wie oft schwimmst du?"
+      }
+    ]
+  },
+  {
+    "pos": "Frage",
+    "en": "I ask “*?”",
+    "de": "Ich frage „*?“",
+    "more": "My friend wants to know “*?”",
+    "other": "Mein Freund möchte wissen „*?“",
+    "words": [
+      {
+        "term": "What's your name",
+        "german": "Wie heißt du",
+        "example": "Hello, what's your name?",
+        "translation": "Hallo, wie heißt du?"
+      },
+      {
+        "term": "Where are you from",
+        "german": "Woher kommst du",
+        "example": "Where are you from, Alex?",
+        "translation": "Woher kommst du, Alex?"
+      },
+      {
+        "term": "How old are you",
+        "german": "Wie alt bist du",
+        "example": "How old are you now?",
+        "translation": "Wie alt bist du jetzt?"
+      },
+      {
+        "term": "What time is it",
+        "german": "Wie spät ist es",
+        "example": "What time is it in London?",
+        "translation": "Wie spät ist es in London?"
+      },
+      {
+        "term": "What do you do",
+        "german": "Was machst du beruflich",
+        "example": "What do you do for work?",
+        "translation": "Was machst du beruflich?"
+      },
+      {
+        "term": "How are you",
+        "german": "Wie geht es dir",
+        "example": "How are you today?",
+        "translation": "Wie geht es dir heute?"
+      },
+      {
+        "term": "Where do you live",
+        "german": "Wo wohnst du",
+        "example": "Where do you live in Germany?",
+        "translation": "Wo wohnst du in Deutschland?"
+      },
+      {
+        "term": "What does it mean",
+        "german": "Was bedeutet das",
+        "example": "What does it mean in English?",
+        "translation": "Was bedeutet das auf Englisch?"
+      },
+      {
+        "term": "What happened",
+        "german": "Was ist passiert",
+        "example": "What happened at school today?",
+        "translation": "Was ist heute in der Schule passiert?"
+      },
+      {
+        "term": "What's the matter",
+        "german": "Was ist los",
+        "example": "What's the matter with your phone?",
+        "translation": "Was ist mit deinem Handy los?"
+      }
+    ]
+  },
+  {
+    "pos": "Antwort",
+    "en": "I reply “*”.",
+    "de": "Ich antworte „*“.",
+    "more": "My partner says “*”.",
+    "other": "Mein Gegenüber sagt „*“.",
+    "words": [
+      {
+        "term": "Yes",
+        "german": "Ja",
+        "antonyms": [
+          "No"
+        ],
+        "example": "Yes, I can swim.",
+        "translation": "Ja, ich kann schwimmen."
+      },
+      {
+        "term": "No",
+        "german": "Nein",
+        "antonyms": [
+          "Yes"
+        ],
+        "example": "No, I don't need a bag.",
+        "translation": "Nein, ich brauche keine Tüte."
+      },
+      {
+        "term": "Maybe",
+        "german": "Vielleicht",
+        "synonyms": [
+          "perhaps"
+        ],
+        "example": "Maybe we can meet on Friday.",
+        "translation": "Vielleicht können wir uns am Freitag treffen.",
+        "sentenceAlternatives": [
+          [
+            "Perhaps we can meet on Friday."
+          ],
+          [
+            "My partner says “Perhaps”."
+          ]
+        ]
+      },
+      {
+        "term": "Of course",
+        "german": "Natürlich",
+        "example": "Of course you can come in.",
+        "translation": "Natürlich kannst du hereinkommen."
+      },
+      {
+        "term": "I don't know",
+        "german": "Ich weiß es nicht",
+        "synonyms": [
+          "I have no idea"
+        ],
+        "alternatives": [
+          "Ich habe keine Ahnung"
+        ],
+        "example": "I don't know his name.",
+        "translation": "Ich weiß nicht, wie er heißt.",
+        "sentenceAlternatives": [
+          [
+            "I have no idea what his name is."
+          ],
+          [
+            "My partner says “I have no idea”."
+          ]
+        ]
+      },
+      {
+        "term": "I understand",
+        "german": "Ich verstehe",
+        "example": "I understand the question.",
+        "translation": "Ich verstehe die Frage."
+      },
+      {
+        "term": "I don't understand",
+        "german": "Ich verstehe nicht",
+        "example": "I don't understand this word.",
+        "translation": "Ich verstehe dieses Wort nicht."
+      },
+      {
+        "term": "Not yet",
+        "german": "Noch nicht",
+        "example": "The bus is not yet here.",
+        "translation": "Der Bus ist noch nicht da."
+      },
+      {
+        "term": "No idea",
+        "german": "Keine Ahnung",
+        "example": "I have no idea where he is.",
+        "translation": "Ich habe keine Ahnung, wo er ist."
+      },
+      {
+        "term": "I think so",
+        "german": "Ich glaube schon",
+        "example": "Yes, I think so.",
+        "translation": "Ja, ich glaube schon."
+      }
+    ]
+  },
+  {
+    "pos": "Frage",
+    "en": "She asks “*?”",
+    "de": "Sie fragt „*?“",
+    "more": "I hear someone ask “*?”",
+    "other": "Ich höre jemanden fragen „*?“",
+    "words": [
+      {
+        "term": "Are you ready",
+        "german": "Bist du bereit",
+        "example": "Are you ready for school?",
+        "translation": "Bist du bereit für die Schule?"
+      },
+      {
+        "term": "Can I come in",
+        "german": "Darf ich hereinkommen",
+        "example": "Can I come in now?",
+        "translation": "Darf ich jetzt hereinkommen?"
+      },
+      {
+        "term": "Is this yours",
+        "german": "Gehört dir das",
+        "example": "Excuse me, is this yours?",
+        "translation": "Entschuldigung, gehört dir das?"
+      },
+      {
+        "term": "Do you speak English",
+        "german": "Sprichst du Englisch",
+        "example": "Hi, do you speak English?",
+        "translation": "Hallo, sprichst du Englisch?"
+      },
+      {
+        "term": "Are you busy",
+        "german": "Hast du gerade zu tun",
+        "example": "Are you busy this evening?",
+        "translation": "Hast du heute Abend schon etwas vor?"
+      },
+      {
+        "term": "Do you need help",
+        "german": "Brauchst du Hilfe",
+        "example": "Do you need help with your bags?",
+        "translation": "Brauchst du Hilfe mit deinen Taschen?"
+      },
+      {
+        "term": "What do you think",
+        "german": "Was denkst du",
+        "example": "What do you think of my new shoes?",
+        "translation": "Was hältst du von meinen neuen Schuhen?"
+      },
+      {
+        "term": "Can you hear me",
+        "german": "Kannst du mich hören",
+        "example": "Can you hear me now?",
+        "translation": "Kannst du mich jetzt hören?"
+      },
+      {
+        "term": "Is that right",
+        "german": "Stimmt das",
+        "example": "We start at nine. Is that right?",
+        "translation": "Wir fangen um neun an, stimmt das?"
+      },
+      {
+        "term": "Whose is this",
+        "german": "Wem gehört das",
+        "example": "Whose is this blue bag?",
+        "translation": "Wem gehört diese blaue Tasche?"
+      }
+    ]
+  }
+]

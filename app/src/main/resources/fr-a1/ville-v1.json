@@ -1,0 +1,853 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "rue",
+   "gender": "f",
+   "article": "la",
+   "plural": "rues",
+   "mass": false,
+   "forms": "feminin · Plural · les rues",
+   "term": "la rue",
+   "german": "die Straße"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Straße.",
+    "target": "Je cherche la rue."
+   },
+   {
+    "source": "Die Straße ist in der Nähe.",
+    "target": "La rue est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "place centrale",
+   "gender": "f",
+   "article": "la",
+   "plural": "places centrales",
+   "mass": false,
+   "forms": "feminin · Plural · les places centrales",
+   "term": "la place centrale",
+   "german": "der Hauptplatz"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Hauptplatz.",
+    "target": "Je cherche la place centrale."
+   },
+   {
+    "source": "Der Hauptplatz ist in der Nähe.",
+    "target": "La place centrale est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "mairie",
+   "gender": "f",
+   "article": "la",
+   "plural": "mairies",
+   "mass": false,
+   "forms": "feminin · Plural · les mairies",
+   "term": "la mairie",
+   "german": "das Rathaus"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Rathaus.",
+    "target": "Je cherche la mairie."
+   },
+   {
+    "source": "Das Rathaus ist in der Nähe.",
+    "target": "La mairie est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "église",
+   "gender": "f",
+   "article": "l’",
+   "plural": "églises",
+   "mass": false,
+   "forms": "feminin · Plural · les églises",
+   "term": "l’église",
+   "german": "die Kirche"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Kirche.",
+    "target": "Je cherche l’église."
+   },
+   {
+    "source": "Die Kirche ist in der Nähe.",
+    "target": "L’église est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "marché",
+   "gender": "m",
+   "article": "le",
+   "plural": "marchés",
+   "mass": false,
+   "forms": "maskulin · Plural · les marchés",
+   "term": "le marché",
+   "german": "der Markt"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Markt.",
+    "target": "Je cherche le marché."
+   },
+   {
+    "source": "Der Markt ist in der Nähe.",
+    "target": "Le marché est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "centre-ville",
+   "gender": "m",
+   "article": "le",
+   "plural": "centre-villes",
+   "mass": false,
+   "forms": "maskulin · Plural · les centre-villes",
+   "term": "le centre-ville",
+   "german": "das Stadtzentrum"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Stadtzentrum.",
+    "target": "Je cherche le centre-ville."
+   },
+   {
+    "source": "Das Stadtzentrum ist in der Nähe.",
+    "target": "Le centre-ville est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "restaurant",
+   "gender": "m",
+   "article": "le",
+   "plural": "restaurants",
+   "mass": false,
+   "forms": "maskulin · Plural · les restaurants",
+   "term": "le restaurant",
+   "german": "das Restaurant"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Restaurant.",
+    "target": "Je cherche le restaurant."
+   },
+   {
+    "source": "Das Restaurant ist in der Nähe.",
+    "target": "Le restaurant est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "hôpital",
+   "gender": "m",
+   "article": "l’",
+   "plural": "hôpitaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les hôpitaux",
+   "term": "l’hôpital",
+   "german": "das Krankenhaus"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Krankenhaus.",
+    "target": "Je cherche l’hôpital."
+   },
+   {
+    "source": "Das Krankenhaus ist in der Nähe.",
+    "target": "L’hôpital est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "police",
+   "gender": "f",
+   "article": "la",
+   "plural": "polices",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la police",
+   "german": "die Polizei"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Polizei.",
+    "target": "Je cherche la police."
+   },
+   {
+    "source": "Die Polizei ist in der Nähe.",
+    "target": "La police est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "fontaine",
+   "gender": "f",
+   "article": "la",
+   "plural": "fontaines",
+   "mass": false,
+   "forms": "feminin · Plural · les fontaines",
+   "term": "la fontaine",
+   "german": "der Brunnen"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Brunnen.",
+    "target": "Je cherche la fontaine."
+   },
+   {
+    "source": "Der Brunnen ist in der Nähe.",
+    "target": "La fontaine est près d’ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pont",
+   "gender": "m",
+   "article": "le",
+   "plural": "ponts",
+   "mass": false,
+   "forms": "maskulin · Plural · les ponts",
+   "term": "le pont",
+   "german": "die Brücke"
+  },
+  "examples": [
+   {
+    "source": "Siehst du die Brücke?",
+    "target": "Tu vois le pont ?"
+   },
+   {
+    "source": "Die Brücke ist dort drüben.",
+    "target": "Le pont est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "feu",
+   "gender": "m",
+   "article": "le",
+   "plural": "feux",
+   "mass": false,
+   "forms": "maskulin · Plural · les feux",
+   "term": "le feu",
+   "german": "die Verkehrsampel"
+  },
+  "examples": [
+   {
+    "source": "Siehst du die Verkehrsampel?",
+    "target": "Tu vois le feu ?"
+   },
+   {
+    "source": "Die Verkehrsampel ist dort drüben.",
+    "target": "Le feu est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "carrefour",
+   "gender": "m",
+   "article": "le",
+   "plural": "carrefours",
+   "mass": false,
+   "forms": "maskulin · Plural · les carrefours",
+   "term": "le carrefour",
+   "german": "die Kreuzung"
+  },
+  "examples": [
+   {
+    "source": "Siehst du die Kreuzung?",
+    "target": "Tu vois le carrefour ?"
+   },
+   {
+    "source": "Die Kreuzung ist dort drüben.",
+    "target": "Le carrefour est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "rond-point",
+   "gender": "m",
+   "article": "le",
+   "plural": "rond-points",
+   "mass": false,
+   "forms": "maskulin · Plural · les rond-points",
+   "term": "le rond-point",
+   "german": "der Kreisverkehr"
+  },
+  "examples": [
+   {
+    "source": "Siehst du den Kreisverkehr?",
+    "target": "Tu vois le rond-point ?"
+   },
+   {
+    "source": "Der Kreisverkehr ist dort drüben.",
+    "target": "Le rond-point est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "chemin",
+   "gender": "m",
+   "article": "le",
+   "plural": "chemins",
+   "mass": false,
+   "forms": "maskulin · Plural · les chemins",
+   "term": "le chemin",
+   "german": "der Weg"
+  },
+  "examples": [
+   {
+    "source": "Siehst du den Weg?",
+    "target": "Tu vois le chemin ?"
+   },
+   {
+    "source": "Der Weg ist dort drüben.",
+    "target": "Le chemin est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "route",
+   "gender": "f",
+   "article": "la",
+   "plural": "routes",
+   "mass": false,
+   "forms": "feminin · Plural · les routes",
+   "term": "la route",
+   "german": "die Landstraße"
+  },
+  "examples": [
+   {
+    "source": "Siehst du die Landstraße?",
+    "target": "Tu vois la route ?"
+   },
+   {
+    "source": "Die Landstraße ist dort drüben.",
+    "target": "La route est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "trottoir",
+   "gender": "m",
+   "article": "le",
+   "plural": "trottoirs",
+   "mass": false,
+   "forms": "maskulin · Plural · les trottoirs",
+   "term": "le trottoir",
+   "german": "der Gehweg"
+  },
+  "examples": [
+   {
+    "source": "Siehst du den Gehweg?",
+    "target": "Tu vois le trottoir ?"
+   },
+   {
+    "source": "Der Gehweg ist dort drüben.",
+    "target": "Le trottoir est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "coin",
+   "gender": "m",
+   "article": "le",
+   "plural": "coins",
+   "mass": false,
+   "forms": "maskulin · Plural · les coins",
+   "term": "le coin",
+   "german": "die Ecke"
+  },
+  "examples": [
+   {
+    "source": "Siehst du die Ecke?",
+    "target": "Tu vois le coin ?"
+   },
+   {
+    "source": "Die Ecke ist dort drüben.",
+    "target": "Le coin est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "passage piéton",
+   "gender": "m",
+   "article": "le",
+   "plural": "passages piétons",
+   "mass": false,
+   "forms": "maskulin · Plural · les passages piétons",
+   "term": "le passage piéton",
+   "german": "der Zebrastreifen"
+  },
+  "examples": [
+   {
+    "source": "Siehst du den Zebrastreifen?",
+    "target": "Tu vois le passage piéton ?"
+   },
+   {
+    "source": "Der Zebrastreifen ist dort drüben.",
+    "target": "Le passage piéton est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "monument",
+   "gender": "m",
+   "article": "le",
+   "plural": "monuments",
+   "mass": false,
+   "forms": "maskulin · Plural · les monuments",
+   "term": "le monument",
+   "german": "das Denkmal"
+  },
+  "examples": [
+   {
+    "source": "Siehst du das Denkmal?",
+    "target": "Tu vois le monument ?"
+   },
+   {
+    "source": "Das Denkmal ist dort drüben.",
+    "target": "Le monument est là-bas."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à gauche",
+   "german": "links"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist links.",
+    "target": "La banque est à gauche."
+   },
+   {
+    "source": "Das Café ist auch links.",
+    "target": "Le café est à gauche aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à droite",
+   "german": "rechts"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist rechts.",
+    "target": "La banque est à droite."
+   },
+   {
+    "source": "Das Café ist auch rechts.",
+    "target": "Le café est à droite aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "tout près",
+   "german": "ganz nah",
+   "synonyms": [
+    "à proximité"
+   ],
+   "sentenceAlternatives": [
+    [
+     "La banque est à proximité."
+    ],
+    [
+     "Le café est à proximité aussi."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist ganz nah.",
+    "target": "La banque est tout près."
+   },
+   {
+    "source": "Das Café ist auch ganz nah.",
+    "target": "Le café est tout près aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "en face",
+   "german": "gegenüber"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist gegenüber.",
+    "target": "La banque est en face."
+   },
+   {
+    "source": "Das Café ist auch gegenüber.",
+    "target": "Le café est en face aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au centre",
+   "german": "im Zentrum"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist im Zentrum.",
+    "target": "La banque est au centre."
+   },
+   {
+    "source": "Das Café ist auch im Zentrum.",
+    "target": "Le café est au centre aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au bout de la rue",
+   "german": "am Ende der Straße"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist am Ende der Straße.",
+    "target": "La banque est au bout de la rue."
+   },
+   {
+    "source": "Das Café ist auch am Ende der Straße.",
+    "target": "Le café est au bout de la rue aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "derrière la gare",
+   "german": "hinter dem Bahnhof"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist hinter dem Bahnhof.",
+    "target": "La banque est derrière la gare."
+   },
+   {
+    "source": "Das Café ist auch hinter dem Bahnhof.",
+    "target": "Le café est derrière la gare aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "près du pont",
+   "german": "in der Nähe der Brücke"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist in der Nähe der Brücke.",
+    "target": "La banque est près du pont."
+   },
+   {
+    "source": "Das Café ist auch in der Nähe der Brücke.",
+    "target": "Le café est près du pont aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "devant le parc",
+   "german": "vor dem Park"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist vor dem Park.",
+    "target": "La banque est devant le parc."
+   },
+   {
+    "source": "Das Café ist auch vor dem Park.",
+    "target": "Le café est devant le parc aussi."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à côté de la poste",
+   "german": "neben der Post"
+  },
+  "examples": [
+   {
+    "source": "Die Bank ist neben der Post.",
+    "target": "La banque est à côté de la poste."
+   },
+   {
+    "source": "Das Café ist auch neben der Post.",
+    "target": "Le café est à côté de la poste aussi."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Allez tout droit",
+   "german": "Gehen Sie geradeaus"
+  },
+  "examples": [
+   {
+    "source": "Gehen Sie geradeaus!",
+    "target": "Allez tout droit !"
+   },
+   {
+    "source": "Zum Museum gehen Sie geradeaus.",
+    "target": "Pour aller au musée, allez tout droit."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Tournez à gauche",
+   "german": "Biegen Sie links ab"
+  },
+  "examples": [
+   {
+    "source": "Biegen Sie links ab!",
+    "target": "Tournez à gauche !"
+   },
+   {
+    "source": "Zum Museum biegen Sie links ab.",
+    "target": "Pour aller au musée, tournez à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Tournez à droite",
+   "german": "Biegen Sie rechts ab"
+  },
+  "examples": [
+   {
+    "source": "Biegen Sie rechts ab!",
+    "target": "Tournez à droite !"
+   },
+   {
+    "source": "Zum Museum biegen Sie rechts ab.",
+    "target": "Pour aller au musée, tournez à droite."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Prenez la première rue",
+   "german": "Nehmen Sie die erste Straße"
+  },
+  "examples": [
+   {
+    "source": "Nehmen Sie die erste Straße!",
+    "target": "Prenez la première rue !"
+   },
+   {
+    "source": "Zum Museum nehmen Sie die erste Straße.",
+    "target": "Pour aller au musée, prenez la première rue."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Suivez la route",
+   "german": "Folgen Sie der Straße"
+  },
+  "examples": [
+   {
+    "source": "Folgen Sie der Straße!",
+    "target": "Suivez la route !"
+   },
+   {
+    "source": "Zum Museum folgen Sie der Straße.",
+    "target": "Pour aller au musée, suivez la route."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Traversez le pont",
+   "german": "Überqueren Sie die Brücke"
+  },
+  "examples": [
+   {
+    "source": "Überqueren Sie die Brücke!",
+    "target": "Traversez le pont !"
+   },
+   {
+    "source": "Zum Museum überqueren Sie die Brücke.",
+    "target": "Pour aller au musée, traversez le pont."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Continuez jusqu’au feu",
+   "german": "Gehen Sie bis zur Ampel weiter"
+  },
+  "examples": [
+   {
+    "source": "Gehen Sie bis zur Ampel weiter!",
+    "target": "Continuez jusqu’au feu !"
+   },
+   {
+    "source": "Zum Museum gehen Sie bis zur Ampel weiter.",
+    "target": "Pour aller au musée, continuez jusqu’au feu."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Prenez le bus",
+   "german": "Nehmen Sie den Bus"
+  },
+  "examples": [
+   {
+    "source": "Nehmen Sie den Bus!",
+    "target": "Prenez le bus !"
+   },
+   {
+    "source": "Zum Museum nehmen Sie den Bus.",
+    "target": "Pour aller au musée, prenez le bus."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Passez devant l’école",
+   "german": "Gehen Sie an der Schule vorbei"
+  },
+  "examples": [
+   {
+    "source": "Gehen Sie an der Schule vorbei!",
+    "target": "Passez devant l’école !"
+   },
+   {
+    "source": "Zum Museum gehen Sie an der Schule vorbei.",
+    "target": "Pour aller au musée, passez devant l’école."
+   }
+  ]
+ },
+ {
+  "part": "Anweisung",
+  "band": 4,
+  "entry": {
+   "term": "Marchez cinq minutes",
+   "german": "Gehen Sie fünf Minuten"
+  },
+  "examples": [
+   {
+    "source": "Gehen Sie fünf Minuten!",
+    "target": "Marchez cinq minutes !"
+   },
+   {
+    "source": "Zum Museum gehen Sie fünf Minuten.",
+    "target": "Pour aller au musée, marchez cinq minutes."
+   }
+  ]
+ }
+]

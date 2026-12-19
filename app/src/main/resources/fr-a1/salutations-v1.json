@@ -1,0 +1,826 @@
+[
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Bonjour",
+   "german": "Guten Tag"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Guten Tag“.",
+    "target": "Lina dit « Bonjour »."
+   },
+   {
+    "source": "Paul antwortet „Guten Tag“.",
+    "target": "Paul répond « Bonjour »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Salut",
+   "german": "Hallo"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Hallo“.",
+    "target": "Lina dit « Salut »."
+   },
+   {
+    "source": "Paul antwortet „Hallo“.",
+    "target": "Paul répond « Salut »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Bonsoir",
+   "german": "Guten Abend"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Guten Abend“.",
+    "target": "Lina dit « Bonsoir »."
+   },
+   {
+    "source": "Paul antwortet „Guten Abend“.",
+    "target": "Paul répond « Bonsoir »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Bonne nuit",
+   "german": "Gute Nacht"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Gute Nacht“.",
+    "target": "Lina dit « Bonne nuit »."
+   },
+   {
+    "source": "Paul antwortet „Gute Nacht“.",
+    "target": "Paul répond « Bonne nuit »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Au revoir",
+   "german": "Auf Wiedersehen"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Auf Wiedersehen“.",
+    "target": "Lina dit « Au revoir »."
+   },
+   {
+    "source": "Paul antwortet „Auf Wiedersehen“.",
+    "target": "Paul répond « Au revoir »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "À bientôt",
+   "german": "Bis bald",
+   "synonyms": [
+    "À très bientôt"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Lina dit « À très bientôt »."
+    ],
+    [
+     "Paul répond « À très bientôt »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Bis bald“.",
+    "target": "Lina dit « À bientôt »."
+   },
+   {
+    "source": "Paul antwortet „Bis bald“.",
+    "target": "Paul répond « À bientôt »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "À demain",
+   "german": "Bis morgen"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Bis morgen“.",
+    "target": "Lina dit « À demain »."
+   },
+   {
+    "source": "Paul antwortet „Bis morgen“.",
+    "target": "Paul répond « À demain »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Bienvenue",
+   "german": "Willkommen"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Willkommen“.",
+    "target": "Lina dit « Bienvenue »."
+   },
+   {
+    "source": "Paul antwortet „Willkommen“.",
+    "target": "Paul répond « Bienvenue »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Coucou",
+   "german": "Hallöchen"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Hallöchen“.",
+    "target": "Lina dit « Coucou »."
+   },
+   {
+    "source": "Paul antwortet „Hallöchen“.",
+    "target": "Paul répond « Coucou »."
+   }
+  ]
+ },
+ {
+  "part": "Gruß",
+  "band": 1,
+  "entry": {
+   "term": "Bonne journée",
+   "german": "Einen schönen Tag"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Einen schönen Tag“.",
+    "target": "Lina dit « Bonne journée »."
+   },
+   {
+    "source": "Paul antwortet „Einen schönen Tag“.",
+    "target": "Paul répond « Bonne journée »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je m’appelle Léa",
+   "german": "Ich heiße Léa"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Ich heiße Léa“.",
+    "target": "Je dis « Je m’appelle Léa »."
+   },
+   {
+    "source": "Camille schreibt „Ich heiße Léa“.",
+    "target": "Camille écrit « Je m’appelle Léa »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Enchantée",
+   "german": "Sehr erfreut (als Frau)"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Sehr erfreut (als Frau)“.",
+    "target": "Je dis « Enchantée »."
+   },
+   {
+    "source": "Camille schreibt „Sehr erfreut (als Frau)“.",
+    "target": "Camille écrit « Enchantée »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je viens de Berlin",
+   "german": "Ich komme aus Berlin"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Ich komme aus Berlin“.",
+    "target": "Je dis « Je viens de Berlin »."
+   },
+   {
+    "source": "Camille schreibt „Ich komme aus Berlin“.",
+    "target": "Camille écrit « Je viens de Berlin »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "J’habite à Paris",
+   "german": "Ich wohne in Paris"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Ich wohne in Paris“.",
+    "target": "Je dis « J’habite à Paris »."
+   },
+   {
+    "source": "Camille schreibt „Ich wohne in Paris“.",
+    "target": "Camille écrit « J’habite à Paris »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "J’ai vingt ans",
+   "german": "Ich bin zwanzig Jahre alt"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Ich bin zwanzig Jahre alt“.",
+    "target": "Je dis « J’ai vingt ans »."
+   },
+   {
+    "source": "Camille schreibt „Ich bin zwanzig Jahre alt“.",
+    "target": "Camille écrit « J’ai vingt ans »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je suis en vacances",
+   "german": "Ich bin im Urlaub"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Ich bin im Urlaub“.",
+    "target": "Je dis « Je suis en vacances »."
+   },
+   {
+    "source": "Camille schreibt „Ich bin im Urlaub“.",
+    "target": "Camille écrit « Je suis en vacances »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Ça va bien",
+   "german": "Mir geht es gut",
+   "synonyms": [
+    "Je vais bien"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Je vais bien »."
+    ],
+    [
+     "Camille écrit « Je vais bien »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Mir geht es gut“.",
+    "target": "Je dis « Ça va bien »."
+   },
+   {
+    "source": "Camille schreibt „Mir geht es gut“.",
+    "target": "Camille écrit « Ça va bien »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Pas mal",
+   "german": "Nicht schlecht"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Nicht schlecht“.",
+    "target": "Je dis « Pas mal »."
+   },
+   {
+    "source": "Camille schreibt „Nicht schlecht“.",
+    "target": "Camille écrit « Pas mal »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Comme ci, comme ça",
+   "german": "So lala",
+   "synonyms": [
+    "Couci-couça"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Couci-couça »."
+    ],
+    [
+     "Camille écrit « Couci-couça »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „So lala“.",
+    "target": "Je dis « Comme ci, comme ça »."
+   },
+   {
+    "source": "Camille schreibt „So lala“.",
+    "target": "Camille écrit « Comme ci, comme ça »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "À tout à l’heure",
+   "german": "Bis nachher",
+   "synonyms": [
+    "À plus tard"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « À plus tard »."
+    ],
+    [
+     "Camille écrit « À plus tard »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Bis nachher“.",
+    "target": "Je dis « À tout à l’heure »."
+   },
+   {
+    "source": "Camille schreibt „Bis nachher“.",
+    "target": "Camille écrit « À tout à l’heure »."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "nom",
+   "gender": "m",
+   "article": "le",
+   "plural": "noms",
+   "mass": false,
+   "forms": "maskulin · Plural · les noms",
+   "term": "le nom",
+   "german": "der Name"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie den Namen.",
+    "target": "Vérifiez le nom."
+   },
+   {
+    "source": "Man muss den Namen angeben.",
+    "target": "Il faut indiquer le nom."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "prénom",
+   "gender": "m",
+   "article": "le",
+   "plural": "prénoms",
+   "mass": false,
+   "forms": "maskulin · Plural · les prénoms",
+   "term": "le prénom",
+   "german": "der Vorname"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie den Vornamen.",
+    "target": "Vérifiez le prénom."
+   },
+   {
+    "source": "Man muss den Vornamen angeben.",
+    "target": "Il faut indiquer le prénom."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "adresse",
+   "gender": "f",
+   "article": "l’",
+   "plural": "adresses",
+   "mass": false,
+   "forms": "feminin · Plural · les adresses",
+   "term": "l’adresse",
+   "german": "die Adresse"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie die Adresse.",
+    "target": "Vérifiez l’adresse."
+   },
+   {
+    "source": "Man muss die Adresse angeben.",
+    "target": "Il faut indiquer l’adresse."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "numéro",
+   "gender": "m",
+   "article": "le",
+   "plural": "numéros",
+   "mass": false,
+   "forms": "maskulin · Plural · les numéros",
+   "term": "le numéro",
+   "german": "die Nummer"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie die Nummer.",
+    "target": "Vérifiez le numéro."
+   },
+   {
+    "source": "Man muss die Nummer angeben.",
+    "target": "Il faut indiquer le numéro."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "date de naissance",
+   "gender": "f",
+   "article": "la",
+   "plural": "dates de naissance",
+   "mass": false,
+   "forms": "feminin · Plural · les dates de naissance",
+   "term": "la date de naissance",
+   "german": "das Geburtsdatum"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie das Geburtsdatum.",
+    "target": "Vérifiez la date de naissance."
+   },
+   {
+    "source": "Man muss das Geburtsdatum angeben.",
+    "target": "Il faut indiquer la date de naissance."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "lieu de naissance",
+   "gender": "m",
+   "article": "le",
+   "plural": "lieux de naissance",
+   "mass": false,
+   "forms": "maskulin · Plural · les lieux de naissance",
+   "term": "le lieu de naissance",
+   "german": "der Geburtsort"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie den Geburtsort.",
+    "target": "Vérifiez le lieu de naissance."
+   },
+   {
+    "source": "Man muss den Geburtsort angeben.",
+    "target": "Il faut indiquer le lieu de naissance."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "nationalité",
+   "gender": "f",
+   "article": "la",
+   "plural": "nationalités",
+   "mass": false,
+   "forms": "feminin · Plural · les nationalités",
+   "term": "la nationalité",
+   "german": "die Staatsangehörigkeit"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie die Staatsangehörigkeit.",
+    "target": "Vérifiez la nationalité."
+   },
+   {
+    "source": "Man muss die Staatsangehörigkeit angeben.",
+    "target": "Il faut indiquer la nationalité."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "code postal",
+   "gender": "m",
+   "article": "le",
+   "plural": "codes postal",
+   "mass": false,
+   "forms": "maskulin · Plural · les codes postal",
+   "term": "le code postal",
+   "german": "die Postleitzahl"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie die Postleitzahl.",
+    "target": "Vérifiez le code postal."
+   },
+   {
+    "source": "Man muss die Postleitzahl angeben.",
+    "target": "Il faut indiquer le code postal."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "ville",
+   "gender": "f",
+   "article": "la",
+   "plural": "villes",
+   "mass": false,
+   "forms": "feminin · Plural · les villes",
+   "term": "la ville",
+   "german": "die Stadt"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie die Stadt.",
+    "target": "Vérifiez la ville."
+   },
+   {
+    "source": "Man muss die Stadt angeben.",
+    "target": "Il faut indiquer la ville."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "pays",
+   "gender": "m",
+   "article": "le",
+   "plural": "pays",
+   "mass": false,
+   "forms": "maskulin · Plural · les pays",
+   "term": "le pays",
+   "german": "das Land"
+  },
+  "examples": [
+   {
+    "source": "Überprüfen Sie das Land.",
+    "target": "Vérifiez le pays."
+   },
+   {
+    "source": "Man muss das Land angeben.",
+    "target": "Il faut indiquer le pays."
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Comment allez-vous",
+   "german": "Wie geht es Ihnen"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wie geht es Ihnen?“",
+    "target": "Lina demande « Comment allez-vous ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wie geht es Ihnen?“",
+    "target": "Je lis la question « Comment allez-vous ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Ça va",
+   "german": "Wie geht’s"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wie geht’s?“",
+    "target": "Lina demande « Ça va ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wie geht’s?“",
+    "target": "Je lis la question « Ça va ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Tu t’appelles comment",
+   "german": "Wie heißt du"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wie heißt du?“",
+    "target": "Lina demande « Tu t’appelles comment ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wie heißt du?“",
+    "target": "Je lis la question « Tu t’appelles comment ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous êtes d’où",
+   "german": "Woher sind Sie"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Woher sind Sie?“",
+    "target": "Lina demande « Vous êtes d’où ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Woher sind Sie?“",
+    "target": "Je lis la question « Vous êtes d’où ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Tu as quel âge",
+   "german": "Wie alt bist du"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wie alt bist du?“",
+    "target": "Lina demande « Tu as quel âge ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wie alt bist du?“",
+    "target": "Je lis la question « Tu as quel âge ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous habitez où",
+   "german": "Wo wohnen Sie"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wo wohnen Sie?“",
+    "target": "Lina demande « Vous habitez où ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wo wohnen Sie?“",
+    "target": "Je lis la question « Vous habitez où ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous parlez allemand",
+   "german": "Sprechen Sie Deutsch"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Sprechen Sie Deutsch?“",
+    "target": "Lina demande « Vous parlez allemand ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Sprechen Sie Deutsch?“",
+    "target": "Je lis la question « Vous parlez allemand ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Et toi",
+   "german": "Und du"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Und du?“",
+    "target": "Lina demande « Et toi ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Und du?“",
+    "target": "Je lis la question « Et toi ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "On se connaît",
+   "german": "Kennen wir uns"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Kennen wir uns?“",
+    "target": "Lina demande « On se connaît ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Kennen wir uns?“",
+    "target": "Je lis la question « On se connaît ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "C’est qui",
+   "german": "Wer ist das"
+  },
+  "examples": [
+   {
+    "source": "Lina fragt „Wer ist das?“",
+    "target": "Lina demande « C’est qui ? »"
+   },
+   {
+    "source": "Ich lese die Frage „Wer ist das?“",
+    "target": "Je lis la question « C’est qui ? »"
+   }
+  ]
+ }
+]

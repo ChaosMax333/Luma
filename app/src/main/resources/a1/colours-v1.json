@@ -1,0 +1,282 @@
+[
+  {
+    "pos": "Adjektiv",
+    "en": "The wall is *.",
+    "de": "Die Wand ist *.",
+    "more": "Let's paint the door *.",
+    "other": "Streichen wir die Tür *.",
+    "words": [
+      {
+        "term": "yellow",
+        "german": "gelb"
+      },
+      {
+        "term": "pink",
+        "german": "rosa"
+      },
+      {
+        "term": "purple",
+        "german": "lila"
+      },
+      {
+        "term": "brown",
+        "german": "braun"
+      },
+      {
+        "term": "grey",
+        "german": "grau",
+        "synonyms": [
+          "gray"
+        ],
+        "sentenceAlternatives": [
+          [
+            "The wall is gray."
+          ],
+          [
+            "Let's paint the door gray."
+          ]
+        ]
+      },
+      {
+        "term": "orange",
+        "german": "orange"
+      },
+      {
+        "term": "gold",
+        "german": "goldfarben"
+      },
+      {
+        "term": "silver",
+        "german": "silbern"
+      },
+      {
+        "term": "light blue",
+        "german": "hellblau"
+      },
+      {
+        "term": "dark green",
+        "german": "dunkelgrün"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Draw *.",
+    "de": "Zeichne *.",
+    "more": "Can you see * in the picture?",
+    "other": "Siehst du * auf dem Bild?",
+    "words": [
+      {
+        "term": "a circle",
+        "german": "ein Kreis",
+        "translation": "Zeichne einen Kreis.",
+        "other": "Siehst du einen Kreis auf dem Bild?",
+        "forms": "Plural · circles"
+      },
+      {
+        "term": "a square",
+        "german": "ein Quadrat",
+        "forms": "Plural · squares"
+      },
+      {
+        "term": "a triangle",
+        "german": "ein Dreieck",
+        "forms": "Plural · triangles"
+      },
+      {
+        "term": "a line",
+        "german": "eine Linie",
+        "forms": "Plural · lines"
+      },
+      {
+        "term": "a dot",
+        "german": "ein Punkt",
+        "translation": "Zeichne einen Punkt.",
+        "other": "Siehst du einen Punkt auf dem Bild?",
+        "forms": "Plural · dots"
+      },
+      {
+        "term": "a star",
+        "german": "ein Stern",
+        "translation": "Zeichne einen Stern.",
+        "other": "Siehst du einen Stern auf dem Bild?",
+        "forms": "Plural · stars"
+      },
+      {
+        "term": "a heart",
+        "german": "ein Herz",
+        "forms": "Plural · hearts"
+      },
+      {
+        "term": "a rectangle",
+        "german": "ein Rechteck",
+        "forms": "Plural · rectangles"
+      },
+      {
+        "term": "an arrow",
+        "german": "ein Pfeil",
+        "translation": "Zeichne einen Pfeil.",
+        "other": "Siehst du einen Pfeil auf dem Bild?",
+        "forms": "Plural · arrows"
+      },
+      {
+        "term": "a cross",
+        "german": "ein Kreuz",
+        "forms": "Plural · crosses"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "The table is *.",
+    "de": "Der Tisch ist *.",
+    "more": "Is the kitchen table too *?",
+    "other": "Ist der Küchentisch zu *?",
+    "words": [
+      {
+        "term": "round",
+        "german": "rund"
+      },
+      {
+        "term": "wide",
+        "german": "breit",
+        "antonyms": [
+          "narrow"
+        ]
+      },
+      {
+        "term": "narrow",
+        "german": "schmal",
+        "antonyms": [
+          "wide"
+        ]
+      },
+      {
+        "term": "long",
+        "german": "lang",
+        "antonyms": [
+          "short"
+        ]
+      },
+      {
+        "term": "short",
+        "german": "kurz",
+        "antonyms": [
+          "long"
+        ]
+      },
+      {
+        "term": "high",
+        "german": "hoch",
+        "antonyms": [
+          "low"
+        ]
+      },
+      {
+        "term": "low",
+        "german": "niedrig",
+        "antonyms": [
+          "high"
+        ]
+      },
+      {
+        "term": "small",
+        "german": "klein",
+        "antonyms": [
+          "big"
+        ]
+      },
+      {
+        "term": "big",
+        "german": "groß",
+        "synonyms": [
+          "large"
+        ],
+        "antonyms": [
+          "small"
+        ],
+        "forms": "bigger – biggest",
+        "sentenceAlternatives": [
+          [
+            "The table is large."
+          ],
+          [
+            "Is the kitchen table too large?"
+          ]
+        ]
+      },
+      {
+        "term": "heavy",
+        "german": "schwer"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I like the *.",
+    "de": "Mir gefällt *.",
+    "more": "The * looks good.",
+    "other": "* sieht gut aus.",
+    "words": [
+      {
+        "term": "pattern",
+        "german": "das Muster",
+        "other": "Das Muster sieht gut aus.",
+        "forms": "Plural · patterns"
+      },
+      {
+        "term": "picture",
+        "german": "das Bild",
+        "other": "Das Bild sieht gut aus.",
+        "forms": "Plural · pictures"
+      },
+      {
+        "term": "photo",
+        "german": "das Foto",
+        "other": "Das Foto sieht gut aus.",
+        "forms": "Plural · photos"
+      },
+      {
+        "term": "design",
+        "german": "das Design",
+        "other": "Das Design sieht gut aus.",
+        "forms": "Plural · designs"
+      },
+      {
+        "term": "painting",
+        "german": "das Gemälde",
+        "other": "Das Gemälde sieht gut aus.",
+        "forms": "Plural · paintings"
+      },
+      {
+        "term": "map",
+        "german": "die Karte",
+        "other": "Die Karte sieht gut aus.",
+        "forms": "Plural · maps"
+      },
+      {
+        "term": "symbol",
+        "german": "das Symbol",
+        "other": "Das Symbol sieht gut aus.",
+        "forms": "Plural · symbols"
+      },
+      {
+        "term": "flag",
+        "german": "die Flagge",
+        "other": "Die Flagge sieht gut aus.",
+        "forms": "Plural · flags"
+      },
+      {
+        "term": "number",
+        "german": "die Zahl",
+        "other": "Die Zahl sieht gut aus.",
+        "forms": "Plural · numbers"
+      },
+      {
+        "term": "lettering",
+        "german": "die Schrift",
+        "other": "Die Schrift sieht gut aus."
+      }
+    ]
+  }
+]

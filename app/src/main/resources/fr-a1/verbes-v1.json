@@ -1,0 +1,1122 @@
+[
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "parler",
+   "conjugations": [
+    "parle",
+    "parles",
+    "parle",
+    "parlons",
+    "parlez",
+    "parlent"
+   ],
+   "forms": "je parle · tu parles · il parle · nous parlons · vous parlez · ils parlent",
+   "term": "parler",
+   "german": "sprechen"
+  },
+  "examples": [
+   {
+    "source": "Ich will sprechen.",
+    "target": "Je veux parler."
+   },
+   {
+    "source": "Kannst du sprechen?",
+    "target": "Tu peux parler ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "chanter",
+   "conjugations": [
+    "chante",
+    "chantes",
+    "chante",
+    "chantons",
+    "chantez",
+    "chantent"
+   ],
+   "forms": "je chante · tu chantes · il chante · nous chantons · vous chantez · ils chantent",
+   "term": "chanter",
+   "german": "singen"
+  },
+  "examples": [
+   {
+    "source": "Ich will singen.",
+    "target": "Je veux chanter."
+   },
+   {
+    "source": "Kannst du singen?",
+    "target": "Tu peux chanter ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "danser",
+   "conjugations": [
+    "danse",
+    "danses",
+    "danse",
+    "dansons",
+    "dansez",
+    "dansent"
+   ],
+   "forms": "je danse · tu danses · il danse · nous dansons · vous dansez · ils dansent",
+   "term": "danser",
+   "german": "tanzen"
+  },
+  "examples": [
+   {
+    "source": "Ich will tanzen.",
+    "target": "Je veux danser."
+   },
+   {
+    "source": "Kannst du tanzen?",
+    "target": "Tu peux danser ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "marcher",
+   "conjugations": [
+    "marche",
+    "marches",
+    "marche",
+    "marchons",
+    "marchez",
+    "marchent"
+   ],
+   "forms": "je marche · tu marches · il marche · nous marchons · vous marchez · ils marchent",
+   "term": "marcher",
+   "german": "gehen"
+  },
+  "examples": [
+   {
+    "source": "Ich will gehen.",
+    "target": "Je veux marcher."
+   },
+   {
+    "source": "Kannst du gehen?",
+    "target": "Tu peux marcher ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "travailler",
+   "conjugations": [
+    "travaille",
+    "travailles",
+    "travaille",
+    "travaillons",
+    "travaillez",
+    "travaillent"
+   ],
+   "forms": "je travaille · tu travailles · il travaille · nous travaillons · vous travaillez · ils travaillent",
+   "term": "travailler",
+   "german": "arbeiten"
+  },
+  "examples": [
+   {
+    "source": "Ich will arbeiten.",
+    "target": "Je veux travailler."
+   },
+   {
+    "source": "Kannst du arbeiten?",
+    "target": "Tu peux travailler ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "jouer",
+   "conjugations": [
+    "joue",
+    "joues",
+    "joue",
+    "jouons",
+    "jouez",
+    "jouent"
+   ],
+   "forms": "je joue · tu joues · il joue · nous jouons · vous jouez · ils jouent",
+   "term": "jouer",
+   "german": "spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich will spielen.",
+    "target": "Je veux jouer."
+   },
+   {
+    "source": "Kannst du spielen?",
+    "target": "Tu peux jouer ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "cuisiner",
+   "conjugations": [
+    "cuisine",
+    "cuisines",
+    "cuisine",
+    "cuisinons",
+    "cuisinez",
+    "cuisinent"
+   ],
+   "forms": "je cuisine · tu cuisines · il cuisine · nous cuisinons · vous cuisinez · ils cuisinent",
+   "term": "cuisiner",
+   "german": "kochen"
+  },
+  "examples": [
+   {
+    "source": "Ich will kochen.",
+    "target": "Je veux cuisiner."
+   },
+   {
+    "source": "Kannst du kochen?",
+    "target": "Tu peux cuisiner ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "dessiner",
+   "conjugations": [
+    "dessine",
+    "dessines",
+    "dessine",
+    "dessinons",
+    "dessinez",
+    "dessinent"
+   ],
+   "forms": "je dessine · tu dessines · il dessine · nous dessinons · vous dessinez · ils dessinent",
+   "term": "dessiner",
+   "german": "zeichnen"
+  },
+  "examples": [
+   {
+    "source": "Ich will zeichnen.",
+    "target": "Je veux dessiner."
+   },
+   {
+    "source": "Kannst du zeichnen?",
+    "target": "Tu peux dessiner ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "voyager",
+   "conjugations": [
+    "voyage",
+    "voyages",
+    "voyage",
+    "voyageons",
+    "voyagez",
+    "voyagent"
+   ],
+   "forms": "je voyage · tu voyages · il voyage · nous voyageons · vous voyagez · ils voyagent",
+   "term": "voyager",
+   "german": "reisen"
+  },
+  "examples": [
+   {
+    "source": "Ich will reisen.",
+    "target": "Je veux voyager."
+   },
+   {
+    "source": "Kannst du reisen?",
+    "target": "Tu peux voyager ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 1,
+  "entry": {
+   "lemma": "nager",
+   "conjugations": [
+    "nage",
+    "nages",
+    "nage",
+    "nageons",
+    "nagez",
+    "nagent"
+   ],
+   "forms": "je nage · tu nages · il nage · nous nageons · vous nagez · ils nagent",
+   "term": "nager",
+   "german": "schwimmen"
+  },
+  "examples": [
+   {
+    "source": "Ich will schwimmen.",
+    "target": "Je veux nager."
+   },
+   {
+    "source": "Kannst du schwimmen?",
+    "target": "Tu peux nager ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "partir",
+   "conjugations": [
+    "pars",
+    "pars",
+    "part",
+    "partons",
+    "partez",
+    "partent"
+   ],
+   "forms": "je pars · tu pars · il part · nous partons · vous partez · ils partent",
+   "term": "partir",
+   "german": "abreisen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss abreisen.",
+    "target": "Je dois partir."
+   },
+   {
+    "source": "Wir werden abreisen.",
+    "target": "Nous allons partir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "sortir",
+   "conjugations": [
+    "sors",
+    "sors",
+    "sort",
+    "sortons",
+    "sortez",
+    "sortent"
+   ],
+   "forms": "je sors · tu sors · il sort · nous sortons · vous sortez · ils sortent",
+   "term": "sortir",
+   "german": "ausgehen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss ausgehen.",
+    "target": "Je dois sortir."
+   },
+   {
+    "source": "Wir werden ausgehen.",
+    "target": "Nous allons sortir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "dormir",
+   "conjugations": [
+    "dors",
+    "dors",
+    "dort",
+    "dormons",
+    "dormez",
+    "dorment"
+   ],
+   "forms": "je dors · tu dors · il dort · nous dormons · vous dormez · ils dorment",
+   "term": "dormir",
+   "german": "schlafen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss schlafen.",
+    "target": "Je dois dormir."
+   },
+   {
+    "source": "Wir werden schlafen.",
+    "target": "Nous allons dormir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "lire",
+   "conjugations": [
+    "lis",
+    "lis",
+    "lit",
+    "lisons",
+    "lisez",
+    "lisent"
+   ],
+   "forms": "je lis · tu lis · il lit · nous lisons · vous lisez · ils lisent",
+   "term": "lire",
+   "german": "lesen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss lesen.",
+    "target": "Je dois lire."
+   },
+   {
+    "source": "Wir werden lesen.",
+    "target": "Nous allons lire."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "écrire",
+   "conjugations": [
+    "écris",
+    "écris",
+    "écrit",
+    "écrivons",
+    "écrivez",
+    "écrivent"
+   ],
+   "forms": "j’écris · tu écris · il écrit · nous écrivons · vous écrivez · ils écrivent",
+   "term": "écrire",
+   "german": "schreiben"
+  },
+  "examples": [
+   {
+    "source": "Ich muss schreiben.",
+    "target": "Je dois écrire."
+   },
+   {
+    "source": "Wir werden schreiben.",
+    "target": "Nous allons écrire."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "attendre",
+   "conjugations": [
+    "attends",
+    "attends",
+    "attend",
+    "attendons",
+    "attendez",
+    "attendent"
+   ],
+   "forms": "j’attends · tu attends · il attend · nous attendons · vous attendez · ils attendent",
+   "term": "attendre",
+   "german": "warten"
+  },
+  "examples": [
+   {
+    "source": "Ich muss warten.",
+    "target": "Je dois attendre."
+   },
+   {
+    "source": "Wir werden warten.",
+    "target": "Nous allons attendre."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "répondre",
+   "conjugations": [
+    "réponds",
+    "réponds",
+    "répond",
+    "répondons",
+    "répondez",
+    "répondent"
+   ],
+   "forms": "je réponds · tu réponds · il répond · nous répondons · vous répondez · ils répondent",
+   "term": "répondre",
+   "german": "antworten"
+  },
+  "examples": [
+   {
+    "source": "Ich muss antworten.",
+    "target": "Je dois répondre."
+   },
+   {
+    "source": "Wir werden antworten.",
+    "target": "Nous allons répondre."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "revenir",
+   "conjugations": [
+    "reviens",
+    "reviens",
+    "revient",
+    "revenons",
+    "revenez",
+    "reviennent"
+   ],
+   "forms": "je reviens · tu reviens · il revient · nous revenons · vous revenez · ils reviennent",
+   "term": "revenir",
+   "german": "zurückkommen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss zurückkommen.",
+    "target": "Je dois revenir."
+   },
+   {
+    "source": "Wir werden zurückkommen.",
+    "target": "Nous allons revenir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "courir",
+   "conjugations": [
+    "cours",
+    "cours",
+    "court",
+    "courons",
+    "courez",
+    "courent"
+   ],
+   "forms": "je cours · tu cours · il court · nous courons · vous courez · ils courent",
+   "term": "courir",
+   "german": "laufen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss laufen.",
+    "target": "Je dois courir."
+   },
+   {
+    "source": "Wir werden laufen.",
+    "target": "Nous allons courir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 2,
+  "entry": {
+   "lemma": "réfléchir",
+   "conjugations": [
+    "réfléchis",
+    "réfléchis",
+    "réfléchit",
+    "réfléchissons",
+    "réfléchissez",
+    "réfléchissent"
+   ],
+   "forms": "je réfléchis · tu réfléchis · il réfléchit · nous réfléchissons · vous réfléchissez · ils réfléchissent",
+   "term": "réfléchir",
+   "german": "nachdenken"
+  },
+  "examples": [
+   {
+    "source": "Ich muss nachdenken.",
+    "target": "Je dois réfléchir."
+   },
+   {
+    "source": "Wir werden nachdenken.",
+    "target": "Nous allons réfléchir."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "faire",
+   "conjugations": [
+    "fais",
+    "fais",
+    "fait",
+    "faisons",
+    "faites",
+    "font"
+   ],
+   "forms": "je fais · tu fais · il fait · nous faisons · vous faites · ils font",
+   "term": "faire",
+   "german": "machen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das machen.",
+    "target": "Je peux faire ça."
+   },
+   {
+    "source": "Willst du das machen?",
+    "target": "Tu veux faire ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "prendre",
+   "conjugations": [
+    "prends",
+    "prends",
+    "prend",
+    "prenons",
+    "prenez",
+    "prennent"
+   ],
+   "forms": "je prends · tu prends · il prend · nous prenons · vous prenez · ils prennent",
+   "term": "prendre",
+   "german": "nehmen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das nehmen.",
+    "target": "Je peux prendre ça."
+   },
+   {
+    "source": "Willst du das nehmen?",
+    "target": "Tu veux prendre ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "acheter",
+   "conjugations": [
+    "achète",
+    "achètes",
+    "achète",
+    "achetons",
+    "achetez",
+    "achètent"
+   ],
+   "forms": "j’achète · tu achètes · il achète · nous achetons · vous achetez · ils achètent",
+   "term": "acheter",
+   "german": "kaufen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das kaufen.",
+    "target": "Je peux acheter ça."
+   },
+   {
+    "source": "Willst du das kaufen?",
+    "target": "Tu veux acheter ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "vendre",
+   "conjugations": [
+    "vends",
+    "vends",
+    "vend",
+    "vendons",
+    "vendez",
+    "vendent"
+   ],
+   "forms": "je vends · tu vends · il vend · nous vendons · vous vendez · ils vendent",
+   "term": "vendre",
+   "german": "verkaufen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das verkaufen.",
+    "target": "Je peux vendre ça."
+   },
+   {
+    "source": "Willst du das verkaufen?",
+    "target": "Tu veux vendre ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "voir",
+   "conjugations": [
+    "vois",
+    "vois",
+    "voit",
+    "voyons",
+    "voyez",
+    "voient"
+   ],
+   "forms": "je vois · tu vois · il voit · nous voyons · vous voyez · ils voient",
+   "term": "voir",
+   "german": "sehen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das sehen.",
+    "target": "Je peux voir ça."
+   },
+   {
+    "source": "Willst du das sehen?",
+    "target": "Tu veux voir ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "comprendre",
+   "conjugations": [
+    "comprends",
+    "comprends",
+    "comprend",
+    "comprenons",
+    "comprenez",
+    "comprennent"
+   ],
+   "forms": "je comprends · tu comprends · il comprend · nous comprenons · vous comprenez · ils comprennent",
+   "term": "comprendre",
+   "german": "verstehen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das verstehen.",
+    "target": "Je peux comprendre ça."
+   },
+   {
+    "source": "Willst du das verstehen?",
+    "target": "Tu veux comprendre ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "apprendre",
+   "conjugations": [
+    "apprends",
+    "apprends",
+    "apprend",
+    "apprenons",
+    "apprenez",
+    "apprennent"
+   ],
+   "forms": "j’apprends · tu apprends · il apprend · nous apprenons · vous apprenez · ils apprennent",
+   "term": "apprendre",
+   "german": "lernen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das lernen.",
+    "target": "Je peux apprendre ça."
+   },
+   {
+    "source": "Willst du das lernen?",
+    "target": "Tu veux apprendre ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "dire",
+   "conjugations": [
+    "dis",
+    "dis",
+    "dit",
+    "disons",
+    "dites",
+    "disent"
+   ],
+   "forms": "je dis · tu dis · il dit · nous disons · vous dites · ils disent",
+   "term": "dire",
+   "german": "sagen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das sagen.",
+    "target": "Je peux dire ça."
+   },
+   {
+    "source": "Willst du das sagen?",
+    "target": "Tu veux dire ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "ouvrir",
+   "conjugations": [
+    "ouvre",
+    "ouvres",
+    "ouvre",
+    "ouvrons",
+    "ouvrez",
+    "ouvrent"
+   ],
+   "forms": "j’ouvre · tu ouvres · il ouvre · nous ouvrons · vous ouvrez · ils ouvrent",
+   "term": "ouvrir",
+   "german": "öffnen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das öffnen.",
+    "target": "Je peux ouvrir ça."
+   },
+   {
+    "source": "Willst du das öffnen?",
+    "target": "Tu veux ouvrir ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 3,
+  "entry": {
+   "lemma": "finir",
+   "conjugations": [
+    "finis",
+    "finis",
+    "finit",
+    "finissons",
+    "finissez",
+    "finissent"
+   ],
+   "forms": "je finis · tu finis · il finit · nous finissons · vous finissez · ils finissent",
+   "term": "finir",
+   "german": "beenden"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das beenden.",
+    "target": "Je peux finir ça."
+   },
+   {
+    "source": "Willst du das beenden?",
+    "target": "Tu veux finir ça ?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "être",
+   "conjugations": [
+    "suis",
+    "es",
+    "est",
+    "sommes",
+    "êtes",
+    "sont"
+   ],
+   "forms": "j’suis · tu es · il est · nous sommes · vous êtes · ils sont",
+   "term": "être",
+   "german": "sein"
+  },
+  "examples": [
+   {
+    "target": "Je veux être médecin.",
+    "source": "Ich möchte Arzt werden."
+   },
+   {
+    "target": "Je vais être en retard.",
+    "source": "Ich werde zu spät kommen."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "avoir",
+   "conjugations": [
+    "ai",
+    "as",
+    "a",
+    "avons",
+    "avez",
+    "ont"
+   ],
+   "forms": "j’ai · tu as · il a · nous avons · vous avez · ils ont",
+   "term": "avoir",
+   "german": "haben"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais avoir un chien.",
+    "source": "Ich hätte gern einen Hund."
+   },
+   {
+    "target": "On peut avoir la carte ?",
+    "source": "Können wir die Speisekarte haben?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "aller",
+   "conjugations": [
+    "vais",
+    "vas",
+    "va",
+    "allons",
+    "allez",
+    "vont"
+   ],
+   "forms": "j’vais · tu vas · il va · nous allons · vous allez · ils vont",
+   "term": "aller",
+   "german": "gehen oder fahren"
+  },
+  "examples": [
+   {
+    "target": "Je dois aller au travail.",
+    "source": "Ich muss zur Arbeit gehen."
+   },
+   {
+    "target": "Tu veux aller au cinéma ?",
+    "source": "Möchtest du ins Kino gehen?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "venir",
+   "conjugations": [
+    "viens",
+    "viens",
+    "vient",
+    "venons",
+    "venez",
+    "viennent"
+   ],
+   "forms": "je viens · tu viens · il vient · nous venons · vous venez · ils viennent",
+   "term": "venir",
+   "german": "kommen"
+  },
+  "examples": [
+   {
+    "target": "Tu peux venir demain ?",
+    "source": "Kannst du morgen kommen?"
+   },
+   {
+    "target": "Merci de venir ce soir.",
+    "source": "Danke, dass du heute Abend kommst."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "vouloir",
+   "conjugations": [
+    "veux",
+    "veux",
+    "veut",
+    "voulons",
+    "voulez",
+    "veulent"
+   ],
+   "forms": "je veux · tu veux · il veut · nous voulons · vous voulez · ils veulent",
+   "term": "vouloir",
+   "german": "wollen"
+  },
+  "examples": [
+   {
+    "target": "Il semble vouloir partir.",
+    "source": "Er scheint gehen zu wollen."
+   },
+   {
+    "target": "Elle dit vouloir rester.",
+    "source": "Sie sagt, dass sie bleiben möchte."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "pouvoir",
+   "conjugations": [
+    "peux",
+    "peux",
+    "peut",
+    "pouvons",
+    "pouvez",
+    "peuvent"
+   ],
+   "forms": "je peux · tu peux · il peut · nous pouvons · vous pouvez · ils peuvent",
+   "term": "pouvoir",
+   "german": "können"
+  },
+  "examples": [
+   {
+    "target": "Je vais pouvoir venir.",
+    "source": "Ich werde kommen können."
+   },
+   {
+    "target": "Tu vas pouvoir dormir.",
+    "source": "Du wirst schlafen können."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "devoir",
+   "conjugations": [
+    "dois",
+    "dois",
+    "doit",
+    "devons",
+    "devez",
+    "doivent"
+   ],
+   "forms": "je dois · tu dois · il doit · nous devons · vous devez · ils doivent",
+   "term": "devoir",
+   "german": "müssen"
+  },
+  "examples": [
+   {
+    "target": "Je vais devoir partir.",
+    "source": "Ich werde gehen müssen."
+   },
+   {
+    "target": "Nous allons devoir attendre.",
+    "source": "Wir werden warten müssen."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "savoir",
+   "conjugations": [
+    "sais",
+    "sais",
+    "sait",
+    "savons",
+    "savez",
+    "savent"
+   ],
+   "forms": "je sais · tu sais · il sait · nous savons · vous savez · ils savent",
+   "term": "savoir",
+   "german": "wissen"
+  },
+  "examples": [
+   {
+    "target": "Je veux savoir le prix.",
+    "source": "Ich will den Preis wissen."
+   },
+   {
+    "target": "Tu veux savoir pourquoi ?",
+    "source": "Willst du wissen, warum?"
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "connaître",
+   "conjugations": [
+    "connais",
+    "connais",
+    "connaît",
+    "connaissons",
+    "connaissez",
+    "connaissent"
+   ],
+   "forms": "je connais · tu connais · il connaît · nous connaissons · vous connaissez · ils connaissent",
+   "term": "connaître",
+   "german": "kennen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais connaître ton avis.",
+    "source": "Ich würde gern deine Meinung kennen."
+   },
+   {
+    "target": "Il faut connaître les règles.",
+    "source": "Man muss die Regeln kennen."
+   }
+  ]
+ },
+ {
+  "part": "Verb",
+  "band": 4,
+  "entry": {
+   "lemma": "mettre",
+   "conjugations": [
+    "mets",
+    "mets",
+    "met",
+    "mettons",
+    "mettez",
+    "mettent"
+   ],
+   "forms": "je mets · tu mets · il met · nous mettons · vous mettez · ils mettent",
+   "term": "mettre",
+   "german": "legen, stellen oder setzen"
+  },
+  "examples": [
+   {
+    "target": "Je vais mettre la table.",
+    "source": "Ich werde den Tisch decken."
+   },
+   {
+    "target": "Tu peux mettre le lait au frigo ?",
+    "source": "Kannst du die Milch in den Kühlschrank stellen?"
+   }
+  ]
+ }
+]

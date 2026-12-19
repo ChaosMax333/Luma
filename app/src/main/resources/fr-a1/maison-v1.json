@@ -1,0 +1,924 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "maison",
+   "gender": "f",
+   "article": "la",
+   "plural": "maisons",
+   "mass": false,
+   "forms": "feminin · Plural · les maisons",
+   "term": "la maison",
+   "german": "das Haus"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Haus.",
+    "target": "Voici la maison."
+   },
+   {
+    "source": "Wir besichtigen das Haus.",
+    "target": "Nous visitons la maison."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "appartement",
+   "gender": "m",
+   "article": "l’",
+   "plural": "appartements",
+   "mass": false,
+   "forms": "maskulin · Plural · les appartements",
+   "term": "l’appartement",
+   "german": "die Wohnung"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Wohnung.",
+    "target": "Voici l’appartement."
+   },
+   {
+    "source": "Wir besichtigen die Wohnung.",
+    "target": "Nous visitons l’appartement."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chambre",
+   "gender": "f",
+   "article": "la",
+   "plural": "chambres",
+   "mass": false,
+   "forms": "feminin · Plural · les chambres",
+   "term": "la chambre",
+   "german": "das Zimmer"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Zimmer.",
+    "target": "Voici la chambre."
+   },
+   {
+    "source": "Wir besichtigen das Zimmer.",
+    "target": "Nous visitons la chambre."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cuisine",
+   "gender": "f",
+   "article": "la",
+   "plural": "cuisines",
+   "mass": false,
+   "forms": "feminin · Plural · les cuisines",
+   "term": "la cuisine",
+   "german": "die Küche"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Küche.",
+    "target": "Voici la cuisine."
+   },
+   {
+    "source": "Wir besichtigen die Küche.",
+    "target": "Nous visitons la cuisine."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "salon",
+   "gender": "m",
+   "article": "le",
+   "plural": "salons",
+   "mass": false,
+   "forms": "maskulin · Plural · les salons",
+   "term": "le salon",
+   "german": "das Wohnzimmer"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Wohnzimmer.",
+    "target": "Voici le salon."
+   },
+   {
+    "source": "Wir besichtigen das Wohnzimmer.",
+    "target": "Nous visitons le salon."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "salle de bains",
+   "gender": "f",
+   "article": "la",
+   "plural": "salles de bains",
+   "mass": false,
+   "forms": "feminin · Plural · les salles de bains",
+   "term": "la salle de bains",
+   "german": "das Badezimmer"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Badezimmer.",
+    "target": "Voici la salle de bains."
+   },
+   {
+    "source": "Wir besichtigen das Badezimmer.",
+    "target": "Nous visitons la salle de bains."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "jardin",
+   "gender": "m",
+   "article": "le",
+   "plural": "jardins",
+   "mass": false,
+   "forms": "maskulin · Plural · les jardins",
+   "term": "le jardin",
+   "german": "der Garten"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Garten.",
+    "target": "Voici le jardin."
+   },
+   {
+    "source": "Wir besichtigen den Garten.",
+    "target": "Nous visitons le jardin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "balcon",
+   "gender": "m",
+   "article": "le",
+   "plural": "balcons",
+   "mass": false,
+   "forms": "maskulin · Plural · les balcons",
+   "term": "le balcon",
+   "german": "der Balkon"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Balkon.",
+    "target": "Voici le balcon."
+   },
+   {
+    "source": "Wir besichtigen den Balkon.",
+    "target": "Nous visitons le balcon."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "terrasse",
+   "gender": "f",
+   "article": "la",
+   "plural": "terrasses",
+   "mass": false,
+   "forms": "feminin · Plural · les terrasses",
+   "term": "la terrasse",
+   "german": "die Terrasse"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Terrasse.",
+    "target": "Voici la terrasse."
+   },
+   {
+    "source": "Wir besichtigen die Terrasse.",
+    "target": "Nous visitons la terrasse."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "garage",
+   "gender": "m",
+   "article": "le",
+   "plural": "garages",
+   "mass": false,
+   "forms": "maskulin · Plural · les garages",
+   "term": "le garage",
+   "german": "die Garage"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Garage.",
+    "target": "Voici le garage."
+   },
+   {
+    "source": "Wir besichtigen die Garage.",
+    "target": "Nous visitons le garage."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "table",
+   "gender": "f",
+   "article": "la",
+   "plural": "tables",
+   "mass": false,
+   "forms": "feminin · Plural · les tables",
+   "term": "la table",
+   "german": "der Tisch"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Tisch.",
+    "target": "Je vois la table."
+   },
+   {
+    "source": "Wo ist der Tisch?",
+    "target": "Où est la table ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "chaise",
+   "gender": "f",
+   "article": "la",
+   "plural": "chaises",
+   "mass": false,
+   "forms": "feminin · Plural · les chaises",
+   "term": "la chaise",
+   "german": "der Stuhl"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Stuhl.",
+    "target": "Je vois la chaise."
+   },
+   {
+    "source": "Wo ist der Stuhl?",
+    "target": "Où est la chaise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "lit",
+   "gender": "m",
+   "article": "le",
+   "plural": "lits",
+   "mass": false,
+   "forms": "maskulin · Plural · les lits",
+   "term": "le lit",
+   "german": "das Bett"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Bett.",
+    "target": "Je vois le lit."
+   },
+   {
+    "source": "Wo ist das Bett?",
+    "target": "Où est le lit ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "canapé",
+   "gender": "m",
+   "article": "le",
+   "plural": "canapés",
+   "mass": false,
+   "forms": "maskulin · Plural · les canapés",
+   "term": "le canapé",
+   "german": "das Sofa",
+   "synonyms": [
+    "le sofa"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je vois le sofa."
+    ],
+    [
+     "Où est le sofa ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Sofa.",
+    "target": "Je vois le canapé."
+   },
+   {
+    "source": "Wo ist das Sofa?",
+    "target": "Où est le canapé ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "armoire",
+   "gender": "f",
+   "article": "l’",
+   "plural": "armoires",
+   "mass": false,
+   "forms": "feminin · Plural · les armoires",
+   "term": "l’armoire",
+   "german": "der Schrank"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Schrank.",
+    "target": "Je vois l’armoire."
+   },
+   {
+    "source": "Wo ist der Schrank?",
+    "target": "Où est l’armoire ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "lampe",
+   "gender": "f",
+   "article": "la",
+   "plural": "lampes",
+   "mass": false,
+   "forms": "feminin · Plural · les lampes",
+   "term": "la lampe",
+   "german": "die Lampe"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Lampe.",
+    "target": "Je vois la lampe."
+   },
+   {
+    "source": "Wo ist die Lampe?",
+    "target": "Où est la lampe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "miroir",
+   "gender": "m",
+   "article": "le",
+   "plural": "miroirs",
+   "mass": false,
+   "forms": "maskulin · Plural · les miroirs",
+   "term": "le miroir",
+   "german": "der Spiegel"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Spiegel.",
+    "target": "Je vois le miroir."
+   },
+   {
+    "source": "Wo ist der Spiegel?",
+    "target": "Où est le miroir ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "tapis",
+   "gender": "m",
+   "article": "le",
+   "plural": "tapis",
+   "mass": false,
+   "forms": "maskulin · Plural · les tapis",
+   "term": "le tapis",
+   "german": "der Teppich"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Teppich.",
+    "target": "Je vois le tapis."
+   },
+   {
+    "source": "Wo ist der Teppich?",
+    "target": "Où est le tapis ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "fauteuil",
+   "gender": "m",
+   "article": "le",
+   "plural": "fauteuils",
+   "mass": false,
+   "forms": "maskulin · Plural · les fauteuils",
+   "term": "le fauteuil",
+   "german": "der Sessel"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Sessel.",
+    "target": "Je vois le fauteuil."
+   },
+   {
+    "source": "Wo ist der Sessel?",
+    "target": "Où est le fauteuil ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "étagère",
+   "gender": "f",
+   "article": "l’",
+   "plural": "étagères",
+   "mass": false,
+   "forms": "feminin · Plural · les étagères",
+   "term": "l’étagère",
+   "german": "das Regal"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Regal.",
+    "target": "Je vois l’étagère."
+   },
+   {
+    "source": "Wo ist das Regal?",
+    "target": "Où est l’étagère ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "porte",
+   "gender": "f",
+   "article": "la",
+   "plural": "portes",
+   "mass": false,
+   "forms": "feminin · Plural · les portes",
+   "term": "la porte",
+   "german": "die Tür"
+  },
+  "examples": [
+   {
+    "source": "Die Tür ist hier.",
+    "target": "La porte est ici."
+   },
+   {
+    "source": "Ich putze die Tür.",
+    "target": "Je nettoie la porte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "fenêtre",
+   "gender": "f",
+   "article": "la",
+   "plural": "fenêtres",
+   "mass": false,
+   "forms": "feminin · Plural · les fenêtres",
+   "term": "la fenêtre",
+   "german": "das Fenster"
+  },
+  "examples": [
+   {
+    "source": "Das Fenster ist hier.",
+    "target": "La fenêtre est ici."
+   },
+   {
+    "source": "Ich putze das Fenster.",
+    "target": "Je nettoie la fenêtre."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "four",
+   "gender": "m",
+   "article": "le",
+   "plural": "fours",
+   "mass": false,
+   "forms": "maskulin · Plural · les fours",
+   "term": "le four",
+   "german": "der Backofen"
+  },
+  "examples": [
+   {
+    "source": "Der Backofen ist hier.",
+    "target": "Le four est ici."
+   },
+   {
+    "source": "Ich putze den Backofen.",
+    "target": "Je nettoie le four."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "frigo",
+   "gender": "m",
+   "article": "le",
+   "plural": "frigos",
+   "mass": false,
+   "forms": "maskulin · Plural · les frigos",
+   "term": "le frigo",
+   "german": "der Kühlschrank",
+   "synonyms": [
+    "le réfrigérateur"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Le réfrigérateur est ici."
+    ],
+    [
+     "Je nettoie le réfrigérateur."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Der Kühlschrank ist hier.",
+    "target": "Le frigo est ici."
+   },
+   {
+    "source": "Ich putze den Kühlschrank.",
+    "target": "Je nettoie le frigo."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "machine à laver",
+   "gender": "f",
+   "article": "la",
+   "plural": "machines à laver",
+   "mass": false,
+   "forms": "feminin · Plural · les machines à laver",
+   "term": "la machine à laver",
+   "german": "die Waschmaschine"
+  },
+  "examples": [
+   {
+    "source": "Die Waschmaschine ist hier.",
+    "target": "La machine à laver est ici."
+   },
+   {
+    "source": "Ich putze die Waschmaschine.",
+    "target": "Je nettoie la machine à laver."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "douche",
+   "gender": "f",
+   "article": "la",
+   "plural": "douches",
+   "mass": false,
+   "forms": "feminin · Plural · les douches",
+   "term": "la douche",
+   "german": "die Dusche"
+  },
+  "examples": [
+   {
+    "source": "Die Dusche ist hier.",
+    "target": "La douche est ici."
+   },
+   {
+    "source": "Ich putze die Dusche.",
+    "target": "Je nettoie la douche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "évier",
+   "gender": "m",
+   "article": "l’",
+   "plural": "éviers",
+   "mass": false,
+   "forms": "maskulin · Plural · les éviers",
+   "term": "l’évier",
+   "german": "das Spülbecken"
+  },
+  "examples": [
+   {
+    "source": "Das Spülbecken ist hier.",
+    "target": "L’évier est ici."
+   },
+   {
+    "source": "Ich putze das Spülbecken.",
+    "target": "Je nettoie l’évier."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "sol",
+   "gender": "m",
+   "article": "le",
+   "plural": "sols",
+   "mass": false,
+   "forms": "maskulin · Plural · les sols",
+   "term": "le sol",
+   "german": "der Fußboden"
+  },
+  "examples": [
+   {
+    "source": "Der Fußboden ist hier.",
+    "target": "Le sol est ici."
+   },
+   {
+    "source": "Ich putze den Fußboden.",
+    "target": "Je nettoie le sol."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "escalier",
+   "gender": "m",
+   "article": "l’",
+   "plural": "escaliers",
+   "mass": false,
+   "forms": "maskulin · Plural · les escaliers",
+   "term": "l’escalier",
+   "german": "die Treppe"
+  },
+  "examples": [
+   {
+    "source": "Die Treppe ist hier.",
+    "target": "L’escalier est ici."
+   },
+   {
+    "source": "Ich putze die Treppe.",
+    "target": "Je nettoie l’escalier."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "couloir",
+   "gender": "m",
+   "article": "le",
+   "plural": "couloirs",
+   "mass": false,
+   "forms": "maskulin · Plural · les couloirs",
+   "term": "le couloir",
+   "german": "der Flur"
+  },
+  "examples": [
+   {
+    "source": "Der Flur ist hier.",
+    "target": "Le couloir est ici."
+   },
+   {
+    "source": "Ich putze den Flur.",
+    "target": "Je nettoie le couloir."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "faire le ménage",
+   "german": "sauber machen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss sauber machen.",
+    "target": "Je dois faire le ménage."
+   },
+   {
+    "source": "Ich kann morgen sauber machen.",
+    "target": "Je peux faire le ménage demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "passer l’aspirateur",
+   "german": "staubsaugen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss staubsaugen.",
+    "target": "Je dois passer l’aspirateur."
+   },
+   {
+    "source": "Ich kann morgen staubsaugen.",
+    "target": "Je peux passer l’aspirateur demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "ranger ma chambre",
+   "german": "mein Zimmer aufräumen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss mein Zimmer aufräumen.",
+    "target": "Je dois ranger ma chambre."
+   },
+   {
+    "source": "Ich kann morgen mein Zimmer aufräumen.",
+    "target": "Je peux ranger ma chambre demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "ouvrir la fenêtre",
+   "german": "das Fenster öffnen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss das Fenster öffnen.",
+    "target": "Je dois ouvrir la fenêtre."
+   },
+   {
+    "source": "Ich kann morgen das Fenster öffnen.",
+    "target": "Je peux ouvrir la fenêtre demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "fermer la porte",
+   "german": "die Tür schließen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss die Tür schließen.",
+    "target": "Je dois fermer la porte."
+   },
+   {
+    "source": "Ich kann morgen die Tür schließen.",
+    "target": "Je peux fermer la porte demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "faire le lit",
+   "german": "das Bett machen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss das Bett machen.",
+    "target": "Je dois faire le lit."
+   },
+   {
+    "source": "Ich kann morgen das Bett machen.",
+    "target": "Je peux faire le lit demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "sortir la poubelle",
+   "german": "den Müll rausbringen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss den Müll rausbringen.",
+    "target": "Je dois sortir la poubelle."
+   },
+   {
+    "source": "Ich kann morgen den Müll rausbringen.",
+    "target": "Je peux sortir la poubelle demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "laver le linge",
+   "german": "die Wäsche waschen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss die Wäsche waschen.",
+    "target": "Je dois laver le linge."
+   },
+   {
+    "source": "Ich kann morgen die Wäsche waschen.",
+    "target": "Je peux laver le linge demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "arroser les plantes",
+   "german": "die Pflanzen gießen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss die Pflanzen gießen.",
+    "target": "Je dois arroser les plantes."
+   },
+   {
+    "source": "Ich kann morgen die Pflanzen gießen.",
+    "target": "Je peux arroser les plantes demain."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "changer les draps",
+   "german": "die Bettwäsche wechseln"
+  },
+  "examples": [
+   {
+    "source": "Ich muss die Bettwäsche wechseln.",
+    "target": "Je dois changer les draps."
+   },
+   {
+    "source": "Ich kann morgen die Bettwäsche wechseln.",
+    "target": "Je peux changer les draps demain."
+   }
+  ]
+ }
+]

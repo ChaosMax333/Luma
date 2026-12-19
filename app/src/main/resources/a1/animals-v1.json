@@ -1,0 +1,276 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I see *.",
+    "de": "Ich sehe *.",
+    "more": "Can you see * near the tree?",
+    "other": "Siehst du * beim Baum?",
+    "words": [
+      {
+        "term": "a horse",
+        "german": "ein Pferd",
+        "forms": "Plural · horses"
+      },
+      {
+        "term": "a cow",
+        "german": "eine Kuh",
+        "forms": "Plural · cows"
+      },
+      {
+        "term": "a sheep",
+        "german": "ein Schaf",
+        "forms": "Plural · sheep"
+      },
+      {
+        "term": "a goat",
+        "german": "eine Ziege",
+        "forms": "Plural · goats"
+      },
+      {
+        "term": "a pig",
+        "german": "ein Schwein",
+        "forms": "Plural · pigs"
+      },
+      {
+        "term": "a hen",
+        "german": "ein Huhn",
+        "forms": "Plural · hens"
+      },
+      {
+        "term": "a rabbit",
+        "german": "ein Kaninchen",
+        "forms": "Plural · rabbits"
+      },
+      {
+        "term": "a donkey",
+        "german": "ein Esel",
+        "translation": "Ich sehe einen Esel.",
+        "other": "Siehst du einen Esel beim Baum?",
+        "forms": "Plural · donkeys"
+      },
+      {
+        "term": "a goose",
+        "german": "eine Gans",
+        "forms": "Plural · geese"
+      },
+      {
+        "term": "a frog",
+        "german": "ein Frosch",
+        "translation": "Ich sehe einen Frosch.",
+        "other": "Siehst du einen Frosch beim Baum?",
+        "forms": "Plural · frogs"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Look at the *!",
+    "de": "Schau dir * an!",
+    "more": "Can you find the * in the picture?",
+    "other": "Findest du * auf dem Bild?",
+    "words": [
+      {
+        "term": "lion",
+        "german": "der Löwe",
+        "translation": "Schau dir den Löwen an!",
+        "other": "Findest du den Löwen auf dem Bild?",
+        "forms": "Plural · lions"
+      },
+      {
+        "term": "tiger",
+        "german": "der Tiger",
+        "translation": "Schau dir den Tiger an!",
+        "other": "Findest du den Tiger auf dem Bild?",
+        "forms": "Plural · tigers"
+      },
+      {
+        "term": "elephant",
+        "german": "der Elefant",
+        "translation": "Schau dir den Elefanten an!",
+        "other": "Findest du den Elefanten auf dem Bild?",
+        "forms": "Plural · elephants"
+      },
+      {
+        "term": "bear",
+        "german": "der Bär",
+        "translation": "Schau dir den Bären an!",
+        "other": "Findest du den Bären auf dem Bild?",
+        "forms": "Plural · bears"
+      },
+      {
+        "term": "monkey",
+        "german": "der Affe",
+        "translation": "Schau dir den Affen an!",
+        "other": "Findest du den Affen auf dem Bild?",
+        "forms": "Plural · monkeys"
+      },
+      {
+        "term": "snake",
+        "german": "die Schlange",
+        "forms": "Plural · snakes"
+      },
+      {
+        "term": "giraffe",
+        "german": "die Giraffe",
+        "forms": "Plural · giraffes"
+      },
+      {
+        "term": "zebra",
+        "german": "das Zebra",
+        "forms": "Plural · zebras"
+      },
+      {
+        "term": "wolf",
+        "german": "der Wolf",
+        "forms": "Plural · wolves",
+        "translation": "Schau dir den Wolf an!",
+        "other": "Findest du den Wolf auf dem Bild?"
+      },
+      {
+        "term": "panda",
+        "german": "der Panda",
+        "translation": "Schau dir den Panda an!",
+        "other": "Findest du den Panda auf dem Bild?",
+        "forms": "Plural · pandas"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "There's * outside.",
+    "de": "Draußen ist *.",
+    "more": "I think there's * in the garden.",
+    "other": "Ich glaube, im Garten ist *.",
+    "words": [
+      {
+        "term": "a bee",
+        "german": "eine Biene",
+        "forms": "Plural · bees"
+      },
+      {
+        "term": "a butterfly",
+        "german": "ein Schmetterling",
+        "forms": "Plural · butterflies"
+      },
+      {
+        "term": "a spider",
+        "german": "eine Spinne",
+        "forms": "Plural · spiders"
+      },
+      {
+        "term": "a fly",
+        "german": "eine Fliege",
+        "forms": "Plural · flies"
+      },
+      {
+        "term": "an ant",
+        "german": "eine Ameise",
+        "forms": "Plural · ants"
+      },
+      {
+        "term": "a snail",
+        "german": "eine Schnecke",
+        "forms": "Plural · snails"
+      },
+      {
+        "term": "a worm",
+        "german": "ein Wurm",
+        "forms": "Plural · worms"
+      },
+      {
+        "term": "a squirrel",
+        "german": "ein Eichhörnchen",
+        "forms": "Plural · squirrels"
+      },
+      {
+        "term": "a hedgehog",
+        "german": "ein Igel",
+        "forms": "Plural · hedgehogs"
+      },
+      {
+        "term": "a duckling",
+        "german": "ein Entenküken",
+        "forms": "Plural · ducklings"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "We walk past the *.",
+    "de": "Wir gehen an * vorbei.",
+    "more": "Let's meet by the * tomorrow.",
+    "other": "Treffen wir uns morgen bei *!",
+    "words": [
+      {
+        "term": "lake",
+        "german": "der See",
+        "translation": "Wir gehen an dem See vorbei.",
+        "other": "Treffen wir uns morgen bei dem See!",
+        "forms": "Plural · lakes"
+      },
+      {
+        "term": "river",
+        "german": "der Fluss",
+        "translation": "Wir gehen an dem Fluss vorbei.",
+        "other": "Treffen wir uns morgen bei dem Fluss!",
+        "forms": "Plural · rivers"
+      },
+      {
+        "term": "tree",
+        "german": "der Baum",
+        "translation": "Wir gehen an dem Baum vorbei.",
+        "other": "Treffen wir uns morgen bei dem Baum!",
+        "forms": "Plural · trees"
+      },
+      {
+        "term": "forest",
+        "german": "der Wald",
+        "translation": "Wir gehen an dem Wald vorbei.",
+        "other": "Treffen wir uns morgen bei dem Wald!",
+        "forms": "Plural · forests"
+      },
+      {
+        "term": "mountain",
+        "german": "der Berg",
+        "translation": "Wir gehen an dem Berg vorbei.",
+        "other": "Treffen wir uns morgen bei dem Berg!",
+        "forms": "Plural · mountains"
+      },
+      {
+        "term": "field",
+        "german": "das Feld",
+        "translation": "Wir gehen an dem Feld vorbei.",
+        "other": "Treffen wir uns morgen bei dem Feld!",
+        "forms": "Plural · fields"
+      },
+      {
+        "term": "wooden bridge",
+        "german": "die Holzbrücke",
+        "translation": "Wir gehen an der Holzbrücke vorbei.",
+        "other": "Treffen wir uns morgen bei der Holzbrücke!",
+        "forms": "Plural · wooden bridges"
+      },
+      {
+        "term": "pond",
+        "german": "der Teich",
+        "translation": "Wir gehen an dem Teich vorbei.",
+        "other": "Treffen wir uns morgen bei dem Teich!",
+        "forms": "Plural · ponds"
+      },
+      {
+        "term": "waterfall",
+        "german": "der Wasserfall",
+        "translation": "Wir gehen an dem Wasserfall vorbei.",
+        "other": "Treffen wir uns morgen bei dem Wasserfall!",
+        "forms": "Plural · waterfalls"
+      },
+      {
+        "term": "hill",
+        "german": "der Hügel",
+        "translation": "Wir gehen an dem Hügel vorbei.",
+        "other": "Treffen wir uns morgen bei dem Hügel!",
+        "forms": "Plural · hills"
+      }
+    ]
+  }
+]

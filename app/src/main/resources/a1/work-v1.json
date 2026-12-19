@@ -1,0 +1,218 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "He is *.",
+    "de": "Er ist *.",
+    "more": "My brother wants to be *.",
+    "other": "Mein Bruder möchte * werden.",
+    "words": [
+      {
+        "term": "a doctor",
+        "german": "Arzt",
+        "forms": "Plural · doctors"
+      },
+      {
+        "term": "a nurse",
+        "german": "Krankenpfleger",
+        "forms": "Plural · nurses"
+      },
+      {
+        "term": "a waiter",
+        "german": "Kellner",
+        "forms": "Plural · waiters"
+      },
+      {
+        "term": "a farmer",
+        "german": "Landwirt",
+        "forms": "Plural · farmers"
+      },
+      {
+        "term": "a baker",
+        "german": "Bäcker",
+        "forms": "Plural · bakers"
+      },
+      {
+        "term": "a pilot",
+        "german": "Pilot",
+        "forms": "Plural · pilots"
+      },
+      {
+        "term": "a police officer",
+        "german": "Polizist",
+        "forms": "Plural · police officers"
+      },
+      {
+        "term": "a mechanic",
+        "german": "Mechaniker",
+        "forms": "Plural · mechanics"
+      },
+      {
+        "term": "a dentist",
+        "german": "Zahnarzt",
+        "forms": "Plural · dentists"
+      },
+      {
+        "term": "a shop assistant",
+        "german": "Verkäufer",
+        "forms": "Plural · shop assistants"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "She works *.",
+    "de": "Sie arbeitet *.",
+    "more": "Does your friend work * too?",
+    "other": "Arbeitet deine Freundin auch *?",
+    "words": [
+      {
+        "term": "in an office",
+        "german": "in einem Büro"
+      },
+      {
+        "term": "in a restaurant",
+        "german": "in einem Restaurant"
+      },
+      {
+        "term": "in a factory",
+        "german": "in einer Fabrik"
+      },
+      {
+        "term": "on a farm",
+        "german": "auf einem Bauernhof"
+      },
+      {
+        "term": "in a hospital",
+        "german": "in einem Krankenhaus"
+      },
+      {
+        "term": "in a hotel",
+        "german": "in einem Hotel"
+      },
+      {
+        "term": "at the airport",
+        "german": "am Flughafen"
+      },
+      {
+        "term": "in a café",
+        "german": "in einem Café"
+      },
+      {
+        "term": "in a small shop",
+        "german": "in einem kleinen Laden"
+      },
+      {
+        "term": "from home",
+        "german": "von zu Hause aus"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "We need to *.",
+    "de": "Wir müssen *.",
+    "more": "Can we * before lunch?",
+    "other": "Können wir vor dem Mittagessen *?",
+    "words": [
+      {
+        "term": "start work",
+        "german": "mit der Arbeit anfangen"
+      },
+      {
+        "term": "finish work",
+        "german": "Feierabend machen"
+      },
+      {
+        "term": "answer the phone",
+        "german": "ans Telefon gehen"
+      },
+      {
+        "term": "check our emails",
+        "german": "unsere E-Mails prüfen"
+      },
+      {
+        "term": "help a customer",
+        "german": "einem Kunden helfen"
+      },
+      {
+        "term": "have a meeting",
+        "german": "eine Besprechung abhalten"
+      },
+      {
+        "term": "talk to the manager",
+        "german": "mit der Leitung sprechen"
+      },
+      {
+        "term": "make a phone call",
+        "german": "telefonieren"
+      },
+      {
+        "term": "write a note",
+        "german": "eine Notiz schreiben"
+      },
+      {
+        "term": "plan the day",
+        "german": "den Tag planen"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "The * is important.",
+    "de": "* ist wichtig.",
+    "more": "Is the * ready yet?",
+    "other": "Ist * schon fertig?",
+    "words": [
+      {
+        "term": "contract",
+        "german": "der Vertrag",
+        "forms": "Plural · contracts"
+      },
+      {
+        "term": "report",
+        "german": "der Bericht",
+        "forms": "Plural · reports"
+      },
+      {
+        "term": "timetable",
+        "german": "der Zeitplan",
+        "forms": "Plural · timetables"
+      },
+      {
+        "term": "message",
+        "german": "die Nachricht",
+        "forms": "Plural · messages"
+      },
+      {
+        "term": "email",
+        "german": "die E-Mail",
+        "forms": "Plural · emails"
+      },
+      {
+        "term": "menu",
+        "german": "die Speisekarte",
+        "forms": "Plural · menus"
+      },
+      {
+        "term": "plan",
+        "german": "der Plan",
+        "forms": "Plural · plans"
+      },
+      {
+        "term": "order",
+        "german": "die Bestellung",
+        "forms": "Plural · orders"
+      },
+      {
+        "term": "project",
+        "german": "das Projekt",
+        "forms": "Plural · projects"
+      },
+      {
+        "term": "invitation",
+        "german": "die Einladung",
+        "forms": "Plural · invitations"
+      }
+    ]
+  }
+]

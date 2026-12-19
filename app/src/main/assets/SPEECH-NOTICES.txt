@@ -1,0 +1,14 @@
+Vosk Android 0.3.75
+https://github.com/alphacep/vosk-api
+Alpha Cephei Inc.
+
+vosk-model-small-en-us-0.15 (unmodified archive)
+Copyright 2020 Alpha Cephei Inc.
+https://alphacephei.com/vosk/models
+
+Java Native Access 5.18.1
+https://github.com/java-native-access/jna
+JNA contributors
+
+These components are used under the Apache License, Version 2.0.
+The license is included in Apache-2.0.txt.

@@ -1,0 +1,224 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I like *.",
+    "de": "Ich mag *.",
+    "more": "Would you like some * for breakfast?",
+    "other": "Möchtest du * zum Frühstück?",
+    "words": [
+      {
+        "term": "butter",
+        "german": "Butter",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "toast",
+        "german": "Toast"
+      },
+      {
+        "term": "jam",
+        "german": "Marmelade"
+      },
+      {
+        "term": "yoghurt",
+        "german": "Joghurt"
+      },
+      {
+        "term": "fruit",
+        "german": "Obst"
+      },
+      {
+        "term": "porridge",
+        "german": "Haferbrei"
+      },
+      {
+        "term": "bacon",
+        "german": "Speck",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "ham",
+        "german": "Schinken"
+      },
+      {
+        "term": "cereal",
+        "german": "Frühstücksflocken"
+      },
+      {
+        "term": "cream cheese",
+        "german": "Frischkäse"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "We eat *.",
+    "de": "Wir essen *.",
+    "more": "Do you like * with rice?",
+    "other": "Magst du * mit Reis?",
+    "words": [
+      {
+        "term": "beef",
+        "german": "Rindfleisch"
+      },
+      {
+        "term": "pork",
+        "german": "Schweinefleisch"
+      },
+      {
+        "term": "meat",
+        "german": "Fleisch"
+      },
+      {
+        "term": "tofu",
+        "german": "Tofu"
+      },
+      {
+        "term": "peas",
+        "german": "Erbsen",
+        "forms": "Singular · pea"
+      },
+      {
+        "term": "beans",
+        "german": "Bohnen",
+        "forms": "Singular · bean"
+      },
+      {
+        "term": "mushrooms",
+        "german": "Pilze",
+        "forms": "Singular · mushroom"
+      },
+      {
+        "term": "spinach",
+        "german": "Spinat"
+      },
+      {
+        "term": "broccoli",
+        "german": "Brokkoli"
+      },
+      {
+        "term": "corn",
+        "german": "Mais"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "We have *.",
+    "de": "Wir haben *.",
+    "more": "Could I have some *, please?",
+    "other": "Könnte ich bitte etwas * haben?",
+    "words": [
+      {
+        "term": "lemonade",
+        "german": "Limonade"
+      },
+      {
+        "term": "apple juice",
+        "german": "Apfelsaft"
+      },
+      {
+        "term": "mineral water",
+        "german": "Mineralwasser"
+      },
+      {
+        "term": "iced tea",
+        "german": "Eistee"
+      },
+      {
+        "term": "cola",
+        "german": "Cola"
+      },
+      {
+        "term": "tap water",
+        "german": "Leitungswasser",
+        "synonyms": [
+          "water from the tap"
+        ],
+        "forms": "In dieser Bedeutung meist nicht zählbar",
+        "sentenceAlternatives": [
+          [
+            "We have water from the tap."
+          ],
+          [
+            "Could I have some water from the tap, please?"
+          ]
+        ]
+      },
+      {
+        "term": "green tea",
+        "german": "Grüntee"
+      },
+      {
+        "term": "black tea",
+        "german": "Schwarztee"
+      },
+      {
+        "term": "oat milk",
+        "german": "Hafermilch",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "cocoa",
+        "german": "Kakao"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I buy *.",
+    "de": "Ich kaufe *.",
+    "more": "Do you sell * here?",
+    "other": "Verkaufen Sie hier *?",
+    "words": [
+      {
+        "term": "grapes",
+        "german": "Weintrauben",
+        "forms": "Singular · grape"
+      },
+      {
+        "term": "peaches",
+        "german": "Pfirsiche",
+        "forms": "Singular · peach"
+      },
+      {
+        "term": "lemons",
+        "german": "Zitronen",
+        "forms": "Singular · lemon"
+      },
+      {
+        "term": "oranges",
+        "german": "Orangen",
+        "forms": "Singular · orange"
+      },
+      {
+        "term": "plums",
+        "german": "Pflaumen",
+        "forms": "Singular · plum"
+      },
+      {
+        "term": "nuts",
+        "german": "Nüsse"
+      },
+      {
+        "term": "melons",
+        "german": "Melonen"
+      },
+      {
+        "term": "raspberries",
+        "german": "Himbeeren",
+        "forms": "Singular · raspberry"
+      },
+      {
+        "term": "blueberries",
+        "german": "Heidelbeeren",
+        "forms": "Singular · blueberry"
+      },
+      {
+        "term": "pineapples",
+        "german": "Ananas",
+        "forms": "Singular · pineapple"
+      }
+    ]
+  }
+]

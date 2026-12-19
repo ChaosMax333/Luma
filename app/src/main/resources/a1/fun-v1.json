@@ -1,0 +1,227 @@
+[
+  {
+    "pos": "Verbgruppe",
+    "en": "I'd love to *.",
+    "de": "Ich möchte sehr gern *.",
+    "more": "Would you like to * with friends?",
+    "other": "Möchtest du mit Freunden *?",
+    "words": [
+      {
+        "term": "play football",
+        "german": "Fußball spielen"
+      },
+      {
+        "term": "play basketball",
+        "german": "Basketball spielen"
+      },
+      {
+        "term": "play volleyball",
+        "german": "Volleyball spielen"
+      },
+      {
+        "term": "play chess",
+        "german": "Schach spielen"
+      },
+      {
+        "term": "ride a bike",
+        "german": "Rad fahren"
+      },
+      {
+        "term": "go swimming",
+        "german": "schwimmen gehen"
+      },
+      {
+        "term": "go running",
+        "german": "laufen gehen"
+      },
+      {
+        "term": "go camping",
+        "german": "campen gehen"
+      },
+      {
+        "term": "watch a match",
+        "german": "ein Spiel ansehen"
+      },
+      {
+        "term": "go fishing",
+        "german": "angeln gehen"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I'd like to *.",
+    "de": "Ich möchte gern *.",
+    "more": "Do you want to * tonight?",
+    "other": "Möchtest du heute Abend *?",
+    "words": [
+      {
+        "term": "play the piano",
+        "german": "Klavier spielen"
+      },
+      {
+        "term": "play the guitar",
+        "german": "Gitarre spielen"
+      },
+      {
+        "term": "sing a song",
+        "german": "ein Lied singen"
+      },
+      {
+        "term": "watch TV",
+        "german": "fernsehen"
+      },
+      {
+        "term": "listen to music",
+        "german": "Musik hören"
+      },
+      {
+        "term": "read a story",
+        "german": "eine Geschichte lesen"
+      },
+      {
+        "term": "take photos",
+        "german": "Fotos machen"
+      },
+      {
+        "term": "paint a picture",
+        "german": "ein Bild malen"
+      },
+      {
+        "term": "make a video",
+        "german": "ein Video machen"
+      },
+      {
+        "term": "dance to music",
+        "german": "zu Musik tanzen"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I need *.",
+    "de": "Ich brauche *.",
+    "more": "Have you got * at home?",
+    "other": "Hast du * zu Hause?",
+    "words": [
+      {
+        "term": "a ball",
+        "german": "ein Ball",
+        "translation": "Ich brauche einen Ball.",
+        "other": "Hast du einen Ball zu Hause?",
+        "forms": "Plural · balls"
+      },
+      {
+        "term": "a racket",
+        "german": "ein Schläger",
+        "translation": "Ich brauche einen Schläger.",
+        "other": "Hast du einen Schläger zu Hause?",
+        "forms": "Plural · rackets"
+      },
+      {
+        "term": "a bike",
+        "german": "ein Fahrrad",
+        "forms": "Plural · bikes"
+      },
+      {
+        "term": "a helmet",
+        "german": "ein Helm",
+        "translation": "Ich brauche einen Helm.",
+        "other": "Hast du einen Helm zu Hause?",
+        "forms": "Plural · helmets"
+      },
+      {
+        "term": "a tent",
+        "german": "ein Zelt",
+        "forms": "Plural · tents"
+      },
+      {
+        "term": "a sleeping bag",
+        "german": "ein Schlafsack",
+        "translation": "Ich brauche einen Schlafsack.",
+        "other": "Hast du einen Schlafsack zu Hause?",
+        "forms": "Plural · sleeping bags"
+      },
+      {
+        "term": "a camera",
+        "german": "eine Kamera",
+        "forms": "Plural · cameras"
+      },
+      {
+        "term": "a guitar",
+        "german": "eine Gitarre",
+        "forms": "Plural · guitars"
+      },
+      {
+        "term": "a drum",
+        "german": "eine Trommel",
+        "forms": "Plural · drums"
+      },
+      {
+        "term": "a kite",
+        "german": "ein Drachen",
+        "translation": "Ich brauche einen Drachen.",
+        "other": "Hast du einen Drachen zu Hause?",
+        "forms": "Plural · kites"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "The * starts at seven.",
+    "de": "* beginnt um sieben.",
+    "more": "When does the * end?",
+    "other": "Wann endet *?",
+    "words": [
+      {
+        "term": "concert",
+        "german": "das Konzert",
+        "forms": "Plural · concerts"
+      },
+      {
+        "term": "party",
+        "german": "die Party",
+        "forms": "Plural · parties"
+      },
+      {
+        "term": "show",
+        "german": "die Show",
+        "forms": "Plural · shows"
+      },
+      {
+        "term": "game",
+        "german": "das Spiel",
+        "forms": "Plural · games"
+      },
+      {
+        "term": "race",
+        "german": "das Rennen",
+        "forms": "Plural · races"
+      },
+      {
+        "term": "dance class",
+        "german": "der Tanzkurs",
+        "forms": "Plural · dance classes"
+      },
+      {
+        "term": "festival",
+        "german": "das Fest",
+        "forms": "Plural · festivals"
+      },
+      {
+        "term": "basketball match",
+        "german": "das Basketballspiel",
+        "forms": "Plural · basketball matches"
+      },
+      {
+        "term": "picnic",
+        "german": "das Picknick",
+        "forms": "Plural · picnics"
+      },
+      {
+        "term": "football training",
+        "german": "das Fußballtraining"
+      }
+    ]
+  }
+]

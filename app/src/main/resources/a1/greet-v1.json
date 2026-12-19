@@ -1,0 +1,356 @@
+[
+  {
+    "pos": "Gruß",
+    "en": "I say “*”.",
+    "de": "Ich sage „*“.",
+    "more": "Ben smiles and says “*”.",
+    "other": "Ben lächelt und sagt „*“.",
+    "words": [
+      {
+        "term": "Hi",
+        "german": "Hallo",
+        "alternatives": [
+          "Hi",
+          "Servus"
+        ],
+        "example": "Hi, I'm Max.",
+        "translation": "Hallo, ich bin Max."
+      },
+      {
+        "term": "Good morning",
+        "german": "Guten Morgen",
+        "synonyms": [
+          "Morning"
+        ],
+        "example": "Good morning, how are you?",
+        "translation": "Guten Morgen, wie geht es dir?",
+        "sentenceAlternatives": [
+          [
+            "Morning! How are you?"
+          ],
+          [
+            "Ben smiles and says “Morning”."
+          ]
+        ]
+      },
+      {
+        "term": "Good afternoon",
+        "german": "Guten Tag",
+        "example": "Good afternoon, Mrs Green.",
+        "translation": "Guten Tag, Frau Green."
+      },
+      {
+        "term": "Good evening",
+        "german": "Guten Abend",
+        "example": "Good evening, everyone!",
+        "translation": "Guten Abend zusammen!"
+      },
+      {
+        "term": "Good night",
+        "german": "Gute Nacht",
+        "example": "Good night and sweet dreams!",
+        "translation": "Gute Nacht und süße Träume!"
+      },
+      {
+        "term": "See you later",
+        "german": "Bis später",
+        "example": "See you later at the park.",
+        "translation": "Bis später im Park."
+      },
+      {
+        "term": "See you tomorrow",
+        "german": "Bis morgen",
+        "example": "See you tomorrow at school!",
+        "translation": "Bis morgen in der Schule!"
+      },
+      {
+        "term": "Welcome",
+        "german": "Willkommen",
+        "example": "Welcome to our home!",
+        "translation": "Willkommen bei uns zu Hause!"
+      },
+      {
+        "term": "Take care",
+        "german": "Mach’s gut",
+        "alternatives": [
+          "Pass auf dich auf"
+        ],
+        "example": "Take care on your way home.",
+        "translation": "Pass auf dem Heimweg auf dich auf."
+      },
+      {
+        "term": "See you soon",
+        "german": "Bis bald",
+        "example": "I hope to see you soon.",
+        "translation": "Ich hoffe, dich bald zu sehen."
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "Anna says “*”.",
+    "de": "Anna sagt „*“.",
+    "more": "I often say “*” to my friends.",
+    "other": "Ich sage meinen Freunden oft „*“.",
+    "words": [
+      {
+        "term": "Thank you",
+        "german": "Danke",
+        "synonyms": [
+          "Thanks"
+        ],
+        "alternatives": [
+          "Vielen Dank",
+          "Danke schön"
+        ],
+        "example": "Thank you for your help.",
+        "translation": "Danke für deine Hilfe.",
+        "sentenceAlternatives": [
+          [
+            "Thanks for your help."
+          ],
+          [
+            "I often say “Thanks” to my friends."
+          ]
+        ]
+      },
+      {
+        "term": "You're welcome",
+        "german": "Gern geschehen",
+        "example": "You're welcome, Anna.",
+        "translation": "Gern geschehen, Anna."
+      },
+      {
+        "term": "I'm sorry",
+        "german": "Es tut mir leid",
+        "synonyms": [
+          "Sorry"
+        ],
+        "example": "I'm sorry I'm late.",
+        "translation": "Es tut mir leid, dass ich zu spät bin.",
+        "sentenceAlternatives": [
+          [
+            "Sorry I'm late."
+          ],
+          [
+            "I often say “Sorry” to my friends."
+          ]
+        ]
+      },
+      {
+        "term": "No problem",
+        "german": "Kein Problem",
+        "alternatives": [
+          "Kein Problem!"
+        ],
+        "example": "No problem. I can wait.",
+        "translation": "Kein Problem, ich kann warten."
+      },
+      {
+        "term": "Nice to meet you",
+        "german": "Schön, dich kennenzulernen",
+        "example": "Nice to meet you, Sam.",
+        "translation": "Schön, dich kennenzulernen, Sam."
+      },
+      {
+        "term": "That's fine",
+        "german": "Das ist in Ordnung",
+        "example": "That's fine with me.",
+        "translation": "Für mich ist das in Ordnung."
+      },
+      {
+        "term": "Good luck",
+        "german": "Viel Glück",
+        "example": "Good luck with your test!",
+        "translation": "Viel Glück bei deiner Prüfung!"
+      },
+      {
+        "term": "Happy birthday",
+        "german": "Alles Gute zum Geburtstag",
+        "example": "Happy birthday, Ben!",
+        "translation": "Alles Gute zum Geburtstag, Ben!"
+      },
+      {
+        "term": "Well done",
+        "german": "Gut gemacht",
+        "example": "Well done! You got it right!",
+        "translation": "Gut gemacht, du hast es richtig gelöst!"
+      },
+      {
+        "term": "Have a nice day",
+        "german": "Einen schönen Tag noch",
+        "synonyms": [
+          "Have a good day"
+        ],
+        "example": "Have a nice day at school!",
+        "translation": "Ich wünsche dir einen schönen Tag in der Schule!",
+        "sentenceAlternatives": [
+          [
+            "Have a good day at school!"
+          ],
+          [
+            "I often say “Have a good day” to my friends."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Please check the *.",
+    "de": "Überprüfe bitte die Angabe „*“.",
+    "more": "What is your *?",
+    "other": "Wie lautet die Angabe zu „*“?",
+    "words": [
+      {
+        "term": "first name",
+        "german": "Vorname",
+        "synonyms": [
+          "given name"
+        ],
+        "other": "Wie ist dein Vorname?",
+        "forms": "Plural · first names",
+        "sentenceAlternatives": [
+          [
+            "Please check the given name."
+          ],
+          [
+            "What is your given name?"
+          ]
+        ]
+      },
+      {
+        "term": "last name",
+        "german": "Nachname",
+        "synonyms": [
+          "surname"
+        ],
+        "alternatives": [
+          "Familienname"
+        ],
+        "other": "Wie ist dein Nachname?",
+        "forms": "Plural · last names",
+        "sentenceAlternatives": [
+          [
+            "Please check the surname."
+          ],
+          [
+            "What is your surname?"
+          ]
+        ]
+      },
+      {
+        "term": "nickname",
+        "german": "Spitzname",
+        "other": "Wie ist dein Spitzname?",
+        "forms": "Plural · nicknames"
+      },
+      {
+        "term": "postcode",
+        "german": "Postleitzahl",
+        "synonyms": [
+          "zip code"
+        ],
+        "other": "Wie lautet deine Postleitzahl?",
+        "forms": "Plural · postcodes",
+        "sentenceAlternatives": [
+          [
+            "Please check the zip code."
+          ],
+          [
+            "What is your zip code?"
+          ]
+        ]
+      },
+      {
+        "term": "phone number",
+        "german": "Telefonnummer",
+        "other": "Wie lautet deine Telefonnummer?",
+        "forms": "Plural · phone numbers"
+      },
+      {
+        "term": "address",
+        "german": "Adresse",
+        "other": "Wie lautet deine Adresse?",
+        "forms": "Plural · addresses"
+      },
+      {
+        "term": "email address",
+        "german": "E-Mail-Adresse",
+        "other": "Wie lautet deine E-Mail-Adresse?",
+        "forms": "Plural · email addresses"
+      },
+      {
+        "term": "date of birth",
+        "german": "Geburtsdatum",
+        "other": "Wie lautet dein Geburtsdatum?",
+        "forms": "Plural · dates of birth"
+      },
+      {
+        "term": "age",
+        "german": "Alter",
+        "other": "Wie alt bist du?",
+        "example": "Please check the age.",
+        "translation": "Bitte prüfe das Alter."
+      },
+      {
+        "term": "home town",
+        "german": "Heimatort",
+        "alternatives": [
+          "Heimatstadt"
+        ],
+        "other": "Wie heißt dein Heimatort?",
+        "forms": "Plural · home towns"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "I am *.",
+    "de": "Ich bin *.",
+    "more": "Are you * too?",
+    "other": "Bist du auch *?",
+    "words": [
+      {
+        "term": "new here",
+        "german": "neu hier"
+      },
+      {
+        "term": "here on holiday",
+        "german": "hier im Urlaub"
+      },
+      {
+        "term": "here for work",
+        "german": "beruflich hier"
+      },
+      {
+        "term": "from London",
+        "german": "aus London"
+      },
+      {
+        "term": "at school",
+        "german": "in der Schule"
+      },
+      {
+        "term": "at university",
+        "german": "an der Uni"
+      },
+      {
+        "term": "on my own",
+        "german": "allein"
+      },
+      {
+        "term": "with friends",
+        "german": "mit Freunden"
+      },
+      {
+        "term": "in a hurry",
+        "german": "in Eile"
+      },
+      {
+        "term": "free today",
+        "german": "heute frei"
+      }
+    ]
+  }
+]

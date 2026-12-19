@@ -1,0 +1,22 @@
+.gradle/
+.idea/
+.tools/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+.kotlin/
+dist/
+# Local credentials and tool configuration
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+*.pem
+# Independent BetterType fork with its own Git history
+/luma-grammar-core/

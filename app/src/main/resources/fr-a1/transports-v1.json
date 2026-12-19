@@ -1,0 +1,908 @@
+[
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en bus",
+   "german": "mit dem Bus",
+   "synonyms": [
+    "en autobus"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je vais au travail en autobus."
+    ],
+    [
+     "On rentre en autobus ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Bus zur Arbeit.",
+    "target": "Je vais au travail en bus."
+   },
+   {
+    "source": "Fahren wir mit dem Bus nach Hause?",
+    "target": "On rentre en bus ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en train",
+   "german": "mit dem Zug"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Zug zur Arbeit.",
+    "target": "Je vais au travail en train."
+   },
+   {
+    "source": "Fahren wir mit dem Zug nach Hause?",
+    "target": "On rentre en train ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en métro",
+   "german": "mit der U-Bahn"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit der U-Bahn zur Arbeit.",
+    "target": "Je vais au travail en métro."
+   },
+   {
+    "source": "Fahren wir mit der U-Bahn nach Hause?",
+    "target": "On rentre en métro ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en tram",
+   "german": "mit der Straßenbahn",
+   "synonyms": [
+    "en tramway"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je vais au travail en tramway."
+    ],
+    [
+     "On rentre en tramway ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit der Straßenbahn zur Arbeit.",
+    "target": "Je vais au travail en tram."
+   },
+   {
+    "source": "Fahren wir mit der Straßenbahn nach Hause?",
+    "target": "On rentre en tram ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "à vélo",
+   "german": "mit dem Fahrrad",
+   "synonyms": [
+    "à bicyclette"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je vais au travail à bicyclette."
+    ],
+    [
+     "On rentre à bicyclette ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Fahrrad zur Arbeit.",
+    "target": "Je vais au travail à vélo."
+   },
+   {
+    "source": "Fahren wir mit dem Fahrrad nach Hause?",
+    "target": "On rentre à vélo ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en voiture",
+   "german": "mit dem Auto"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Auto zur Arbeit.",
+    "target": "Je vais au travail en voiture."
+   },
+   {
+    "source": "Fahren wir mit dem Auto nach Hause?",
+    "target": "On rentre en voiture ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en taxi",
+   "german": "mit dem Taxi"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Taxi zur Arbeit.",
+    "target": "Je vais au travail en taxi."
+   },
+   {
+    "source": "Fahren wir mit dem Taxi nach Hause?",
+    "target": "On rentre en taxi ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "à moto",
+   "german": "mit dem Motorrad"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Motorrad zur Arbeit.",
+    "target": "Je vais au travail à moto."
+   },
+   {
+    "source": "Fahren wir mit dem Motorrad nach Hause?",
+    "target": "On rentre à moto ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en bateau",
+   "german": "mit dem Boot"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Boot zur Arbeit.",
+    "target": "Je vais au travail en bateau."
+   },
+   {
+    "source": "Fahren wir mit dem Boot nach Hause?",
+    "target": "On rentre en bateau ?"
+   }
+  ]
+ },
+ {
+  "part": "Verkehrsmittel",
+  "band": 1,
+  "entry": {
+   "term": "en autocar",
+   "german": "mit dem Reisebus"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre mit dem Reisebus zur Arbeit.",
+    "target": "Je vais au travail en autocar."
+   },
+   {
+    "source": "Fahren wir mit dem Reisebus nach Hause?",
+    "target": "On rentre en autocar ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "train",
+   "gender": "m",
+   "article": "le",
+   "plural": "trains",
+   "mass": false,
+   "forms": "maskulin · Plural · les trains",
+   "term": "le train",
+   "german": "der Zug"
+  },
+  "examples": [
+   {
+    "source": "Da ist der Zug.",
+    "target": "Voilà le train."
+   },
+   {
+    "source": "Ich sehe den Zug.",
+    "target": "Je vois le train."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "bus",
+   "gender": "m",
+   "article": "le",
+   "plural": "bus",
+   "mass": false,
+   "forms": "maskulin · Plural · les bus",
+   "term": "le bus",
+   "german": "der Bus",
+   "synonyms": [
+    "l’autobus"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Voilà l’autobus."
+    ],
+    [
+     "Je vois l’autobus."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Da ist der Bus.",
+    "target": "Voilà le bus."
+   },
+   {
+    "source": "Ich sehe den Bus.",
+    "target": "Je vois le bus."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "taxi",
+   "gender": "m",
+   "article": "le",
+   "plural": "taxis",
+   "mass": false,
+   "forms": "maskulin · Plural · les taxis",
+   "term": "le taxi",
+   "german": "das Taxi"
+  },
+  "examples": [
+   {
+    "source": "Da ist das Taxi.",
+    "target": "Voilà le taxi."
+   },
+   {
+    "source": "Ich sehe das Taxi.",
+    "target": "Je vois le taxi."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "voiture",
+   "gender": "f",
+   "article": "la",
+   "plural": "voitures",
+   "mass": false,
+   "forms": "feminin · Plural · les voitures",
+   "term": "la voiture",
+   "german": "das Auto",
+   "synonyms": [
+    "l’automobile"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Voilà l’automobile."
+    ],
+    [
+     "Je vois l’automobile."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Da ist das Auto.",
+    "target": "Voilà la voiture."
+   },
+   {
+    "source": "Ich sehe das Auto.",
+    "target": "Je vois la voiture."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "vélo",
+   "gender": "m",
+   "article": "le",
+   "plural": "vélos",
+   "mass": false,
+   "forms": "maskulin · Plural · les vélos",
+   "term": "le vélo",
+   "german": "das Fahrrad",
+   "synonyms": [
+    "la bicyclette"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Voilà la bicyclette."
+    ],
+    [
+     "Je vois la bicyclette."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Da ist das Fahrrad.",
+    "target": "Voilà le vélo."
+   },
+   {
+    "source": "Ich sehe das Fahrrad.",
+    "target": "Je vois le vélo."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "moto",
+   "gender": "f",
+   "article": "la",
+   "plural": "motos",
+   "mass": false,
+   "forms": "feminin · Plural · les motos",
+   "term": "la moto",
+   "german": "das Motorrad"
+  },
+  "examples": [
+   {
+    "source": "Da ist das Motorrad.",
+    "target": "Voilà la moto."
+   },
+   {
+    "source": "Ich sehe das Motorrad.",
+    "target": "Je vois la moto."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "avion",
+   "gender": "m",
+   "article": "l’",
+   "plural": "avions",
+   "mass": false,
+   "forms": "maskulin · Plural · les avions",
+   "term": "l’avion",
+   "german": "das Flugzeug"
+  },
+  "examples": [
+   {
+    "source": "Da ist das Flugzeug.",
+    "target": "Voilà l’avion."
+   },
+   {
+    "source": "Ich sehe das Flugzeug.",
+    "target": "Je vois l’avion."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "bateau",
+   "gender": "m",
+   "article": "le",
+   "plural": "bateaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les bateaux",
+   "term": "le bateau",
+   "german": "das Boot"
+  },
+  "examples": [
+   {
+    "source": "Da ist das Boot.",
+    "target": "Voilà le bateau."
+   },
+   {
+    "source": "Ich sehe das Boot.",
+    "target": "Je vois le bateau."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "camion",
+   "gender": "m",
+   "article": "le",
+   "plural": "camions",
+   "mass": false,
+   "forms": "maskulin · Plural · les camions",
+   "term": "le camion",
+   "german": "der Lastwagen"
+  },
+  "examples": [
+   {
+    "source": "Da ist der Lastwagen.",
+    "target": "Voilà le camion."
+   },
+   {
+    "source": "Ich sehe den Lastwagen.",
+    "target": "Je vois le camion."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "tramway",
+   "gender": "m",
+   "article": "le",
+   "plural": "tramways",
+   "mass": false,
+   "forms": "maskulin · Plural · les tramways",
+   "term": "le tramway",
+   "german": "die Straßenbahn"
+  },
+  "examples": [
+   {
+    "source": "Da ist die Straßenbahn.",
+    "target": "Voilà le tramway."
+   },
+   {
+    "source": "Ich sehe die Straßenbahn.",
+    "target": "Je vois le tramway."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "gare",
+   "gender": "f",
+   "article": "la",
+   "plural": "gares",
+   "mass": false,
+   "forms": "feminin · Plural · les gares",
+   "term": "la gare",
+   "german": "der Bahnhof"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Bahnhof.",
+    "target": "Je cherche la gare."
+   },
+   {
+    "source": "Wo ist der Bahnhof?",
+    "target": "Où est la gare ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "quai",
+   "gender": "m",
+   "article": "le",
+   "plural": "quais",
+   "mass": false,
+   "forms": "maskulin · Plural · les quais",
+   "term": "le quai",
+   "german": "der Bahnsteig"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Bahnsteig.",
+    "target": "Je cherche le quai."
+   },
+   {
+    "source": "Wo ist der Bahnsteig?",
+    "target": "Où est le quai ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "arrêt",
+   "gender": "m",
+   "article": "l’",
+   "plural": "arrêts",
+   "mass": false,
+   "forms": "maskulin · Plural · les arrêts",
+   "term": "l’arrêt",
+   "german": "die Haltestelle"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Haltestelle.",
+    "target": "Je cherche l’arrêt."
+   },
+   {
+    "source": "Wo ist die Haltestelle?",
+    "target": "Où est l’arrêt ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "station de métro",
+   "gender": "f",
+   "article": "la",
+   "plural": "stations de métro",
+   "mass": false,
+   "forms": "feminin · Plural · les stations de métro",
+   "term": "la station de métro",
+   "german": "die U-Bahn-Station"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die U-Bahn-Station.",
+    "target": "Je cherche la station de métro."
+   },
+   {
+    "source": "Wo ist die U-Bahn-Station?",
+    "target": "Où est la station de métro ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "guichet",
+   "gender": "m",
+   "article": "le",
+   "plural": "guichets",
+   "mass": false,
+   "forms": "maskulin · Plural · les guichets",
+   "term": "le guichet",
+   "german": "der Schalter"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Schalter.",
+    "target": "Je cherche le guichet."
+   },
+   {
+    "source": "Wo ist der Schalter?",
+    "target": "Où est le guichet ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "billet",
+   "gender": "m",
+   "article": "le",
+   "plural": "billets",
+   "mass": false,
+   "forms": "maskulin · Plural · les billets",
+   "term": "le billet",
+   "german": "die Fahrkarte"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Fahrkarte.",
+    "target": "Je cherche le billet."
+   },
+   {
+    "source": "Wo ist die Fahrkarte?",
+    "target": "Où est le billet ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "place",
+   "gender": "f",
+   "article": "la",
+   "plural": "places",
+   "mass": false,
+   "forms": "feminin · Plural · les places",
+   "term": "la place",
+   "german": "der Platz"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Platz.",
+    "target": "Je cherche la place."
+   },
+   {
+    "source": "Wo ist der Platz?",
+    "target": "Où est la place ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "ligne de bus",
+   "gender": "f",
+   "article": "la",
+   "plural": "lignes de bus",
+   "mass": false,
+   "forms": "feminin · Plural · les lignes de bus",
+   "term": "la ligne de bus",
+   "german": "die Buslinie"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Buslinie.",
+    "target": "Je cherche la ligne de bus."
+   },
+   {
+    "source": "Wo ist die Buslinie?",
+    "target": "Où est la ligne de bus ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "parking",
+   "gender": "m",
+   "article": "le",
+   "plural": "parkings",
+   "mass": false,
+   "forms": "maskulin · Plural · les parkings",
+   "term": "le parking",
+   "german": "der Parkplatz"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Parkplatz.",
+    "target": "Je cherche le parking."
+   },
+   {
+    "source": "Wo ist der Parkplatz?",
+    "target": "Où est le parking ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "piste cyclable",
+   "gender": "f",
+   "article": "la",
+   "plural": "pistes cyclable",
+   "mass": false,
+   "forms": "feminin · Plural · les pistes cyclable",
+   "term": "la piste cyclable",
+   "german": "der Radweg"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Radweg.",
+    "target": "Je cherche la piste cyclable."
+   },
+   {
+    "source": "Wo ist der Radweg?",
+    "target": "Où est la piste cyclable ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "acheter un billet",
+   "german": "eine Fahrkarte kaufen"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen eine Fahrkarte kaufen.",
+    "target": "Vous devez acheter un billet."
+   },
+   {
+    "source": "Man kann hier eine Fahrkarte kaufen.",
+    "target": "On peut acheter un billet ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "changer de train",
+   "german": "umsteigen"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen umsteigen.",
+    "target": "Vous devez changer de train."
+   },
+   {
+    "source": "Man kann hier umsteigen.",
+    "target": "On peut changer de train ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "descendre du bus",
+   "german": "aus dem Bus aussteigen"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen aus dem Bus aussteigen.",
+    "target": "Vous devez descendre du bus."
+   },
+   {
+    "source": "Man kann hier aus dem Bus aussteigen.",
+    "target": "On peut descendre du bus ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "monter dans le train",
+   "german": "in den Zug einsteigen"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen in den Zug einsteigen.",
+    "target": "Vous devez monter dans le train."
+   },
+   {
+    "source": "Man kann hier in den Zug einsteigen.",
+    "target": "On peut monter dans le train ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "attendre le métro",
+   "german": "auf die U-Bahn warten"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen auf die U-Bahn warten.",
+    "target": "Vous devez attendre le métro."
+   },
+   {
+    "source": "Man kann hier auf die U-Bahn warten.",
+    "target": "On peut attendre le métro ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "valider le ticket",
+   "german": "den Fahrschein entwerten"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen den Fahrschein entwerten.",
+    "target": "Vous devez valider le ticket."
+   },
+   {
+    "source": "Man kann hier den Fahrschein entwerten.",
+    "target": "On peut valider le ticket ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "louer une voiture",
+   "german": "ein Auto mieten"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen ein Auto mieten.",
+    "target": "Vous devez louer une voiture."
+   },
+   {
+    "source": "Man kann hier ein Auto mieten.",
+    "target": "On peut louer une voiture ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "garer la voiture",
+   "german": "das Auto parken"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen das Auto parken.",
+    "target": "Vous devez garer la voiture."
+   },
+   {
+    "source": "Man kann hier das Auto parken.",
+    "target": "On peut garer la voiture ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "traverser la rue",
+   "german": "die Straße überqueren"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen die Straße überqueren.",
+    "target": "Vous devez traverser la rue."
+   },
+   {
+    "source": "Man kann hier die Straße überqueren.",
+    "target": "On peut traverser la rue ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre la ligne deux",
+   "german": "die Linie zwei nehmen"
+  },
+  "examples": [
+   {
+    "source": "Sie müssen die Linie zwei nehmen.",
+    "target": "Vous devez prendre la ligne deux."
+   },
+   {
+    "source": "Man kann hier die Linie zwei nehmen.",
+    "target": "On peut prendre la ligne deux ici."
+   }
+  ]
+ }
+]

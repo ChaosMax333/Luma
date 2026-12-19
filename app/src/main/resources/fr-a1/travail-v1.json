@@ -1,0 +1,882 @@
+[
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "médecin",
+   "gender": "m",
+   "article": "le",
+   "plural": "médecins",
+   "forms": "maskulin · le médecin · les médecins",
+   "term": "médecin",
+   "german": "Arzt"
+  },
+  "examples": [
+   {
+    "source": "Er ist Arzt.",
+    "target": "Il est médecin."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Arzt.",
+    "target": "Mon frère travaille comme médecin."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "professeur",
+   "gender": "m",
+   "article": "le",
+   "plural": "professeurs",
+   "forms": "maskulin · le professeur · les professeurs",
+   "term": "professeur",
+   "german": "Lehrer"
+  },
+  "examples": [
+   {
+    "source": "Er ist Lehrer.",
+    "target": "Il est professeur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Lehrer.",
+    "target": "Mon frère travaille comme professeur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "vendeur",
+   "gender": "m",
+   "article": "le",
+   "plural": "vendeurs",
+   "forms": "maskulin · le vendeur · les vendeurs",
+   "term": "vendeur",
+   "german": "Verkäufer"
+  },
+  "examples": [
+   {
+    "source": "Er ist Verkäufer.",
+    "target": "Il est vendeur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Verkäufer.",
+    "target": "Mon frère travaille comme vendeur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "serveur",
+   "gender": "m",
+   "article": "le",
+   "plural": "serveurs",
+   "forms": "maskulin · le serveur · les serveurs",
+   "term": "serveur",
+   "german": "Kellner"
+  },
+  "examples": [
+   {
+    "source": "Er ist Kellner.",
+    "target": "Il est serveur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Kellner.",
+    "target": "Mon frère travaille comme serveur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "cuisinier",
+   "gender": "m",
+   "article": "le",
+   "plural": "cuisiniers",
+   "forms": "maskulin · le cuisinier · les cuisiniers",
+   "term": "cuisinier",
+   "german": "Koch"
+  },
+  "examples": [
+   {
+    "source": "Er ist Koch.",
+    "target": "Il est cuisinier."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Koch.",
+    "target": "Mon frère travaille comme cuisinier."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "chauffeur",
+   "gender": "m",
+   "article": "le",
+   "plural": "chauffeurs",
+   "forms": "maskulin · le chauffeur · les chauffeurs",
+   "term": "chauffeur",
+   "german": "Fahrer"
+  },
+  "examples": [
+   {
+    "source": "Er ist Fahrer.",
+    "target": "Il est chauffeur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Fahrer.",
+    "target": "Mon frère travaille comme chauffeur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "infirmier",
+   "gender": "m",
+   "article": "l’",
+   "plural": "infirmiers",
+   "forms": "maskulin · l’infirmier · les infirmiers",
+   "term": "infirmier",
+   "german": "Krankenpfleger"
+  },
+  "examples": [
+   {
+    "source": "Er ist Krankenpfleger.",
+    "target": "Il est infirmier."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Krankenpfleger.",
+    "target": "Mon frère travaille comme infirmier."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "ingénieur",
+   "gender": "m",
+   "article": "l’",
+   "plural": "ingénieurs",
+   "forms": "maskulin · l’ingénieur · les ingénieurs",
+   "term": "ingénieur",
+   "german": "Ingenieur"
+  },
+  "examples": [
+   {
+    "source": "Er ist Ingenieur.",
+    "target": "Il est ingénieur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Ingenieur.",
+    "target": "Mon frère travaille comme ingénieur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "boulanger",
+   "gender": "m",
+   "article": "le",
+   "plural": "boulangers",
+   "forms": "maskulin · le boulanger · les boulangers",
+   "term": "boulanger",
+   "german": "Bäcker"
+  },
+  "examples": [
+   {
+    "source": "Er ist Bäcker.",
+    "target": "Il est boulanger."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Bäcker.",
+    "target": "Mon frère travaille comme boulanger."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 1,
+  "entry": {
+   "lemma": "coiffeur",
+   "gender": "m",
+   "article": "le",
+   "plural": "coiffeurs",
+   "forms": "maskulin · le coiffeur · les coiffeurs",
+   "term": "coiffeur",
+   "german": "Friseur"
+  },
+  "examples": [
+   {
+    "source": "Er ist Friseur.",
+    "target": "Il est coiffeur."
+   },
+   {
+    "source": "Mein Bruder arbeitet als Friseur.",
+    "target": "Mon frère travaille comme coiffeur."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "avocate",
+   "gender": "f",
+   "article": "l’",
+   "plural": "avocates",
+   "forms": "feminin · l’avocate · les avocates",
+   "term": "avocate",
+   "german": "Anwältin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Anwältin.",
+    "target": "Elle est avocate."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Anwältin.",
+    "target": "Ma sœur travaille comme avocate."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "étudiante",
+   "gender": "f",
+   "article": "l’",
+   "plural": "étudiantes",
+   "forms": "feminin · l’étudiante · les étudiantes",
+   "term": "étudiante",
+   "german": "Studentin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Studentin.",
+    "target": "Elle est étudiante."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Studentin.",
+    "target": "Ma sœur travaille comme étudiante."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "secrétaire",
+   "gender": "f",
+   "article": "la",
+   "plural": "secrétaires",
+   "forms": "feminin · la secrétaire · les secrétaires",
+   "term": "secrétaire",
+   "german": "Sekretärin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Sekretärin.",
+    "target": "Elle est secrétaire."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Sekretärin.",
+    "target": "Ma sœur travaille comme secrétaire."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "pharmacienne",
+   "gender": "f",
+   "article": "la",
+   "plural": "pharmaciennes",
+   "forms": "feminin · la pharmacienne · les pharmaciennes",
+   "term": "pharmacienne",
+   "german": "Apothekerin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Apothekerin.",
+    "target": "Elle est pharmacienne."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Apothekerin.",
+    "target": "Ma sœur travaille comme pharmacienne."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "dentiste",
+   "gender": "f",
+   "article": "la",
+   "plural": "dentistes",
+   "forms": "feminin · la dentiste · les dentistes",
+   "term": "dentiste",
+   "german": "Zahnärztin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Zahnärztin.",
+    "target": "Elle est dentiste."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Zahnärztin.",
+    "target": "Ma sœur travaille comme dentiste."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "journaliste",
+   "gender": "f",
+   "article": "la",
+   "plural": "journalistes",
+   "forms": "feminin · la journaliste · les journalistes",
+   "term": "journaliste",
+   "german": "Journalistin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Journalistin.",
+    "target": "Elle est journaliste."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Journalistin.",
+    "target": "Ma sœur travaille comme journaliste."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "architecte",
+   "gender": "f",
+   "article": "l’",
+   "plural": "architectes",
+   "forms": "feminin · l’architecte · les architectes",
+   "term": "architecte",
+   "german": "Architektin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Architektin.",
+    "target": "Elle est architecte."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Architektin.",
+    "target": "Ma sœur travaille comme architecte."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "photographe",
+   "gender": "f",
+   "article": "la",
+   "plural": "photographes",
+   "forms": "feminin · la photographe · les photographes",
+   "term": "photographe",
+   "german": "Fotografin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Fotografin.",
+    "target": "Elle est photographe."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Fotografin.",
+    "target": "Ma sœur travaille comme photographe."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "policière",
+   "gender": "f",
+   "article": "la",
+   "plural": "policières",
+   "forms": "feminin · la policière · les policières",
+   "term": "policière",
+   "german": "Polizistin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Polizistin.",
+    "target": "Elle est policière."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Polizistin.",
+    "target": "Ma sœur travaille comme policière."
+   }
+  ]
+ },
+ {
+  "part": "Beruf",
+  "band": 2,
+  "entry": {
+   "lemma": "directrice",
+   "gender": "f",
+   "article": "la",
+   "plural": "directrices",
+   "forms": "feminin · la directrice · les directrices",
+   "term": "directrice",
+   "german": "Direktorin"
+  },
+  "examples": [
+   {
+    "source": "Sie ist Direktorin.",
+    "target": "Elle est directrice."
+   },
+   {
+    "source": "Meine Schwester arbeitet als Direktorin.",
+    "target": "Ma sœur travaille comme directrice."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "téléphone",
+   "gender": "m",
+   "article": "le",
+   "plural": "téléphones",
+   "mass": false,
+   "forms": "maskulin · Plural · les téléphones",
+   "term": "le téléphone",
+   "german": "das Telefon"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Telefon?",
+    "target": "Où est le téléphone ?"
+   },
+   {
+    "source": "Ich suche das Telefon.",
+    "target": "Je cherche le téléphone."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "écran",
+   "gender": "m",
+   "article": "l’",
+   "plural": "écrans",
+   "mass": false,
+   "forms": "maskulin · Plural · les écrans",
+   "term": "l’écran",
+   "german": "der Bildschirm"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Bildschirm?",
+    "target": "Où est l’écran ?"
+   },
+   {
+    "source": "Ich suche den Bildschirm.",
+    "target": "Je cherche l’écran."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "clavier",
+   "gender": "m",
+   "article": "le",
+   "plural": "claviers",
+   "mass": false,
+   "forms": "maskulin · Plural · les claviers",
+   "term": "le clavier",
+   "german": "die Tastatur"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Tastatur?",
+    "target": "Où est le clavier ?"
+   },
+   {
+    "source": "Ich suche die Tastatur.",
+    "target": "Je cherche le clavier."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "souris",
+   "gender": "f",
+   "article": "la",
+   "plural": "souris",
+   "mass": false,
+   "forms": "feminin · Plural · les souris",
+   "term": "la souris",
+   "german": "die Maus"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Maus?",
+    "target": "Où est la souris ?"
+   },
+   {
+    "source": "Ich suche die Maus.",
+    "target": "Je cherche la souris."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "imprimante",
+   "gender": "f",
+   "article": "l’",
+   "plural": "imprimantes",
+   "mass": false,
+   "forms": "feminin · Plural · les imprimantes",
+   "term": "l’imprimante",
+   "german": "der Drucker"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Drucker?",
+    "target": "Où est l’imprimante ?"
+   },
+   {
+    "source": "Ich suche den Drucker.",
+    "target": "Je cherche l’imprimante."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "dossier",
+   "gender": "m",
+   "article": "le",
+   "plural": "dossiers",
+   "mass": false,
+   "forms": "maskulin · Plural · les dossiers",
+   "term": "le dossier",
+   "german": "der Ordner"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Ordner?",
+    "target": "Où est le dossier ?"
+   },
+   {
+    "source": "Ich suche den Ordner.",
+    "target": "Je cherche le dossier."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "document",
+   "gender": "m",
+   "article": "le",
+   "plural": "documents",
+   "mass": false,
+   "forms": "maskulin · Plural · les documents",
+   "term": "le document",
+   "german": "das Dokument"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Dokument?",
+    "target": "Où est le document ?"
+   },
+   {
+    "source": "Ich suche das Dokument.",
+    "target": "Je cherche le document."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "site",
+   "gender": "m",
+   "article": "le",
+   "plural": "sites",
+   "mass": false,
+   "forms": "maskulin · Plural · les sites",
+   "term": "le site",
+   "german": "die Webseite"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Webseite?",
+    "target": "Où est le site ?"
+   },
+   {
+    "source": "Ich suche die Webseite.",
+    "target": "Je cherche le site."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "contrat",
+   "gender": "m",
+   "article": "le",
+   "plural": "contrats",
+   "mass": false,
+   "forms": "maskulin · Plural · les contrats",
+   "term": "le contrat",
+   "german": "der Vertrag"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Vertrag?",
+    "target": "Où est le contrat ?"
+   },
+   {
+    "source": "Ich suche den Vertrag.",
+    "target": "Je cherche le contrat."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "lettre",
+   "gender": "f",
+   "article": "la",
+   "plural": "lettres",
+   "mass": false,
+   "forms": "feminin · Plural · les lettres",
+   "term": "la lettre",
+   "german": "der Brief"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Brief?",
+    "target": "Où est la lettre ?"
+   },
+   {
+    "source": "Ich suche den Brief.",
+    "target": "Je cherche la lettre."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "envoyer un mail",
+   "german": "eine E-Mail senden"
+  },
+  "examples": [
+   {
+    "source": "Ich kann eine E-Mail senden.",
+    "target": "Je peux envoyer un mail."
+   },
+   {
+    "source": "Wir müssen eine E-Mail senden.",
+    "target": "Nous devons envoyer un mail."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "appeler un client",
+   "german": "einen Kunden anrufen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann einen Kunden anrufen.",
+    "target": "Je peux appeler un client."
+   },
+   {
+    "source": "Wir müssen einen Kunden anrufen.",
+    "target": "Nous devons appeler un client."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre une pause",
+   "german": "eine Pause machen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann eine Pause machen.",
+    "target": "Je peux prendre une pause."
+   },
+   {
+    "source": "Wir müssen eine Pause machen.",
+    "target": "Nous devons prendre une pause."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "signer le contrat",
+   "german": "den Vertrag unterschreiben"
+  },
+  "examples": [
+   {
+    "source": "Ich kann den Vertrag unterschreiben.",
+    "target": "Je peux signer le contrat."
+   },
+   {
+    "source": "Wir müssen den Vertrag unterschreiben.",
+    "target": "Nous devons signer le contrat."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "chercher un emploi",
+   "german": "eine Stelle suchen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann eine Stelle suchen.",
+    "target": "Je peux chercher un emploi."
+   },
+   {
+    "source": "Wir müssen eine Stelle suchen.",
+    "target": "Nous devons chercher un emploi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "imprimer le document",
+   "german": "das Dokument ausdrucken"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das Dokument ausdrucken.",
+    "target": "Je peux imprimer le document."
+   },
+   {
+    "source": "Wir müssen das Dokument ausdrucken.",
+    "target": "Nous devons imprimer le document."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "commencer tôt",
+   "german": "früh anfangen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann früh anfangen.",
+    "target": "Je peux commencer tôt."
+   },
+   {
+    "source": "Wir müssen früh anfangen.",
+    "target": "Nous devons commencer tôt."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "finir tard",
+   "german": "spät aufhören"
+  },
+  "examples": [
+   {
+    "source": "Ich kann spät aufhören.",
+    "target": "Je peux finir tard."
+   },
+   {
+    "source": "Wir müssen spät aufhören.",
+    "target": "Nous devons finir tard."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "travailler à distance",
+   "german": "von zu Hause arbeiten"
+  },
+  "examples": [
+   {
+    "source": "Ich kann von zu Hause arbeiten.",
+    "target": "Je peux travailler à distance."
+   },
+   {
+    "source": "Wir müssen von zu Hause arbeiten.",
+    "target": "Nous devons travailler à distance."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "préparer la réunion",
+   "german": "die Besprechung vorbereiten"
+  },
+  "examples": [
+   {
+    "source": "Ich kann die Besprechung vorbereiten.",
+    "target": "Je peux préparer la réunion."
+   },
+   {
+    "source": "Wir müssen die Besprechung vorbereiten.",
+    "target": "Nous devons préparer la réunion."
+   }
+  ]
+ }
+]

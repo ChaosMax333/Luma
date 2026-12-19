@@ -1,0 +1,11 @@
+plugins { id 'application' }
+repositories { mavenCentral() }
+dependencies {
+    implementation 'org.languagetool:language-en:6.6'
+    implementation 'org.languagetool:language-fr:6.6'
+}
+application { mainClass = 'Probe' }
+tasks.register('libraries', Sync) {
+    from configurations.runtimeClasspath
+    into layout.buildDirectory.dir('lib')
+}

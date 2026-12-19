@@ -1,0 +1,864 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "portable",
+   "gender": "m",
+   "article": "le",
+   "plural": "portables",
+   "mass": false,
+   "forms": "maskulin · Plural · les portables",
+   "term": "le portable",
+   "german": "das Handy",
+   "synonyms": [
+    "le téléphone portable"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Où est le téléphone portable ?"
+    ],
+    [
+     "Tu vois le téléphone portable ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Handy?",
+    "target": "Où est le portable ?"
+   },
+   {
+    "source": "Siehst du das Handy?",
+    "target": "Tu vois le portable ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chargeur",
+   "gender": "m",
+   "article": "le",
+   "plural": "chargeurs",
+   "mass": false,
+   "forms": "maskulin · Plural · les chargeurs",
+   "term": "le chargeur",
+   "german": "das Ladegerät"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Ladegerät?",
+    "target": "Où est le chargeur ?"
+   },
+   {
+    "source": "Siehst du das Ladegerät?",
+    "target": "Tu vois le chargeur ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "batterie",
+   "gender": "f",
+   "article": "la",
+   "plural": "batteries",
+   "mass": false,
+   "forms": "feminin · Plural · les batteries",
+   "term": "la batterie",
+   "german": "der Akku"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Akku?",
+    "target": "Où est la batterie ?"
+   },
+   {
+    "source": "Siehst du den Akku?",
+    "target": "Tu vois la batterie ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "prise",
+   "gender": "f",
+   "article": "la",
+   "plural": "prises",
+   "mass": false,
+   "forms": "feminin · Plural · les prises",
+   "term": "la prise",
+   "german": "die Steckdose"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Steckdose?",
+    "target": "Où est la prise ?"
+   },
+   {
+    "source": "Siehst du die Steckdose?",
+    "target": "Tu vois la prise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "câble",
+   "gender": "m",
+   "article": "le",
+   "plural": "câbles",
+   "mass": false,
+   "forms": "maskulin · Plural · les câbles",
+   "term": "le câble",
+   "german": "das Kabel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Kabel?",
+    "target": "Où est le câble ?"
+   },
+   {
+    "source": "Siehst du das Kabel?",
+    "target": "Tu vois le câble ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "tablette",
+   "gender": "f",
+   "article": "la",
+   "plural": "tablettes",
+   "mass": false,
+   "forms": "feminin · Plural · les tablettes",
+   "term": "la tablette",
+   "german": "das Tablet"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Tablet?",
+    "target": "Où est la tablette ?"
+   },
+   {
+    "source": "Siehst du das Tablet?",
+    "target": "Tu vois la tablette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "casque",
+   "gender": "m",
+   "article": "le",
+   "plural": "casques",
+   "mass": false,
+   "forms": "maskulin · Plural · les casques",
+   "term": "le casque",
+   "german": "der Kopfhörer"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Kopfhörer?",
+    "target": "Où est le casque ?"
+   },
+   {
+    "source": "Siehst du den Kopfhörer?",
+    "target": "Tu vois le casque ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "caméra",
+   "gender": "f",
+   "article": "la",
+   "plural": "caméras",
+   "mass": false,
+   "forms": "feminin · Plural · les caméras",
+   "term": "la caméra",
+   "german": "die Kamera"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Kamera?",
+    "target": "Où est la caméra ?"
+   },
+   {
+    "source": "Siehst du die Kamera?",
+    "target": "Tu vois la caméra ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "haut-parleur",
+   "gender": "m",
+   "article": "le",
+   "plural": "haut-parleurs",
+   "mass": false,
+   "forms": "maskulin · Plural · les haut-parleurs",
+   "term": "le haut-parleur",
+   "german": "der Lautsprecher"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Lautsprecher?",
+    "target": "Où est le haut-parleur ?"
+   },
+   {
+    "source": "Siehst du den Lautsprecher?",
+    "target": "Tu vois le haut-parleur ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "réveil",
+   "gender": "m",
+   "article": "le",
+   "plural": "réveils",
+   "mass": false,
+   "forms": "maskulin · Plural · les réveils",
+   "term": "le réveil",
+   "german": "der Wecker"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Wecker?",
+    "target": "Où est le réveil ?"
+   },
+   {
+    "source": "Siehst du den Wecker?",
+    "target": "Tu vois le réveil ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "message",
+   "gender": "m",
+   "article": "le",
+   "plural": "messages",
+   "mass": false,
+   "forms": "maskulin · Plural · les messages",
+   "term": "le message",
+   "german": "die Nachricht"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Nachricht.",
+    "target": "Voici le message."
+   },
+   {
+    "source": "Ich suche die Nachricht.",
+    "target": "Je cherche le message."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "mot de passe",
+   "gender": "m",
+   "article": "le",
+   "plural": "mots de passe",
+   "mass": false,
+   "forms": "maskulin · Plural · les mots de passe",
+   "term": "le mot de passe",
+   "german": "das Passwort"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Passwort.",
+    "target": "Voici le mot de passe."
+   },
+   {
+    "source": "Ich suche das Passwort.",
+    "target": "Je cherche le mot de passe."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "fichier",
+   "gender": "m",
+   "article": "le",
+   "plural": "fichiers",
+   "mass": false,
+   "forms": "maskulin · Plural · les fichiers",
+   "term": "le fichier",
+   "german": "die Datei"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Datei.",
+    "target": "Voici le fichier."
+   },
+   {
+    "source": "Ich suche die Datei.",
+    "target": "Je cherche le fichier."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "application",
+   "gender": "f",
+   "article": "l’",
+   "plural": "applications",
+   "mass": false,
+   "forms": "feminin · Plural · les applications",
+   "term": "l’application",
+   "german": "die App"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die App.",
+    "target": "Voici l’application."
+   },
+   {
+    "source": "Ich suche die App.",
+    "target": "Je cherche l’application."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "compte",
+   "gender": "m",
+   "article": "le",
+   "plural": "comptes",
+   "mass": false,
+   "forms": "maskulin · Plural · les comptes",
+   "term": "le compte",
+   "german": "das Konto"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Konto.",
+    "target": "Voici le compte."
+   },
+   {
+    "source": "Ich suche das Konto.",
+    "target": "Je cherche le compte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "lien",
+   "gender": "m",
+   "article": "le",
+   "plural": "liens",
+   "mass": false,
+   "forms": "maskulin · Plural · les liens",
+   "term": "le lien",
+   "german": "der Link"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Link.",
+    "target": "Voici le lien."
+   },
+   {
+    "source": "Ich suche den Link.",
+    "target": "Je cherche le lien."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "vidéo",
+   "gender": "f",
+   "article": "la",
+   "plural": "vidéos",
+   "mass": false,
+   "forms": "feminin · Plural · les vidéos",
+   "term": "la vidéo",
+   "german": "das Video"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Video.",
+    "target": "Voici la vidéo."
+   },
+   {
+    "source": "Ich suche das Video.",
+    "target": "Je cherche la vidéo."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "page",
+   "gender": "f",
+   "article": "la",
+   "plural": "pages",
+   "mass": false,
+   "forms": "feminin · Plural · les pages",
+   "term": "la page",
+   "german": "die Seite"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Seite.",
+    "target": "Voici la page."
+   },
+   {
+    "source": "Ich suche die Seite.",
+    "target": "Je cherche la page."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "adresse mail",
+   "gender": "f",
+   "article": "l’",
+   "plural": "adresses mail",
+   "mass": false,
+   "forms": "feminin · Plural · les adresses mail",
+   "term": "l’adresse mail",
+   "german": "die E-Mail-Adresse"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die E-Mail-Adresse.",
+    "target": "Voici l’adresse mail."
+   },
+   {
+    "source": "Ich suche die E-Mail-Adresse.",
+    "target": "Je cherche l’adresse mail."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "réseau",
+   "gender": "m",
+   "article": "le",
+   "plural": "réseaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les réseaux",
+   "term": "le réseau",
+   "german": "das Netzwerk"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Netzwerk.",
+    "target": "Voici le réseau."
+   },
+   {
+    "source": "Ich suche das Netzwerk.",
+    "target": "Je cherche le réseau."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "envoyer un message",
+   "german": "eine Nachricht senden"
+  },
+  "examples": [
+   {
+    "source": "Ich kann eine Nachricht senden.",
+    "target": "Je peux envoyer un message."
+   },
+   {
+    "source": "Ich werde auch eine Nachricht senden.",
+    "target": "Je vais envoyer un message aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "télécharger une photo",
+   "german": "ein Foto herunterladen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann ein Foto herunterladen.",
+    "target": "Je peux télécharger une photo."
+   },
+   {
+    "source": "Ich werde auch ein Foto herunterladen.",
+    "target": "Je vais télécharger une photo aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "charger le téléphone",
+   "german": "das Telefon aufladen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das Telefon aufladen.",
+    "target": "Je peux charger le téléphone."
+   },
+   {
+    "source": "Ich werde auch das Telefon aufladen.",
+    "target": "Je vais charger le téléphone aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "ouvrir le fichier",
+   "german": "die Datei öffnen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann die Datei öffnen.",
+    "target": "Je peux ouvrir le fichier."
+   },
+   {
+    "source": "Ich werde auch die Datei öffnen.",
+    "target": "Je vais ouvrir le fichier aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "fermer la page",
+   "german": "die Seite schließen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann die Seite schließen.",
+    "target": "Je peux fermer la page."
+   },
+   {
+    "source": "Ich werde auch die Seite schließen.",
+    "target": "Je vais fermer la page aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "chercher sur Internet",
+   "german": "im Internet suchen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann im Internet suchen.",
+    "target": "Je peux chercher sur Internet."
+   },
+   {
+    "source": "Ich werde auch im Internet suchen.",
+    "target": "Je vais chercher sur Internet aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "changer le mot de passe",
+   "german": "das Passwort ändern"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das Passwort ändern.",
+    "target": "Je peux changer le mot de passe."
+   },
+   {
+    "source": "Ich werde auch das Passwort ändern.",
+    "target": "Je vais changer le mot de passe aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "éteindre l’ordinateur",
+   "german": "den Computer ausschalten"
+  },
+  "examples": [
+   {
+    "source": "Ich kann den Computer ausschalten.",
+    "target": "Je peux éteindre l’ordinateur."
+   },
+   {
+    "source": "Ich werde auch den Computer ausschalten.",
+    "target": "Je vais éteindre l’ordinateur aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "enregistrer le document",
+   "german": "das Dokument speichern"
+  },
+  "examples": [
+   {
+    "source": "Ich kann das Dokument speichern.",
+    "target": "Je peux enregistrer le document."
+   },
+   {
+    "source": "Ich werde auch das Dokument speichern.",
+    "target": "Je vais enregistrer le document aussi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "appeler ma mère",
+   "german": "meine Mutter anrufen"
+  },
+  "examples": [
+   {
+    "source": "Ich kann meine Mutter anrufen.",
+    "target": "Je peux appeler ma mère."
+   },
+   {
+    "source": "Ich werde auch meine Mutter anrufen.",
+    "target": "Je vais appeler ma mère aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Allô",
+   "german": "Hallo am Telefon"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Hallo am Telefon“.",
+    "target": "Elle dit « Allô »."
+   },
+   {
+    "source": "Paul antwortet „Hallo am Telefon“.",
+    "target": "Paul répond « Allô »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Je t’écoute",
+   "german": "Ich höre dir zu"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Ich höre dir zu“.",
+    "target": "Elle dit « Je t’écoute »."
+   },
+   {
+    "source": "Paul antwortet „Ich höre dir zu“.",
+    "target": "Paul répond « Je t’écoute »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Je te rappelle",
+   "german": "Ich rufe dich zurück"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Ich rufe dich zurück“.",
+    "target": "Elle dit « Je te rappelle »."
+   },
+   {
+    "source": "Paul antwortet „Ich rufe dich zurück“.",
+    "target": "Paul répond « Je te rappelle »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Ça ne marche pas",
+   "german": "Das funktioniert nicht",
+   "synonyms": [
+    "Ça ne fonctionne pas"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Elle dit « Ça ne fonctionne pas »."
+    ],
+    [
+     "Paul répond « Ça ne fonctionne pas »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Das funktioniert nicht“.",
+    "target": "Elle dit « Ça ne marche pas »."
+   },
+   {
+    "source": "Paul antwortet „Das funktioniert nicht“.",
+    "target": "Paul répond « Ça ne marche pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Il n’y a pas de réseau",
+   "german": "Es gibt keinen Empfang"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Es gibt keinen Empfang“.",
+    "target": "Elle dit « Il n’y a pas de réseau »."
+   },
+   {
+    "source": "Paul antwortet „Es gibt keinen Empfang“.",
+    "target": "Paul répond « Il n’y a pas de réseau »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Je suis en ligne",
+   "german": "Ich bin online"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Ich bin online“.",
+    "target": "Elle dit « Je suis en ligne »."
+   },
+   {
+    "source": "Paul antwortet „Ich bin online“.",
+    "target": "Paul répond « Je suis en ligne »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Je n’entends rien",
+   "german": "Ich höre nichts"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Ich höre nichts“.",
+    "target": "Elle dit « Je n’entends rien »."
+   },
+   {
+    "source": "Paul antwortet „Ich höre nichts“.",
+    "target": "Paul répond « Je n’entends rien »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Un moment, s’il vous plaît",
+   "german": "Einen Moment, bitte"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Einen Moment, bitte“.",
+    "target": "Elle dit « Un moment, s’il vous plaît »."
+   },
+   {
+    "source": "Paul antwortet „Einen Moment, bitte“.",
+    "target": "Paul répond « Un moment, s’il vous plaît »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Je suis au téléphone",
+   "german": "Ich telefoniere gerade"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Ich telefoniere gerade“.",
+    "target": "Elle dit « Je suis au téléphone »."
+   },
+   {
+    "source": "Paul antwortet „Ich telefoniere gerade“.",
+    "target": "Paul répond « Je suis au téléphone »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "C’est pour toi",
+   "german": "Das ist für dich"
+  },
+  "examples": [
+   {
+    "source": "Sie sagt „Das ist für dich“.",
+    "target": "Elle dit « C’est pour toi »."
+   },
+   {
+    "source": "Paul antwortet „Das ist für dich“.",
+    "target": "Paul répond « C’est pour toi »."
+   }
+  ]
+ }
+]

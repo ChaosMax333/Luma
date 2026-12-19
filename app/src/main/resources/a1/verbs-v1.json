@@ -1,0 +1,271 @@
+[
+  {
+    "pos": "Verb",
+    "en": "I can *.",
+    "de": "Ich kann *.",
+    "more": "Can you * with me?",
+    "other": "Kannst du mit mir *?",
+    "words": [
+      {
+        "term": "walk",
+        "german": "gehen",
+        "alternatives": [
+          "zu Fuß gehen"
+        ],
+        "forms": "walks"
+      },
+      {
+        "term": "run",
+        "german": "laufen",
+        "forms": "runs – ran – run"
+      },
+      {
+        "term": "swim",
+        "german": "schwimmen",
+        "forms": "swims – swam – swum"
+      },
+      {
+        "term": "dance",
+        "german": "tanzen",
+        "forms": "dances"
+      },
+      {
+        "term": "sing",
+        "german": "singen",
+        "forms": "sings – sang – sung"
+      },
+      {
+        "term": "read",
+        "german": "lesen",
+        "forms": "reads – read – read"
+      },
+      {
+        "term": "write",
+        "german": "schreiben",
+        "forms": "writes – wrote – written"
+      },
+      {
+        "term": "cook",
+        "german": "kochen",
+        "forms": "cooks"
+      },
+      {
+        "term": "draw",
+        "german": "zeichnen",
+        "forms": "draws – drew – drawn"
+      },
+      {
+        "term": "wait",
+        "german": "warten",
+        "forms": "waits"
+      }
+    ]
+  },
+  {
+    "pos": "Verb",
+    "en": "I want to * it.",
+    "de": "Ich möchte es *.",
+    "more": "Can we * it now?",
+    "other": "Können wir es jetzt *?",
+    "words": [
+      {
+        "term": "buy",
+        "german": "kaufen",
+        "antonyms": [
+          "sell"
+        ],
+        "forms": "buys – bought – bought"
+      },
+      {
+        "term": "sell",
+        "german": "verkaufen",
+        "antonyms": [
+          "buy"
+        ],
+        "forms": "sells – sold – sold"
+      },
+      {
+        "term": "see",
+        "german": "sehen",
+        "forms": "sees – saw – seen"
+      },
+      {
+        "term": "find",
+        "german": "finden",
+        "forms": "finds – found – found"
+      },
+      {
+        "term": "use",
+        "german": "benutzen",
+        "forms": "uses"
+      },
+      {
+        "term": "keep",
+        "german": "behalten",
+        "forms": "keeps – kept – kept"
+      },
+      {
+        "term": "open",
+        "german": "öffnen",
+        "antonyms": [
+          "close"
+        ],
+        "forms": "opens"
+      },
+      {
+        "term": "close",
+        "german": "schließen",
+        "antonyms": [
+          "open"
+        ],
+        "forms": "closes"
+      },
+      {
+        "term": "try",
+        "german": "ausprobieren",
+        "forms": "tries – tried – tried"
+      },
+      {
+        "term": "repair",
+        "german": "reparieren",
+        "forms": "repairs"
+      }
+    ]
+  },
+  {
+    "pos": "Verb",
+    "en": "Can you * me?",
+    "de": "Kannst du mich *?",
+    "more": "Can you * me tomorrow?",
+    "other": "Kannst du mich morgen *?",
+    "words": [
+      {
+        "term": "call",
+        "german": "anrufen",
+        "alternatives": [
+          "telefonisch erreichen"
+        ],
+        "forms": "calls"
+      },
+      {
+        "term": "visit",
+        "german": "besuchen",
+        "forms": "visits"
+      },
+      {
+        "term": "ask",
+        "german": "fragen",
+        "forms": "asks"
+      },
+      {
+        "term": "invite",
+        "german": "einladen",
+        "forms": "invites"
+      },
+      {
+        "term": "teach",
+        "german": "unterrichten",
+        "forms": "teaches – taught – taught",
+        "translation": "Kannst du mich unterrichten?"
+      },
+      {
+        "term": "photograph",
+        "german": "fotografieren",
+        "forms": "photographs"
+      },
+      {
+        "term": "contact",
+        "german": "kontaktieren",
+        "forms": "contacts"
+      },
+      {
+        "term": "wake",
+        "german": "wecken",
+        "forms": "wakes – woke – woken"
+      },
+      {
+        "term": "recognise",
+        "german": "erkennen",
+        "forms": "recognises",
+        "synonyms": [
+          "recognize"
+        ],
+        "sentenceAlternatives": [
+          [
+            "Can you recognize me?"
+          ],
+          [
+            "Can you recognize me tomorrow?"
+          ]
+        ]
+      },
+      {
+        "term": "collect",
+        "german": "abholen",
+        "forms": "collects"
+      }
+    ]
+  },
+  {
+    "pos": "Verb",
+    "en": "You can * here.",
+    "de": "Du kannst hier *.",
+    "more": "I don't want to * here.",
+    "other": "Ich möchte hier nicht *.",
+    "words": [
+      {
+        "term": "stay",
+        "german": "bleiben",
+        "forms": "stays"
+      },
+      {
+        "term": "sleep",
+        "german": "schlafen",
+        "forms": "sleeps – slept – slept"
+      },
+      {
+        "term": "eat",
+        "german": "essen",
+        "forms": "eats – ate – eaten"
+      },
+      {
+        "term": "drink",
+        "german": "trinken",
+        "forms": "drinks – drank – drunk"
+      },
+      {
+        "term": "study",
+        "german": "lernen",
+        "alternatives": [
+          "studieren"
+        ],
+        "forms": "studies – studied – studied"
+      },
+      {
+        "term": "live",
+        "german": "wohnen",
+        "forms": "lives"
+      },
+      {
+        "term": "sit",
+        "german": "sitzen",
+        "forms": "sits – sat – sat"
+      },
+      {
+        "term": "stand",
+        "german": "stehen",
+        "forms": "stands – stood – stood"
+      },
+      {
+        "term": "stop",
+        "german": "anhalten",
+        "forms": "stops – stopped – stopped"
+      },
+      {
+        "term": "park",
+        "german": "parken",
+        "forms": "parks"
+      }
+    ]
+  }
+]

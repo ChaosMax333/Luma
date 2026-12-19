@@ -1,0 +1,201 @@
+[
+  {
+    "pos": "Zahl",
+    "en": "We need * tickets.",
+    "de": "Wir brauchen * Fahrkarten.",
+    "more": "Are there * seats on the bus?",
+    "other": "Gibt es * Sitzplätze im Bus?",
+    "words": [
+      {
+        "term": "two",
+        "german": "zwei"
+      },
+      {
+        "term": "four",
+        "german": "vier"
+      },
+      {
+        "term": "five",
+        "german": "fünf"
+      },
+      {
+        "term": "six",
+        "german": "sechs"
+      },
+      {
+        "term": "seven",
+        "german": "sieben"
+      },
+      {
+        "term": "eight",
+        "german": "acht"
+      },
+      {
+        "term": "nine",
+        "german": "neun"
+      },
+      {
+        "term": "ten",
+        "german": "zehn"
+      },
+      {
+        "term": "eleven",
+        "german": "elf"
+      },
+      {
+        "term": "twenty",
+        "german": "zwanzig"
+      }
+    ]
+  },
+  {
+    "pos": "Zahl",
+    "en": "It costs * euros.",
+    "de": "Es kostet * Euro.",
+    "more": "I only have * euros left.",
+    "other": "Ich habe nur noch * Euro.",
+    "words": [
+      {
+        "term": "thirteen",
+        "german": "dreizehn"
+      },
+      {
+        "term": "fourteen",
+        "german": "vierzehn"
+      },
+      {
+        "term": "fifteen",
+        "german": "fünfzehn"
+      },
+      {
+        "term": "sixteen",
+        "german": "sechzehn"
+      },
+      {
+        "term": "seventeen",
+        "german": "siebzehn"
+      },
+      {
+        "term": "eighteen",
+        "german": "achtzehn"
+      },
+      {
+        "term": "nineteen",
+        "german": "neunzehn"
+      },
+      {
+        "term": "thirty",
+        "german": "dreißig"
+      },
+      {
+        "term": "fifty",
+        "german": "fünfzig"
+      },
+      {
+        "term": "a hundred",
+        "german": "hundert"
+      }
+    ]
+  },
+  {
+    "pos": "Zeitangabe",
+    "en": "It's *.",
+    "de": "Es ist *.",
+    "more": "My clock says it's *.",
+    "other": "Meine Uhr zeigt * an.",
+    "words": [
+      {
+        "term": "one o'clock",
+        "german": "ein Uhr"
+      },
+      {
+        "term": "quarter past two",
+        "german": "Viertel nach zwei"
+      },
+      {
+        "term": "half past three",
+        "german": "halb vier"
+      },
+      {
+        "term": "quarter to five",
+        "german": "Viertel vor fünf"
+      },
+      {
+        "term": "midnight",
+        "german": "Mitternacht"
+      },
+      {
+        "term": "noon",
+        "german": "Mittag"
+      },
+      {
+        "term": "ten past six",
+        "german": "zehn nach sechs"
+      },
+      {
+        "term": "five to seven",
+        "german": "fünf vor sieben"
+      },
+      {
+        "term": "eight thirty",
+        "german": "acht Uhr dreißig"
+      },
+      {
+        "term": "nine fifteen",
+        "german": "neun Uhr fünfzehn"
+      }
+    ]
+  },
+  {
+    "pos": "Zeitangabe",
+    "en": "I'll see you *.",
+    "de": "Wir sehen uns *.",
+    "more": "Can we meet * instead?",
+    "other": "Können wir uns stattdessen * treffen?",
+    "words": [
+      {
+        "term": "today",
+        "german": "heute",
+        "alternatives": [
+          "heute am Tag"
+        ]
+      },
+      {
+        "term": "tonight",
+        "german": "heute Abend"
+      },
+      {
+        "term": "this morning",
+        "german": "heute Morgen"
+      },
+      {
+        "term": "on Tuesday",
+        "german": "am Dienstag"
+      },
+      {
+        "term": "on Wednesday",
+        "german": "am Mittwoch"
+      },
+      {
+        "term": "on Thursday",
+        "german": "am Donnerstag"
+      },
+      {
+        "term": "on Saturday",
+        "german": "am Samstag"
+      },
+      {
+        "term": "on Sunday",
+        "german": "am Sonntag"
+      },
+      {
+        "term": "at the weekend",
+        "german": "am Wochenende"
+      },
+      {
+        "term": "next month",
+        "german": "nächsten Monat"
+      }
+    ]
+  }
+]

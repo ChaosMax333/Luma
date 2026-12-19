@@ -1,0 +1,733 @@
+[
+ {
+  "entry": {
+   "term": "de Lyon",
+   "german": "aus Lyon"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Lyon.",
+    "source": "Ich komme aus Lyon."
+   },
+   {
+    "target": "Vous venez aussi de Lyon ?",
+    "source": "Kommen Sie auch aus Lyon?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Strasbourg",
+   "german": "aus Straßburg"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Strasbourg.",
+    "source": "Ich komme aus Straßburg."
+   },
+   {
+    "target": "Vous venez aussi de Strasbourg ?",
+    "source": "Kommen Sie auch aus Straßburg?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Bruxelles",
+   "german": "aus Brüssel"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Bruxelles.",
+    "source": "Ich komme aus Brüssel."
+   },
+   {
+    "target": "Vous venez aussi de Bruxelles ?",
+    "source": "Kommen Sie auch aus Brüssel?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Genève",
+   "german": "aus Genf"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Genève.",
+    "source": "Ich komme aus Genf."
+   },
+   {
+    "target": "Vous venez aussi de Genève ?",
+    "source": "Kommen Sie auch aus Genf?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Nice",
+   "german": "aus Nizza"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Nice.",
+    "source": "Ich komme aus Nizza."
+   },
+   {
+    "target": "Vous venez aussi de Nice ?",
+    "source": "Kommen Sie auch aus Nizza?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Vienne",
+   "german": "aus Wien"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Vienne.",
+    "source": "Ich komme aus Wien."
+   },
+   {
+    "target": "Vous venez aussi de Vienne ?",
+    "source": "Kommen Sie auch aus Wien?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Prague",
+   "german": "aus Prag"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Prague.",
+    "source": "Ich komme aus Prag."
+   },
+   {
+    "target": "Vous venez aussi de Prague ?",
+    "source": "Kommen Sie auch aus Prag?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Madrid",
+   "german": "aus Madrid"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Madrid.",
+    "source": "Ich komme aus Madrid."
+   },
+   {
+    "target": "Vous venez aussi de Madrid ?",
+    "source": "Kommen Sie auch aus Madrid?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Rome",
+   "german": "aus Rom"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Rome.",
+    "source": "Ich komme aus Rom."
+   },
+   {
+    "target": "Vous venez aussi de Rome ?",
+    "source": "Kommen Sie auch aus Rom?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "de Lisbonne",
+   "german": "aus Lissabon"
+  },
+  "part": "Herkunft",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je viens de Lisbonne.",
+    "source": "Ich komme aus Lissabon."
+   },
+   {
+    "target": "Vous venez aussi de Lisbonne ?",
+    "source": "Kommen Sie auch aus Lissabon?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "en ville",
+   "german": "in der Stadt"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite en ville.",
+    "source": "Ich wohne in der Stadt."
+   },
+   {
+    "target": "Tu vis encore en ville ?",
+    "source": "Lebst du noch in der Stadt?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "à la campagne",
+   "german": "auf dem Land"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite à la campagne.",
+    "source": "Ich wohne auf dem Land."
+   },
+   {
+    "target": "Tu vis encore à la campagne ?",
+    "source": "Lebst du noch auf dem Land?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "en banlieue",
+   "german": "in einem Vorort"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite en banlieue.",
+    "source": "Ich wohne in einem Vorort."
+   },
+   {
+    "target": "Tu vis encore en banlieue ?",
+    "source": "Lebst du noch in einem Vorort?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "au centre-ville",
+   "german": "in der Innenstadt",
+   "synonyms": [
+    "dans le centre-ville"
+   ],
+   "sentenceAlternatives": [
+    [
+     "J’habite dans le centre-ville."
+    ],
+    [
+     "Tu vis encore dans le centre-ville ?"
+    ]
+   ]
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite au centre-ville.",
+    "source": "Ich wohne in der Innenstadt."
+   },
+   {
+    "target": "Tu vis encore au centre-ville ?",
+    "source": "Lebst du noch in der Innenstadt?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "dans un village",
+   "german": "in einem Dorf"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite dans un village.",
+    "source": "Ich wohne in einem Dorf."
+   },
+   {
+    "target": "Tu vis encore dans un village ?",
+    "source": "Lebst du noch in einem Dorf?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "près de la gare",
+   "german": "in Bahnhofsnähe"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite près de la gare.",
+    "source": "Ich wohne in Bahnhofsnähe."
+   },
+   {
+    "target": "Tu vis encore près de la gare ?",
+    "source": "Lebst du noch in Bahnhofsnähe?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "dans le nord",
+   "german": "im Norden"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite dans le nord.",
+    "source": "Ich wohne im Norden."
+   },
+   {
+    "target": "Tu vis encore dans le nord ?",
+    "source": "Lebst du noch im Norden?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "dans le sud",
+   "german": "im Süden"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite dans le sud.",
+    "source": "Ich wohne im Süden."
+   },
+   {
+    "target": "Tu vis encore dans le sud ?",
+    "source": "Lebst du noch im Süden?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "au bord de la mer",
+   "german": "am Meer"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite au bord de la mer.",
+    "source": "Ich wohne am Meer."
+   },
+   {
+    "target": "Tu vis encore au bord de la mer ?",
+    "source": "Lebst du noch am Meer?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "dans les montagnes",
+   "german": "in den Bergen"
+  },
+  "part": "Wohnort",
+  "band": 2,
+  "examples": [
+   {
+    "target": "J’habite dans les montagnes.",
+    "source": "Ich wohne in den Bergen."
+   },
+   {
+    "target": "Tu vis encore dans les montagnes ?",
+    "source": "Lebst du noch in den Bergen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon nom de famille",
+   "german": "meinen Nachnamen"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon nom de famille.",
+    "source": "Ich muss meinen Nachnamen angeben."
+   },
+   {
+    "target": "Je peux donner mon nom de famille ?",
+    "source": "Kann ich meinen Nachnamen angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon deuxième prénom",
+   "german": "meinen zweiten Vornamen"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon deuxième prénom.",
+    "source": "Ich muss meinen zweiten Vornamen angeben."
+   },
+   {
+    "target": "Je peux donner mon deuxième prénom ?",
+    "source": "Kann ich meinen zweiten Vornamen angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon âge",
+   "german": "mein Alter"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon âge.",
+    "source": "Ich muss mein Alter angeben."
+   },
+   {
+    "target": "Je peux donner mon âge ?",
+    "source": "Kann ich mein Alter angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon adresse postale",
+   "german": "meine Postanschrift"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon adresse postale.",
+    "source": "Ich muss meine Postanschrift angeben."
+   },
+   {
+    "target": "Je peux donner mon adresse postale ?",
+    "source": "Kann ich meine Postanschrift angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon numéro de téléphone",
+   "german": "meine Telefonnummer"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon numéro de téléphone.",
+    "source": "Ich muss meine Telefonnummer angeben."
+   },
+   {
+    "target": "Je peux donner mon numéro de téléphone ?",
+    "source": "Kann ich meine Telefonnummer angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "ma profession",
+   "german": "meinen Beruf"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer ma profession.",
+    "source": "Ich muss meinen Beruf angeben."
+   },
+   {
+    "target": "Je peux donner ma profession ?",
+    "source": "Kann ich meinen Beruf angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "ma langue maternelle",
+   "german": "meine Muttersprache"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer ma langue maternelle.",
+    "source": "Ich muss meine Muttersprache angeben."
+   },
+   {
+    "target": "Je peux donner ma langue maternelle ?",
+    "source": "Kann ich meine Muttersprache angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "ma nationalité",
+   "german": "meine Staatsangehörigkeit"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer ma nationalité.",
+    "source": "Ich muss meine Staatsangehörigkeit angeben."
+   },
+   {
+    "target": "Je peux donner ma nationalité ?",
+    "source": "Kann ich meine Staatsangehörigkeit angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "mon pays de naissance",
+   "german": "mein Geburtsland"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer mon pays de naissance.",
+    "source": "Ich muss mein Geburtsland angeben."
+   },
+   {
+    "target": "Je peux donner mon pays de naissance ?",
+    "source": "Kann ich mein Geburtsland angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "ma date de naissance",
+   "german": "mein Geburtsdatum"
+  },
+  "part": "Angabe",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je dois indiquer ma date de naissance.",
+    "source": "Ich muss mein Geburtsdatum angeben."
+   },
+   {
+    "target": "Je peux donner ma date de naissance ?",
+    "source": "Kann ich mein Geburtsdatum angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "épeler mon nom",
+   "german": "meinen Namen buchstabieren"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux épeler mon nom.",
+    "source": "Ich kann meinen Namen buchstabieren."
+   },
+   {
+    "target": "Je dois épeler mon nom ?",
+    "source": "Muss ich meinen Namen buchstabieren?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "donner mon adresse",
+   "german": "meine Adresse angeben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux donner mon adresse.",
+    "source": "Ich kann meine Adresse angeben."
+   },
+   {
+    "target": "Je dois donner mon adresse ?",
+    "source": "Muss ich meine Adresse angeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "remplir ce formulaire",
+   "german": "dieses Formular ausfüllen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux remplir ce formulaire.",
+    "source": "Ich kann dieses Formular ausfüllen."
+   },
+   {
+    "target": "Je dois remplir ce formulaire ?",
+    "source": "Muss ich dieses Formular ausfüllen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "signer ici",
+   "german": "hier unterschreiben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux signer ici.",
+    "source": "Ich kann hier unterschreiben."
+   },
+   {
+    "target": "Je dois signer ici ?",
+    "source": "Muss ich hier unterschreiben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "montrer ma carte",
+   "german": "meine Karte zeigen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux montrer ma carte.",
+    "source": "Ich kann meine Karte zeigen."
+   },
+   {
+    "target": "Je dois montrer ma carte ?",
+    "source": "Muss ich meine Karte zeigen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "noter mon numéro",
+   "german": "meine Nummer aufschreiben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux noter mon numéro.",
+    "source": "Ich kann meine Nummer aufschreiben."
+   },
+   {
+    "target": "Je dois noter mon numéro ?",
+    "source": "Muss ich meine Nummer aufschreiben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "parler plus lentement",
+   "german": "langsamer sprechen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux parler plus lentement.",
+    "source": "Ich kann langsamer sprechen."
+   },
+   {
+    "target": "Je dois parler plus lentement ?",
+    "source": "Muss ich langsamer sprechen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "écrire en majuscules",
+   "german": "in Großbuchstaben schreiben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux écrire en majuscules.",
+    "source": "Ich kann in Großbuchstaben schreiben."
+   },
+   {
+    "target": "Je dois écrire en majuscules ?",
+    "source": "Muss ich in Großbuchstaben schreiben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "répéter mon prénom",
+   "german": "meinen Vornamen wiederholen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux répéter mon prénom.",
+    "source": "Ich kann meinen Vornamen wiederholen."
+   },
+   {
+    "target": "Je dois répéter mon prénom ?",
+    "source": "Muss ich meinen Vornamen wiederholen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "vérifier mes coordonnées",
+   "german": "meine Kontaktdaten prüfen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je peux vérifier mes coordonnées.",
+    "source": "Ich kann meine Kontaktdaten prüfen."
+   },
+   {
+    "target": "Je dois vérifier mes coordonnées ?",
+    "source": "Muss ich meine Kontaktdaten prüfen?"
+   }
+  ]
+ }
+]

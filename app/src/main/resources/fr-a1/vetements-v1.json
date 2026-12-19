@@ -1,0 +1,924 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "robe",
+   "gender": "f",
+   "article": "la",
+   "plural": "robes",
+   "mass": false,
+   "forms": "feminin · Plural · les robes",
+   "term": "la robe",
+   "german": "das Kleid"
+  },
+  "examples": [
+   {
+    "source": "Ich trage das Kleid.",
+    "target": "Je porte la robe."
+   },
+   {
+    "source": "Bevorzugst du das Kleid?",
+    "target": "Tu préfères la robe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "jupe",
+   "gender": "f",
+   "article": "la",
+   "plural": "jupes",
+   "mass": false,
+   "forms": "feminin · Plural · les jupes",
+   "term": "la jupe",
+   "german": "der Rock"
+  },
+  "examples": [
+   {
+    "source": "Ich trage den Rock.",
+    "target": "Je porte la jupe."
+   },
+   {
+    "source": "Bevorzugst du den Rock?",
+    "target": "Tu préfères la jupe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "pantalon",
+   "gender": "m",
+   "article": "le",
+   "plural": "pantalons",
+   "mass": false,
+   "forms": "maskulin · Plural · les pantalons",
+   "term": "le pantalon",
+   "german": "die Hose"
+  },
+  "examples": [
+   {
+    "source": "Ich trage die Hose.",
+    "target": "Je porte le pantalon."
+   },
+   {
+    "source": "Bevorzugst du die Hose?",
+    "target": "Tu préfères le pantalon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chemise",
+   "gender": "f",
+   "article": "la",
+   "plural": "chemises",
+   "mass": false,
+   "forms": "feminin · Plural · les chemises",
+   "term": "la chemise",
+   "german": "das Hemd"
+  },
+  "examples": [
+   {
+    "source": "Ich trage das Hemd.",
+    "target": "Je porte la chemise."
+   },
+   {
+    "source": "Bevorzugst du das Hemd?",
+    "target": "Tu préfères la chemise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "pull",
+   "gender": "m",
+   "article": "le",
+   "plural": "pulls",
+   "mass": false,
+   "forms": "maskulin · Plural · les pulls",
+   "term": "le pull",
+   "german": "der Pullover"
+  },
+  "examples": [
+   {
+    "source": "Ich trage den Pullover.",
+    "target": "Je porte le pull."
+   },
+   {
+    "source": "Bevorzugst du den Pullover?",
+    "target": "Tu préfères le pull ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "veste",
+   "gender": "f",
+   "article": "la",
+   "plural": "vestes",
+   "mass": false,
+   "forms": "feminin · Plural · les vestes",
+   "term": "la veste",
+   "german": "die Jacke"
+  },
+  "examples": [
+   {
+    "source": "Ich trage die Jacke.",
+    "target": "Je porte la veste."
+   },
+   {
+    "source": "Bevorzugst du die Jacke?",
+    "target": "Tu préfères la veste ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "manteau",
+   "gender": "m",
+   "article": "le",
+   "plural": "manteaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les manteaux",
+   "term": "le manteau",
+   "german": "der Mantel"
+  },
+  "examples": [
+   {
+    "source": "Ich trage den Mantel.",
+    "target": "Je porte le manteau."
+   },
+   {
+    "source": "Bevorzugst du den Mantel?",
+    "target": "Tu préfères le manteau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "t-shirt",
+   "gender": "m",
+   "article": "le",
+   "plural": "t-shirts",
+   "mass": false,
+   "forms": "maskulin · Plural · les t-shirts",
+   "term": "le t-shirt",
+   "german": "das T-Shirt"
+  },
+  "examples": [
+   {
+    "source": "Ich trage das T-Shirt.",
+    "target": "Je porte le t-shirt."
+   },
+   {
+    "source": "Bevorzugst du das T-Shirt?",
+    "target": "Tu préfères le t-shirt ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "short",
+   "gender": "m",
+   "article": "le",
+   "plural": "shorts",
+   "mass": false,
+   "forms": "maskulin · Plural · les shorts",
+   "term": "le short",
+   "german": "die kurze Hose"
+  },
+  "examples": [
+   {
+    "source": "Ich trage die kurze Hose.",
+    "target": "Je porte le short."
+   },
+   {
+    "source": "Bevorzugst du die kurze Hose?",
+    "target": "Tu préfères le short ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "costume",
+   "gender": "m",
+   "article": "le",
+   "plural": "costumes",
+   "mass": false,
+   "forms": "maskulin · Plural · les costumes",
+   "term": "le costume",
+   "german": "der Anzug"
+  },
+  "examples": [
+   {
+    "source": "Ich trage den Anzug.",
+    "target": "Je porte le costume."
+   },
+   {
+    "source": "Bevorzugst du den Anzug?",
+    "target": "Tu préfères le costume ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "chapeau",
+   "gender": "m",
+   "article": "le",
+   "plural": "chapeaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les chapeaux",
+   "term": "le chapeau",
+   "german": "der Hut"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Hut?",
+    "target": "Où est le chapeau ?"
+   },
+   {
+    "source": "Findest du den Hut?",
+    "target": "Tu trouves le chapeau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "casquette",
+   "gender": "f",
+   "article": "la",
+   "plural": "casquettes",
+   "mass": false,
+   "forms": "feminin · Plural · les casquettes",
+   "term": "la casquette",
+   "german": "die Kappe"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Kappe?",
+    "target": "Où est la casquette ?"
+   },
+   {
+    "source": "Findest du die Kappe?",
+    "target": "Tu trouves la casquette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "bonnet",
+   "gender": "m",
+   "article": "le",
+   "plural": "bonnets",
+   "mass": false,
+   "forms": "maskulin · Plural · les bonnets",
+   "term": "le bonnet",
+   "german": "die Mütze"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Mütze?",
+    "target": "Où est le bonnet ?"
+   },
+   {
+    "source": "Findest du die Mütze?",
+    "target": "Tu trouves le bonnet ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "écharpe",
+   "gender": "f",
+   "article": "l’",
+   "plural": "écharpes",
+   "mass": false,
+   "forms": "feminin · Plural · les écharpes",
+   "term": "l’écharpe",
+   "german": "der Schal"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Schal?",
+    "target": "Où est l’écharpe ?"
+   },
+   {
+    "source": "Findest du den Schal?",
+    "target": "Tu trouves l’écharpe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ceinture",
+   "gender": "f",
+   "article": "la",
+   "plural": "ceintures",
+   "mass": false,
+   "forms": "feminin · Plural · les ceintures",
+   "term": "la ceinture",
+   "german": "der Gürtel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Gürtel?",
+    "target": "Où est la ceinture ?"
+   },
+   {
+    "source": "Findest du den Gürtel?",
+    "target": "Tu trouves la ceinture ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "montre",
+   "gender": "f",
+   "article": "la",
+   "plural": "montres",
+   "mass": false,
+   "forms": "feminin · Plural · les montres",
+   "term": "la montre",
+   "german": "die Armbanduhr"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Armbanduhr?",
+    "target": "Où est la montre ?"
+   },
+   {
+    "source": "Findest du die Armbanduhr?",
+    "target": "Tu trouves la montre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "bague",
+   "gender": "f",
+   "article": "la",
+   "plural": "bagues",
+   "mass": false,
+   "forms": "feminin · Plural · les bagues",
+   "term": "la bague",
+   "german": "der Ring"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Ring?",
+    "target": "Où est la bague ?"
+   },
+   {
+    "source": "Findest du den Ring?",
+    "target": "Tu trouves la bague ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "gant",
+   "gender": "m",
+   "article": "le",
+   "plural": "gants",
+   "mass": false,
+   "forms": "maskulin · Plural · les gants",
+   "term": "le gant",
+   "german": "der Handschuh"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Handschuh?",
+    "target": "Où est le gant ?"
+   },
+   {
+    "source": "Findest du den Handschuh?",
+    "target": "Tu trouves le gant ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "chaussette",
+   "gender": "f",
+   "article": "la",
+   "plural": "chaussettes",
+   "mass": false,
+   "forms": "feminin · Plural · les chaussettes",
+   "term": "la chaussette",
+   "german": "die Socke"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Socke?",
+    "target": "Où est la chaussette ?"
+   },
+   {
+    "source": "Findest du die Socke?",
+    "target": "Tu trouves la chaussette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "chaussure",
+   "gender": "f",
+   "article": "la",
+   "plural": "chaussures",
+   "mass": false,
+   "forms": "feminin · Plural · les chaussures",
+   "term": "la chaussure",
+   "german": "der Schuh"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Schuh?",
+    "target": "Où est la chaussure ?"
+   },
+   {
+    "source": "Findest du den Schuh?",
+    "target": "Tu trouves la chaussure ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "jean",
+   "gender": "m",
+   "article": "le",
+   "plural": "jeans",
+   "mass": false,
+   "forms": "maskulin · Plural · les jeans",
+   "term": "le jean",
+   "german": "die Jeans"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Jeans.",
+    "target": "Je préfère le jean."
+   },
+   {
+    "source": "Möchtest du die Jeans kaufen?",
+    "target": "Tu veux acheter le jean ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "maillot de bain",
+   "gender": "m",
+   "article": "le",
+   "plural": "maillots de bain",
+   "mass": false,
+   "forms": "maskulin · Plural · les maillots de bain",
+   "term": "le maillot de bain",
+   "german": "der Badeanzug"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Badeanzug.",
+    "target": "Je préfère le maillot de bain."
+   },
+   {
+    "source": "Möchtest du den Badeanzug kaufen?",
+    "target": "Tu veux acheter le maillot de bain ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "parapluie",
+   "gender": "m",
+   "article": "le",
+   "plural": "parapluies",
+   "mass": false,
+   "forms": "maskulin · Plural · les parapluies",
+   "term": "le parapluie",
+   "german": "der Regenschirm"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Regenschirm.",
+    "target": "Je préfère le parapluie."
+   },
+   {
+    "source": "Möchtest du den Regenschirm kaufen?",
+    "target": "Tu veux acheter le parapluie ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "sac à dos",
+   "gender": "m",
+   "article": "le",
+   "plural": "sacs à dos",
+   "mass": false,
+   "forms": "maskulin · Plural · les sacs à dos",
+   "term": "le sac à dos",
+   "german": "der Rucksack"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Rucksack.",
+    "target": "Je préfère le sac à dos."
+   },
+   {
+    "source": "Möchtest du den Rucksack kaufen?",
+    "target": "Tu veux acheter le sac à dos ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "cravate",
+   "gender": "f",
+   "article": "la",
+   "plural": "cravates",
+   "mass": false,
+   "forms": "feminin · Plural · les cravates",
+   "term": "la cravate",
+   "german": "die Krawatte"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Krawatte.",
+    "target": "Je préfère la cravate."
+   },
+   {
+    "source": "Möchtest du die Krawatte kaufen?",
+    "target": "Tu veux acheter la cravate ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "blouse",
+   "gender": "f",
+   "article": "la",
+   "plural": "blouses",
+   "mass": false,
+   "forms": "feminin · Plural · les blouses",
+   "term": "la blouse",
+   "german": "die Bluse"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Bluse.",
+    "target": "Je préfère la blouse."
+   },
+   {
+    "source": "Möchtest du die Bluse kaufen?",
+    "target": "Tu veux acheter la blouse ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "pyjama",
+   "gender": "m",
+   "article": "le",
+   "plural": "pyjamas",
+   "mass": false,
+   "forms": "maskulin · Plural · les pyjamas",
+   "term": "le pyjama",
+   "german": "der Schlafanzug"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Schlafanzug.",
+    "target": "Je préfère le pyjama."
+   },
+   {
+    "source": "Möchtest du den Schlafanzug kaufen?",
+    "target": "Tu veux acheter le pyjama ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "gilet",
+   "gender": "m",
+   "article": "le",
+   "plural": "gilets",
+   "mass": false,
+   "forms": "maskulin · Plural · les gilets",
+   "term": "le gilet",
+   "german": "die Weste"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Weste.",
+    "target": "Je préfère le gilet."
+   },
+   {
+    "source": "Möchtest du die Weste kaufen?",
+    "target": "Tu veux acheter le gilet ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "botte",
+   "gender": "f",
+   "article": "la",
+   "plural": "bottes",
+   "mass": false,
+   "forms": "feminin · Plural · les bottes",
+   "term": "la botte",
+   "german": "der Stiefel"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Stiefel.",
+    "target": "Je préfère la botte."
+   },
+   {
+    "source": "Möchtest du den Stiefel kaufen?",
+    "target": "Tu veux acheter la botte ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "étiquette",
+   "gender": "f",
+   "article": "l’",
+   "plural": "étiquettes",
+   "mass": false,
+   "forms": "feminin · Plural · les étiquettes",
+   "term": "l’étiquette",
+   "german": "das Etikett"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge das Etikett.",
+    "target": "Je préfère l’étiquette."
+   },
+   {
+    "source": "Möchtest du das Etikett kaufen?",
+    "target": "Tu veux acheter l’étiquette ?"
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "trop grand",
+   "german": "zu groß"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist zu groß.",
+    "target": "Ce pantalon est trop grand."
+   },
+   {
+    "source": "Der Mantel ist auch zu groß.",
+    "target": "Le manteau est trop grand aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "trop petit",
+   "german": "zu klein"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist zu klein.",
+    "target": "Ce pantalon est trop petit."
+   },
+   {
+    "source": "Der Mantel ist auch zu klein.",
+    "target": "Le manteau est trop petit aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "élégant",
+   "german": "elegant"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist elegant.",
+    "target": "Ce pantalon est élégant."
+   },
+   {
+    "source": "Der Mantel ist auch elegant.",
+    "target": "Le manteau est élégant aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "confortable",
+   "german": "bequem"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist bequem.",
+    "target": "Ce pantalon est confortable."
+   },
+   {
+    "source": "Der Mantel ist auch bequem.",
+    "target": "Le manteau est confortable aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "propre",
+   "german": "sauber"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist sauber.",
+    "target": "Ce pantalon est propre."
+   },
+   {
+    "source": "Der Mantel ist auch sauber.",
+    "target": "Le manteau est propre aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "sale",
+   "german": "schmutzig"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist schmutzig.",
+    "target": "Ce pantalon est sale."
+   },
+   {
+    "source": "Der Mantel ist auch schmutzig.",
+    "target": "Le manteau est sale aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "cher",
+   "german": "teuer",
+   "synonyms": [
+    "coûteux"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Ce pantalon est coûteux."
+    ],
+    [
+     "Le manteau est coûteux aussi."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist teuer.",
+    "target": "Ce pantalon est cher."
+   },
+   {
+    "source": "Der Mantel ist auch teuer.",
+    "target": "Le manteau est cher aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "bon marché",
+   "german": "preiswert",
+   "synonyms": [
+    "peu cher"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Ce pantalon est peu cher."
+    ],
+    [
+     "Le manteau est peu cher aussi."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist preiswert.",
+    "target": "Ce pantalon est bon marché."
+   },
+   {
+    "source": "Der Mantel ist auch preiswert.",
+    "target": "Le manteau est bon marché aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "serré",
+   "german": "eng"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist eng.",
+    "target": "Ce pantalon est serré."
+   },
+   {
+    "source": "Der Mantel ist auch eng.",
+    "target": "Le manteau est serré aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "large",
+   "german": "weit"
+  },
+  "examples": [
+   {
+    "source": "Diese Hose ist weit.",
+    "target": "Ce pantalon est large."
+   },
+   {
+    "source": "Der Mantel ist auch weit.",
+    "target": "Le manteau est large aussi."
+   }
+  ]
+ }
+]

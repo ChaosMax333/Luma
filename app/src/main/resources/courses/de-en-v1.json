@@ -1,0 +1,1631 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "source": "de",
+  "target": "en",
+  "credits": "Luma · eigene Texte und Aufgaben, 2026. Stufenorientierung nach Europarat, GER Tabelle 1 und 2.",
+  "license": "Eigenmaterial des Projekts. Weitergabe unter einer offenen Lizenz noch zu klären.",
+  "levels": [
+    {
+      "code": "A1",
+      "title": "Grundlagen",
+      "goals": [
+        "Einer kurzen Notiz Ort und Zeit entnehmen.",
+        "Bei langsamem Sprechen zwei Einzelheiten einer Einladung erkennen.",
+        "Sich vorstellen und eine einfache Rückfrage stellen.",
+        "Eine kurze Nachricht mit Treffpunkt und Uhrzeit schreiben.",
+        "Einfache Aussagen, Fragen und Verneinungen bilden.",
+        "Familie, Farben und Speisen passend benennen."
+      ]
+    },
+    {
+      "code": "A2",
+      "title": "Alltagskommunikation",
+      "goals": [
+        "Fahrpläne und Angebote nach Zeit und Preis vergleichen.",
+        "In einer Durchsage Ziel und geändertes Gleis erkennen.",
+        "Beim Einkauf einen Umtausch aushandeln und den Grund nennen.",
+        "Eine Verabredung absagen und eine Alternative anbieten.",
+        "Vergangene Ereignisse von laufenden Handlungen und Plänen unterscheiden.",
+        "Bei Arbeit, Freizeit und Arztbesuch je einen Wunsch äußern."
+      ]
+    },
+    {
+      "code": "B1",
+      "title": "Selbstständige Sprachverwendung",
+      "goals": [
+        "In einem Reisebericht Ereignisse und Begründungen ordnen.",
+        "In einem Gespräch das Problem und zwei Vorschläge erkennen.",
+        "Ein Erlebnis zusammenhängend schildern und eine Meinung begründen.",
+        "Einen Bericht mit Anlass, Ablauf und Ergebnis schreiben.",
+        "Vorzeitigkeit, Bedingungen und berichtete Rede unterscheiden.",
+        "Formelle und private Anfragen situationsgerecht formulieren."
+      ]
+    },
+    {
+      "code": "B2",
+      "title": "Fortgeschrittene Sprachverwendung",
+      "goals": [
+        "In einem Leitartikel These, Belege und Einwand unterscheiden.",
+        "In einer Diskussion Positionen und Kompromiss benennen.",
+        "Eine Entscheidung verteidigen und auf zwei Einwände eingehen.",
+        "In einer formellen E-Mail Optionen und Folgen abwägen.",
+        "Passiv und Modalverben gezielt für sachliche Distanz einsetzen.",
+        "Redewendungen und Phrasal Verbs passend zum Register umformulieren."
+      ]
+    },
+    {
+      "code": "C1",
+      "title": "Fortgeschrittene Sprachkompetenz",
+      "goals": [
+        "In Fachtexten implizite Annahmen mit Textbelegen begründen.",
+        "In einem längeren Vortrag Wendepunkte und indirekte Kritik erkennen.",
+        "Eine Diskussion zusammenführen und differenziert auf Gegenargumente reagieren.",
+        "Zwei Fachtexte präzise zusammenfassen und die Evidenz kritisch einordnen.",
+        "Komplexe Sätze zur Gewichtung von Aussagen umformen.",
+        "Kollokationen, Ironie und Mehrdeutigkeit im Kontext erklären."
+      ]
+    }
+  ],
+  "plans": {
+    "placement": 6,
+    "final": 12,
+    "practice": 3,
+    "points": 5
+  },
+  "fields": [
+    {
+      "id": "letters",
+      "level": "A1",
+      "chapter": "Erste Kontakte",
+      "title": "Alphabet und Aussprache",
+      "goal": "Ich kann einen Namen buchstabieren.",
+      "rule": "be",
+      "scene": "clarify",
+      "interest": "DAILY",
+      "tip": "Im Englischen klingt A ungefähr wie „ei“, E wie „ii“ und I wie „ai“. Sprich jeden Buchstaben einzeln mit.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "My name is Lee. L, E, E. This is my name tag.",
+          "prompt": "Welcher Buchstabe kommt zweimal vor?",
+          "key": "E",
+          "choices": [
+            "E",
+            "L",
+            "I"
+          ],
+          "reason": "Lee endet mit zwei E."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "My name is Sam. S, A, M.",
+          "prompt": "Wie schreibt sich der Name?",
+          "key": "Sam",
+          "choices": [
+            "Sam",
+            "Sem",
+            "Sim"
+          ],
+          "reason": "Der mittlere Buchstabe ist das englische A."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "I ___ Sam.",
+          "prompt": "Ergänze die passende Form von „be“.",
+          "key": "am",
+          "choices": [
+            "am",
+            "are",
+            "is"
+          ],
+          "reason": "Nach I steht am."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "CONTEXT",
+          "context": "Can you ___ your name? S, A, M.",
+          "prompt": "Welches Verb bittet ums Buchstabieren?",
+          "key": "spell",
+          "choices": [
+            "spell",
+            "eat",
+            "sleep"
+          ],
+          "reason": "Spell bedeutet buchstabieren."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe den Namen Kim und trenne seine Buchstaben mit Strichen.",
+          "key": "Kim. K-I-M.",
+          "criteria": [
+            "Der Name ist vollständig.",
+            "Die drei Buchstaben stehen in der richtigen Reihenfolge."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Sag deinen Vornamen und buchstabiere ihn laut. Prüfe die Buchstaben selbst.",
+          "key": "I'm Ben. B, E, N.",
+          "criteria": [
+            "Ich habe meinen Namen gesagt.",
+            "Ich habe jeden Buchstaben einzeln ausgesprochen."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "letter",
+          "translation": "Buchstabe",
+          "pos": "Nomen",
+          "example": "E is a letter.",
+          "forms": "letters"
+        },
+        {
+          "term": "name",
+          "translation": "Name",
+          "pos": "Nomen",
+          "example": "What is your name?",
+          "forms": "names",
+          "collocation": "first name · Vorname"
+        },
+        {
+          "term": "spell",
+          "translation": "buchstabieren",
+          "pos": "Verb",
+          "example": "Can you spell your name?",
+          "forms": "spells, spelled",
+          "variant": "BrE auch spelt"
+        },
+        {
+          "term": "again",
+          "translation": "noch einmal",
+          "pos": "Adverb",
+          "example": "Please say it again."
+        }
+      ],
+      "alphabet": "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
+      "assessment": {
+        "skill": "LISTEN",
+        "kind": "AUDIO",
+        "context": "My name is Tim. T, I, M.",
+        "prompt": "Welche Schreibweise stimmt?",
+        "key": "Tim",
+        "choices": [
+          "Tim",
+          "Tom",
+          "Tem"
+        ],
+        "reason": "Der zweite Buchstabe ist I."
+      }
+    },
+    {
+      "id": "hello",
+      "level": "A1",
+      "chapter": "Erste Kontakte",
+      "title": "Begrüßung und Herkunft",
+      "goal": "Ich kann jemanden begrüßen und mich vorstellen.",
+      "rule": "be",
+      "scene": "hello",
+      "interest": "TRAVEL",
+      "tip": "„I'm“ ist die Kurzform von „I am“. Nach „from“ steht hier der Herkunftsort.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Hi, I'm May. I'm from Leeds. I live in York now.",
+          "prompt": "Woher kommt May ursprünglich?",
+          "key": "Leeds",
+          "choices": [
+            "Leeds",
+            "York",
+            "London"
+          ],
+          "reason": "From nennt die Herkunft. In York wohnt May jetzt."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Hello, I'm Leo. I'm from London. Nice to meet you.",
+          "prompt": "Wie heißt der Sprecher?",
+          "key": "Leo",
+          "choices": [
+            "Leo",
+            "Leon",
+            "Lee"
+          ],
+          "reason": "Auf I'm folgt zuerst der Vorname Leo."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "You ___ from Berlin.",
+          "prompt": "Welche Form passt zu „you“?",
+          "key": "are",
+          "choices": [
+            "are",
+            "am",
+            "is"
+          ],
+          "reason": "Zu you gehört are, auch bei einer einzelnen Person."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "REGISTER",
+          "context": "You meet a friend at school.",
+          "prompt": "Welche Begrüßung klingt besonders locker?",
+          "key": "Hi!",
+          "choices": [
+            "Hi!",
+            "Good evening, sir.",
+            "Goodbye!"
+          ],
+          "reason": "Unter Freunden ist Hi üblich."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe eine kurze Begrüßung mit Namen und Herkunft.",
+          "key": "Hello! My name is Sara. I'm from Bonn.",
+          "criteria": [
+            "Ich habe gegrüßt und meinen Namen genannt.",
+            "Ich habe meine Herkunft mit from angegeben."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Begrüße Jamie und frage nach der Herkunft.",
+          "key": "Hi Jamie! Where are you from?",
+          "criteria": [
+            "Ich habe Jamie begrüßt.",
+            "Meine Frage enthält where und from."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "hello",
+          "translation": "hallo",
+          "pos": "Gruß",
+          "example": "Hello, Kim!",
+          "synonyms": [
+            "hi"
+          ]
+        },
+        {
+          "term": "goodbye",
+          "translation": "auf Wiedersehen",
+          "pos": "Gruß",
+          "example": "Goodbye, Sam!",
+          "synonyms": [
+            "bye"
+          ],
+          "usage": "informell · bye"
+        },
+        {
+          "term": "from",
+          "translation": "aus",
+          "pos": "Präposition",
+          "example": "I am from Rome."
+        },
+        {
+          "term": "meet",
+          "translation": "kennenlernen",
+          "pos": "Verb",
+          "example": "Nice to meet you.",
+          "forms": "meets, met"
+        }
+      ],
+      "assessment": {
+        "skill": "GRAMMAR",
+        "kind": "GAP",
+        "context": "I ___ from Cork.",
+        "prompt": "Wähle die Form von „be“.",
+        "key": "am",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "reason": "Zu I gehört am."
+      }
+    },
+    {
+      "id": "family",
+      "level": "A1",
+      "chapter": "Erste Kontakte",
+      "title": "Familie und Pronomen",
+      "goal": "Ich kann zwei Angehörige vorstellen und mit Pronomen auf sie verweisen.",
+      "rule": "pronoun",
+      "scene": "hello",
+      "interest": "DAILY",
+      "tip": "Nach einer Vorstellung kannst du den Namen durch he, she oder they ersetzen.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "This is my brother Jack. He is seven. My sister Mia is ten.",
+          "prompt": "Wer ist sieben Jahre alt?",
+          "key": "Jack",
+          "choices": [
+            "Jack",
+            "Mia",
+            "Beide"
+          ],
+          "reason": "He bezieht sich auf den Bruder Jack."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "My sister Lily and my brother Joe live in Bath. I live in Leeds.",
+          "prompt": "Wo wohnen die Geschwister der sprechenden Person?",
+          "key": "Bath",
+          "choices": [
+            "Bath",
+            "Leeds",
+            "York"
+          ],
+          "reason": "Nur die sprechende Person lebt in Leeds."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "Tom and Lia are here. ___ are my parents.",
+          "prompt": "Ersetze beide Namen durch ein Pronomen.",
+          "key": "They",
+          "choices": [
+            "They",
+            "He",
+            "She"
+          ],
+          "reason": "They steht hier für zwei Personen."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "SYNONYM",
+          "context": "My dad is here.",
+          "prompt": "Was bedeutet „dad“?",
+          "key": "father",
+          "choices": [
+            "father",
+            "brother",
+            "sister"
+          ],
+          "reason": "Dad ist die vertraute Form von father."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Stelle zwei Familienmitglieder vor und sage, wo sie wohnen.",
+          "key": "Ben and Liz are my parents. They live in Bonn.",
+          "criteria": [
+            "Ich habe zwei Personen vorgestellt.",
+            "Ich habe mit they den Wohnort genannt."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Stelle einen Bruder oder eine Schwester mit Namen und Alter vor. Du kannst dir eine Person ausdenken.",
+          "key": "This is my sister Mia. She is ten.",
+          "criteria": [
+            "Ich habe Beziehung und Namen genannt.",
+            "Ich habe das Alter mit he oder she und is angegeben."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "brother",
+          "translation": "Bruder",
+          "pos": "Nomen",
+          "example": "This is my brother.",
+          "forms": "brothers"
+        },
+        {
+          "term": "sister",
+          "translation": "Schwester",
+          "pos": "Nomen",
+          "example": "My sister is ten.",
+          "forms": "sisters"
+        },
+        {
+          "term": "parents",
+          "translation": "Eltern",
+          "pos": "Nomen",
+          "example": "My parents live here.",
+          "forms": "parent"
+        },
+        {
+          "term": "father",
+          "translation": "Vater",
+          "pos": "Nomen",
+          "example": "My father is at home.",
+          "forms": "fathers",
+          "synonyms": [
+            "dad"
+          ],
+          "usage": "informell · dad"
+        }
+      ],
+      "assessment": {
+        "skill": "READ",
+        "kind": "TEXT",
+        "context": "Jo is my sister. Her son Dan is eight. My son Max is five.",
+        "prompt": "Wer ist acht?",
+        "key": "Dan",
+        "choices": [
+          "Dan",
+          "Max",
+          "Jo"
+        ],
+        "reason": "Her son Dan is eight nennt Alter und Namen."
+      }
+    },
+    {
+      "id": "numbers",
+      "level": "A1",
+      "chapter": "Zeit und Dinge",
+      "title": "Zahlen und Mengen",
+      "goal": "Ich kann Mengen bis zwanzig unterscheiden und angeben.",
+      "rule": "plural",
+      "scene": "market",
+      "interest": "FOOD",
+      "tip": "One, two, three, four, five, six, seven, eight, nine, ten. Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Shopping list for the party. Six apples, twelve eggs and two bags of rice.",
+          "prompt": "Wie viele Eier stehen auf der Liste?",
+          "key": "12",
+          "choices": [
+            "12",
+            "6",
+            "2"
+          ],
+          "reason": "Twelve eggs bedeutet zwölf Eier."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "I need thirteen pens. Yes, thirteen pens and three books.",
+          "prompt": "Wie viele Stifte werden gebraucht?",
+          "key": "13",
+          "choices": [
+            "13",
+            "3",
+            "30"
+          ],
+          "reason": "Thirteen endet auf -teen. Thirty bedeutet dreißig."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "There are three ___ on the table.",
+          "prompt": "Wähle die Mehrzahl von „box“.",
+          "key": "boxes",
+          "choices": [
+            "boxes",
+            "box",
+            "boxs"
+          ],
+          "reason": "Nach x folgt im Plural meist -es."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "FORMATION",
+          "context": "One child, two ___.",
+          "prompt": "Bilde die unregelmäßige Mehrzahl.",
+          "key": "children",
+          "choices": [
+            "children",
+            "childs",
+            "childes"
+          ],
+          "reason": "Die Mehrzahl von child lautet children."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe eine Einkaufsliste mit zwei Dingen und ausgeschriebenen Mengen.",
+          "key": "Six apples and two eggs.",
+          "criteria": [
+            "Ich habe zwei Zahlen ausgeschrieben.",
+            "Die Nomen stimmen mit den Mengen überein."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Bestelle drei Äpfel und zwei Birnen.",
+          "key": "Three apples and two pears, please.",
+          "criteria": [
+            "Ich habe beide Mengen genannt.",
+            "Ich habe die Bestellung mit please abgeschlossen."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "one",
+          "translation": "eins",
+          "pos": "Zahlwort",
+          "example": "One apple is red."
+        },
+        {
+          "term": "three",
+          "translation": "drei",
+          "pos": "Zahlwort",
+          "example": "I have three pens."
+        },
+        {
+          "term": "twelve",
+          "translation": "zwölf",
+          "pos": "Zahlwort",
+          "example": "We need twelve eggs."
+        },
+        {
+          "term": "child",
+          "translation": "Kind",
+          "pos": "Nomen",
+          "example": "The child is here.",
+          "forms": "children"
+        }
+      ],
+      "numbers": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty",
+      "assessment": {
+        "skill": "VOCAB",
+        "kind": "CONTEXT",
+        "context": "We need eleven cups.",
+        "prompt": "Wie viele Tassen fehlen, wenn erst zehn da sind?",
+        "key": "Eine",
+        "choices": [
+          "Eine",
+          "Zwei",
+          "Elf"
+        ],
+        "reason": "Eleven bedeutet elf. Zehn sind schon da."
+      }
+    },
+    {
+      "id": "time",
+      "level": "A1",
+      "chapter": "Zeit und Dinge",
+      "title": "Uhrzeiten und Termine",
+      "goal": "Ich kann eine Uhrzeit verstehen und einen Treffpunkt vereinbaren.",
+      "rule": "preposition",
+      "scene": "cinema",
+      "interest": "RAIL",
+      "tip": "Half past six ist 6.30 Uhr. Nutze at vor einer Uhrzeit und on vor einem Wochentag.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "The film starts at seven. Let's meet at half past six outside the cinema.",
+          "prompt": "Wann ist das Treffen?",
+          "key": "6.30 Uhr",
+          "choices": [
+            "6.30 Uhr",
+            "7.00 Uhr",
+            "7.30 Uhr"
+          ],
+          "reason": "Das Treffen ist eine halbe Stunde vor dem Film."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "The train leaves at eight. Meet me at the station at seven thirty.",
+          "prompt": "Wann fährt der Zug ab?",
+          "key": "8.00 Uhr",
+          "choices": [
+            "8.00 Uhr",
+            "7.30 Uhr",
+            "8.30 Uhr"
+          ],
+          "reason": "Leaves bezeichnet hier die Abfahrt."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "We meet ___ nine o'clock.",
+          "prompt": "Welche Präposition passt?",
+          "key": "at",
+          "choices": [
+            "at",
+            "on",
+            "in"
+          ],
+          "reason": "Vor Uhrzeiten steht at."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "ANTONYM",
+          "context": "The train is early.",
+          "prompt": "Welches Wort bedeutet das Gegenteil von early?",
+          "key": "late",
+          "choices": [
+            "late",
+            "fast",
+            "long"
+          ],
+          "reason": "Early heißt früh, late heißt spät."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe deinem Freund, wann und wo ihr euch am Freitag trefft.",
+          "key": "Let's meet at the station at six on Friday.",
+          "criteria": [
+            "Ich habe Ort und Uhrzeit angegeben.",
+            "Vor Friday steht on."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Frage nach einer Uhrzeit und schlage dann sieben Uhr vor.",
+          "key": "What time shall we meet? How about seven?",
+          "criteria": [
+            "Ich habe nach der Uhrzeit gefragt.",
+            "Ich habe sieben Uhr vorgeschlagen."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "early",
+          "translation": "früh",
+          "pos": "Adverb",
+          "example": "We arrive early.",
+          "antonyms": [
+            "late"
+          ]
+        },
+        {
+          "term": "late",
+          "translation": "spät",
+          "pos": "Adverb",
+          "example": "I arrive late.",
+          "antonyms": [
+            "early"
+          ]
+        },
+        {
+          "term": "station",
+          "translation": "Bahnhof",
+          "pos": "Nomen",
+          "example": "Meet me at the station.",
+          "forms": "stations",
+          "collocation": "train station"
+        },
+        {
+          "term": "half past",
+          "translation": "30 Minuten nach",
+          "pos": "Zeitangabe",
+          "example": "It's half past two.",
+          "usage": "half past two · halb drei"
+        }
+      ],
+      "assessment": {
+        "skill": "LISTEN",
+        "kind": "AUDIO",
+        "context": "The bus leaves at half past nine. Be there at nine.",
+        "prompt": "Wann fährt der Bus ab?",
+        "key": "9.30 Uhr",
+        "choices": [
+          "9.30 Uhr",
+          "9.00 Uhr",
+          "8.30 Uhr"
+        ],
+        "reason": "Half past nine ist halb zehn."
+      }
+    },
+    {
+      "id": "colours",
+      "level": "A1",
+      "chapter": "Zeit und Dinge",
+      "title": "Farben und Artikel",
+      "goal": "Ich kann einen Gegenstand anhand seiner Farbe beschreiben.",
+      "rule": "article",
+      "scene": "return",
+      "interest": "DAILY",
+      "tip": "Farben stehen vor dem Nomen. Für a oder an zählt der nächste Laut. Es heißt a blue bag und an orange bag.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "I have a red coat and a blue bag. My keys are in the bag.",
+          "prompt": "Welche Farbe hat die Tasche mit den Schlüsseln?",
+          "key": "Blau",
+          "choices": [
+            "Blau",
+            "Rot",
+            "Grün"
+          ],
+          "reason": "Blue beschreibt bag. Der Mantel ist rot."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Is this your green hat? No, my hat is yellow. The green one is Ben's.",
+          "prompt": "Welche Farbe hat Bens Hut?",
+          "key": "Grün",
+          "choices": [
+            "Grün",
+            "Gelb",
+            "Rot"
+          ],
+          "reason": "The green one meint den grünen Hut."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "It is ___ orange coat.",
+          "prompt": "Ergänze den unbestimmten Artikel.",
+          "key": "an",
+          "choices": [
+            "an",
+            "a",
+            "some"
+          ],
+          "reason": "Orange beginnt mit einem Vokallaut."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "CONTEXT",
+          "context": "The sky is clear and ___.",
+          "prompt": "Welche Farbe passt zu einem wolkenlosen Mittagshimmel?",
+          "key": "blue",
+          "choices": [
+            "blue",
+            "black",
+            "green"
+          ],
+          "reason": "Blue heißt blau."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Beschreibe eine rote Tasche und einen orangefarbenen Hut.",
+          "key": "I have a red bag and an orange hat.",
+          "criteria": [
+            "Beide Farben stehen vor dem Nomen.",
+            "Ich habe a und an passend gewählt."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Beschreibe zwei Kleidungsstücke in unterschiedlichen Farben.",
+          "key": "My coat is blue. My hat is green.",
+          "criteria": [
+            "Ich habe zwei Kleidungsstücke genannt.",
+            "Ich habe zwei Farben unterschieden."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "red",
+          "translation": "rot",
+          "pos": "Adjektiv",
+          "example": "The bag is red."
+        },
+        {
+          "term": "blue",
+          "translation": "blau",
+          "pos": "Adjektiv",
+          "example": "I like blue hats."
+        },
+        {
+          "term": "green",
+          "translation": "grün",
+          "pos": "Adjektiv",
+          "example": "My coat is green."
+        },
+        {
+          "term": "colour",
+          "translation": "Farbe",
+          "pos": "Nomen",
+          "example": "What colour is it?",
+          "forms": "colours",
+          "variant": "BrE colour · AmE color"
+        }
+      ],
+      "assessment": {
+        "skill": "GRAMMAR",
+        "kind": "GAP",
+        "context": "Here is ___ umbrella.",
+        "prompt": "Welcher unbestimmte Artikel passt?",
+        "key": "an",
+        "choices": [
+          "an",
+          "a",
+          "the"
+        ],
+        "reason": "Umbrella beginnt mit einem Vokallaut."
+      }
+    },
+    {
+      "id": "lunch",
+      "level": "A1",
+      "chapter": "Essen und Alltag",
+      "title": "Essen bestellen",
+      "goal": "Ich kann ein Gericht auswählen und höflich bestellen.",
+      "rule": "article",
+      "scene": "lunch",
+      "interest": "FOOD",
+      "tip": "Mit „I'd like …, please“ bestellst du höflich. „I'd“ steht hier für „I would“.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Today's lunch is tomato soup or a cheese sandwich. The soup comes with bread. The sandwich comes with salad.",
+          "prompt": "Was gibt es zur Suppe?",
+          "key": "Brot",
+          "choices": [
+            "Brot",
+            "Salat",
+            "Käse"
+          ],
+          "reason": "Comes with bread bedeutet hier, dass Brot dazugehört."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Would you like soup or a sandwich? Soup, please. With bread? No, thanks.",
+          "prompt": "Was bestellt die Person?",
+          "key": "Suppe ohne Brot",
+          "choices": [
+            "Suppe ohne Brot",
+            "Suppe mit Brot",
+            "Sandwich"
+          ],
+          "reason": "No, thanks lehnt das Brot ab."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "I'd like ___ sandwich, please.",
+          "prompt": "Setze den unbestimmten Artikel ein.",
+          "key": "a",
+          "choices": [
+            "a",
+            "an",
+            "two"
+          ],
+          "reason": "Sandwich beginnt mit einem Konsonantenlaut."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "REGISTER",
+          "context": "You are ordering lunch.",
+          "prompt": "Welche Bitte ist am höflichsten?",
+          "key": "Could I have the soup, please?",
+          "choices": [
+            "Could I have the soup, please?",
+            "Give me the soup!",
+            "Soup. Now!"
+          ],
+          "reason": "Could I have und please machen die Bitte höflich."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Bestelle schriftlich ein Sandwich und bitte um Wasser.",
+          "key": "I'd like a sandwich and some water, please.",
+          "criteria": [
+            "Ich habe Essen und Getränk genannt.",
+            "Ich habe eine höfliche Bitte formuliert."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Bestelle Suppe und lehne Brot freundlich ab.",
+          "key": "I'd like the soup, please. No bread, thank you.",
+          "criteria": [
+            "Ich habe Suppe bestellt.",
+            "Ich habe Brot höflich abgelehnt."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "soup",
+          "translation": "Suppe",
+          "pos": "Nomen",
+          "example": "The soup is hot.",
+          "collocation": "a bowl of soup"
+        },
+        {
+          "term": "sandwich",
+          "translation": "belegtes Brot",
+          "pos": "Nomen",
+          "example": "A sandwich, please.",
+          "forms": "sandwiches"
+        },
+        {
+          "term": "bread",
+          "translation": "Brot",
+          "pos": "Nomen",
+          "example": "I like bread.",
+          "collocation": "a slice of bread"
+        },
+        {
+          "term": "please",
+          "translation": "bitte",
+          "pos": "Höflichkeitsform",
+          "example": "Water, please."
+        }
+      ],
+      "assessment": {
+        "skill": "READ",
+        "kind": "TEXT",
+        "context": "Sorry, there is no soup today. We have fish with rice or eggs with bread.",
+        "prompt": "Was gibt es zum Fisch?",
+        "key": "Reis",
+        "choices": [
+          "Reis",
+          "Brot",
+          "Suppe"
+        ],
+        "reason": "Fish with rice bedeutet Fisch mit Reis."
+      }
+    },
+    {
+      "id": "drinks",
+      "level": "A1",
+      "chapter": "Essen und Alltag",
+      "title": "Getränke im Café",
+      "goal": "Ich kann Vorlieben und Getränkewünsche ausdrücken.",
+      "rule": "order",
+      "scene": "cafe",
+      "interest": "FOOD",
+      "tip": "Nenne zuerst die Person, dann das Verb, dann das Getränk. „With“ bedeutet mit, „without“ bedeutet ohne.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Lia likes coffee with milk. Her friend Tom likes tea without milk. They both drink water.",
+          "prompt": "Wer trinkt Tee ohne Milch?",
+          "key": "Tom",
+          "choices": [
+            "Tom",
+            "Lia",
+            "Beide"
+          ],
+          "reason": "Without milk bedeutet ohne Milch."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Would you like a hot drink? Yes, tea with milk, please. Any sugar? No, thank you.",
+          "prompt": "Was soll in den Tee?",
+          "key": "Milch",
+          "choices": [
+            "Milch",
+            "Zucker",
+            "Beides"
+          ],
+          "reason": "Die Person nimmt Milch und lehnt Zucker ab."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "We ___ every morning.",
+          "prompt": "Ergänze die übliche Satzstellung.",
+          "key": "drink tea",
+          "choices": [
+            "drink tea",
+            "tea drink",
+            "drinks tea"
+          ],
+          "reason": "Nach we folgt die Grundform drink, danach das Objekt tea."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "ANTONYM",
+          "context": "A hot drink.",
+          "prompt": "Wie lautet das Gegenteil von hot bei einem Getränk?",
+          "key": "cold",
+          "choices": [
+            "cold",
+            "small",
+            "sweet"
+          ],
+          "reason": "Cold bedeutet kalt."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe, was du morgens trinkst und was du dazu möchtest.",
+          "key": "I drink tea with milk in the morning.",
+          "criteria": [
+            "Das Getränk folgt auf drink.",
+            "Ich habe eine Zutat mit with ergänzt."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Bestelle Kaffee ohne Zucker und ein Glas Wasser.",
+          "key": "Coffee without sugar and a glass of water, please.",
+          "criteria": [
+            "Ich habe without sugar gesagt.",
+            "Ich habe um Wasser gebeten."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "tea",
+          "translation": "Tee",
+          "pos": "Nomen",
+          "example": "I drink tea.",
+          "collocation": "a cup of tea"
+        },
+        {
+          "term": "coffee",
+          "translation": "Kaffee",
+          "pos": "Nomen",
+          "example": "I like coffee.",
+          "collocation": "black coffee"
+        },
+        {
+          "term": "milk",
+          "translation": "Milch",
+          "pos": "Nomen",
+          "example": "Milk is white."
+        },
+        {
+          "term": "without",
+          "translation": "ohne",
+          "pos": "Präposition",
+          "example": "Tea without milk, please.",
+          "antonyms": [
+            "with"
+          ]
+        }
+      ],
+      "assessment": {
+        "skill": "VOCAB",
+        "kind": "CONTEXT",
+        "context": "I would like tea without sugar.",
+        "prompt": "Wie soll der Tee sein?",
+        "key": "Ohne Zucker",
+        "choices": [
+          "Ohne Zucker",
+          "Mit Zucker",
+          "Ohne Tee"
+        ],
+        "reason": "Without bedeutet ohne."
+      }
+    },
+    {
+      "id": "daily",
+      "level": "A1",
+      "chapter": "Essen und Alltag",
+      "title": "Simple Present im Alltag",
+      "goal": "Ich kann meine Routine mit der einer anderen Person vergleichen.",
+      "rule": "present",
+      "scene": "meeting",
+      "interest": "WORK",
+      "tip": "Für Routinen nutzt du das Simple Present. Bei he, she und it bekommt das Verb meist ein s. Get up bedeutet aufstehen.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "On weekdays I get up at six. My sister gets up at seven. We walk to school together.",
+          "prompt": "Wer steht früher auf?",
+          "key": "Die erzählende Person",
+          "choices": [
+            "Die erzählende Person",
+            "Die Schwester",
+            "Beide zur gleichen Zeit"
+          ],
+          "reason": "Six ist eine Stunde früher als seven."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "I work in a shop. I start at nine and finish at five. On Sundays I stay at home.",
+          "prompt": "Was macht die Person sonntags?",
+          "key": "Sie bleibt zu Hause.",
+          "choices": [
+            "Sie bleibt zu Hause.",
+            "Sie arbeitet bis fünf.",
+            "Sie geht zur Schule."
+          ],
+          "reason": "On Sundays bedeutet sonntags."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "Mia ___ in a shop.",
+          "prompt": "Ergänze „work“ im Simple Present.",
+          "key": "works",
+          "choices": [
+            "works",
+            "work",
+            "working"
+          ],
+          "reason": "Mia steht in der dritten Person Singular."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "FORMATION",
+          "context": "I teach English. I am a ___.",
+          "prompt": "Bilde die Berufsbezeichnung aus teach.",
+          "key": "teacher",
+          "choices": [
+            "teacher",
+            "teaches",
+            "teaching"
+          ],
+          "reason": "Aus teach und -er wird teacher."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe, wann du aufstehst und wann dein Freund aufsteht.",
+          "key": "I get up at six. Ben gets up at seven.",
+          "criteria": [
+            "Bei I habe ich get up verwendet.",
+            "Beim Namen habe ich gets up verwendet."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Berichte von zwei Dingen, die du morgens machst.",
+          "key": "I get up at seven. I drink tea.",
+          "criteria": [
+            "Ich habe zwei Tätigkeiten genannt.",
+            "Ich habe die Grundform nach I benutzt."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "get up",
+          "translation": "aufstehen",
+          "pos": "Phrasal Verb",
+          "example": "We get up early.",
+          "forms": "gets up, got up"
+        },
+        {
+          "term": "work",
+          "translation": "arbeiten",
+          "pos": "Verb",
+          "example": "I work at home.",
+          "forms": "works, worked"
+        },
+        {
+          "term": "teacher",
+          "translation": "Lehrkraft",
+          "pos": "Nomen",
+          "example": "Ben is a teacher.",
+          "forms": "teachers"
+        },
+        {
+          "term": "every day",
+          "translation": "jeden Tag",
+          "pos": "Zeitangabe",
+          "example": "I read every day."
+        }
+      ],
+      "assessment": {
+        "skill": "GRAMMAR",
+        "kind": "GAP",
+        "context": "Zoe ___ to school every day.",
+        "prompt": "Ergänze das Verb „walk“.",
+        "key": "walks",
+        "choices": [
+          "walks",
+          "walk",
+          "walking"
+        ],
+        "reason": "Bei Zoe erhält walk ein s."
+      }
+    },
+    {
+      "id": "town",
+      "level": "A1",
+      "chapter": "Unterwegs",
+      "title": "Einfache Wege",
+      "goal": "Ich kann einen Weg erfragen und eine kurze Wegbeschreibung verstehen.",
+      "rule": "preposition",
+      "scene": "way",
+      "interest": "TRAVEL",
+      "tip": "„Go straight“ heißt geradeaus gehen. „Turn left“ heißt links abbiegen. Mit „next to“ nennst du einen Nachbarort.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "The park is next to the library. The café is opposite the park. The bus stops outside the café.",
+          "prompt": "Was ist direkt neben der Bibliothek?",
+          "key": "Der Park",
+          "choices": [
+            "Der Park",
+            "Das Café",
+            "Die Haltestelle"
+          ],
+          "reason": "Next to bedeutet direkt neben."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Excuse me, where is the bank? Go straight and turn right at the shop. The bank is on your left.",
+          "prompt": "Wo biegt man rechts ab?",
+          "key": "Am Laden",
+          "choices": [
+            "Am Laden",
+            "An der Bank",
+            "Am Park"
+          ],
+          "reason": "At the shop bezeichnet die Stelle zum Abbiegen."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "The café is ___ the bank.",
+          "prompt": "Ergänze „neben“.",
+          "key": "next to",
+          "choices": [
+            "next to",
+            "under",
+            "opposite"
+          ],
+          "reason": "Opposite heißt gegenüber, next to heißt neben."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "ANTONYM",
+          "context": "Turn left at the shop.",
+          "prompt": "Welche Richtung ist das Gegenteil von left?",
+          "key": "right",
+          "choices": [
+            "right",
+            "straight",
+            "near"
+          ],
+          "reason": "Left und right sind links und rechts."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Beschreibe den Weg vom Laden zum Park mit zwei Anweisungen.",
+          "key": "Go straight. Turn left at the bank.",
+          "criteria": [
+            "Ich habe zwei Schritte genannt.",
+            "Ich habe einen Orientierungspunkt angegeben."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Frage höflich nach dem Bahnhof und bedanke dich.",
+          "key": "Excuse me, where is the station? Thank you.",
+          "criteria": [
+            "Ich habe das Ziel genannt.",
+            "Ich habe mich bedankt."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "left",
+          "translation": "links",
+          "pos": "Adverb",
+          "example": "Turn left.",
+          "antonyms": [
+            "right"
+          ]
+        },
+        {
+          "term": "right",
+          "translation": "rechts",
+          "pos": "Adverb",
+          "example": "Turn right."
+        },
+        {
+          "term": "shop",
+          "translation": "Laden",
+          "pos": "Nomen",
+          "example": "The shop is open.",
+          "forms": "shops",
+          "variant": "AmE auch store"
+        },
+        {
+          "term": "next to",
+          "translation": "neben",
+          "pos": "Präposition",
+          "example": "The park is next to the shop."
+        }
+      ],
+      "assessment": {
+        "skill": "READ",
+        "kind": "TEXT",
+        "context": "Walk past the school. Turn left at the café. The museum is next to the bank.",
+        "prompt": "Wo sollst du abbiegen?",
+        "key": "Am Café",
+        "choices": [
+          "Am Café",
+          "An der Schule",
+          "An der Bank"
+        ],
+        "reason": "At the café gibt den Ort der Richtungsänderung an."
+      }
+    },
+    {
+      "id": "questions",
+      "level": "A1",
+      "chapter": "Unterwegs",
+      "title": "Fragen und Verneinungen",
+      "goal": "Ich kann nach Vorlieben fragen und eine negative Antwort geben.",
+      "rule": "negative",
+      "scene": "cinema",
+      "interest": "GAME",
+      "tip": "Verwende do bei I und you, does bei he und she. Nach does steht das Verb in der Grundform.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Do you like films, Jo? Yes, I do. I like funny films, but I don't like scary films.",
+          "prompt": "Welche Filme mag Jo?",
+          "key": "Lustige Filme",
+          "choices": [
+            "Lustige Filme",
+            "Gruselige Filme",
+            "Keine Filme"
+          ],
+          "reason": "Jo sagt I like funny films."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "Do you play games on Fridays? No, I don't. I play on Saturdays with my brother.",
+          "prompt": "An welchem Tag wird gespielt?",
+          "key": "Samstag",
+          "choices": [
+            "Samstag",
+            "Freitag",
+            "Sonntag"
+          ],
+          "reason": "Die Antwort verneint Freitag und nennt Samstag."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "Does he ___ tennis?",
+          "prompt": "Ergänze die Frage.",
+          "key": "play",
+          "choices": [
+            "play",
+            "plays",
+            "playing"
+          ],
+          "reason": "Does trägt bereits die Endung der dritten Person."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "CONTEXT",
+          "context": "Do you like music? No, I ___.",
+          "prompt": "Wähle die passende Kurzantwort.",
+          "key": "don't",
+          "choices": [
+            "don't",
+            "doesn't",
+            "am"
+          ],
+          "reason": "Die Antwort greift das Hilfsverb do auf."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Frage, ob Ben Kaffee mag. Antworte verneinend in einem ganzen Satz.",
+          "key": "Does Ben like coffee? He doesn't like coffee.",
+          "criteria": [
+            "Ich habe does und die Grundform verwendet.",
+            "Ich habe die Verneinung mit doesn't oder does not gebildet."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Frage nach einem Hobby und gib eine kurze negative Antwort.",
+          "key": "Do you play tennis? No, I don't.",
+          "criteria": [
+            "Ich habe eine Frage mit do gestellt.",
+            "Ich habe mit No, I don't geantwortet."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "like",
+          "translation": "mögen",
+          "pos": "Verb",
+          "example": "I like tennis.",
+          "forms": "likes, liked"
+        },
+        {
+          "term": "play",
+          "translation": "spielen",
+          "pos": "Verb",
+          "example": "We play games.",
+          "forms": "plays, played"
+        },
+        {
+          "term": "funny",
+          "translation": "lustig",
+          "pos": "Adjektiv",
+          "example": "The film is funny."
+        },
+        {
+          "term": "film",
+          "translation": "Film",
+          "pos": "Nomen",
+          "example": "I like this film.",
+          "forms": "films",
+          "variant": "AmE oft movie",
+          "synonyms": [
+            "movie"
+          ]
+        }
+      ],
+      "assessment": {
+        "skill": "VOCAB",
+        "kind": "CONTEXT",
+        "context": "The film is funny.",
+        "prompt": "Welche Eigenschaft hat der Film?",
+        "key": "Lustig",
+        "choices": [
+          "Lustig",
+          "Kurz",
+          "Teuer"
+        ],
+        "reason": "Funny beschreibt hier einen lustigen Film."
+      }
+    },
+    {
+      "id": "help",
+      "level": "A1",
+      "chapter": "Unterwegs",
+      "title": "Um Hilfe bitten",
+      "goal": "Ich kann bei einem Missverständnis um Wiederholung bitten und eine Uhrzeit bestätigen.",
+      "rule": "be",
+      "scene": "clarify",
+      "interest": "TECH",
+      "tip": "„Could you say that again?“ bittet um Wiederholung. „Is that right?“ prüft, ob du etwas richtig verstanden hast.",
+      "tasks": [
+        {
+          "skill": "READ",
+          "kind": "TEXT",
+          "context": "Hi Ali, the computer class is now in room ten. Room two is closed. Please bring your book.",
+          "prompt": "Wo findet der Kurs jetzt statt?",
+          "key": "Raum 10",
+          "choices": [
+            "Raum 10",
+            "Raum 2",
+            "Raum 12"
+          ],
+          "reason": "Now kennzeichnet die aktuelle Angabe."
+        },
+        {
+          "skill": "LISTEN",
+          "kind": "AUDIO",
+          "context": "The lesson is at four. Sorry, could you say that again? At four, in room six. OK, see you at four.",
+          "prompt": "Wann beginnt der Unterricht?",
+          "key": "Um vier",
+          "choices": [
+            "Um vier",
+            "Um sechs",
+            "Um zwei"
+          ],
+          "reason": "Six nennt die Raumnummer und four die Uhrzeit."
+        },
+        {
+          "skill": "GRAMMAR",
+          "kind": "GAP",
+          "context": "___ the class at four?",
+          "prompt": "Ergänze die Rückfrage mit „be“.",
+          "key": "Is",
+          "choices": [
+            "Is",
+            "Am",
+            "Are"
+          ],
+          "reason": "Bei einer Frage mit be steht hier Is vor dem Subjekt the class."
+        },
+        {
+          "skill": "VOCAB",
+          "kind": "SYNONYM",
+          "context": "Could you say that again?",
+          "prompt": "Welche Bitte hat dieselbe Bedeutung?",
+          "key": "Could you repeat that?",
+          "choices": [
+            "Could you repeat that?",
+            "Could you write that?",
+            "Could you open that?"
+          ],
+          "reason": "Repeat heißt wiederholen."
+        },
+        {
+          "skill": "WRITE",
+          "kind": "OPEN",
+          "prompt": "Schreibe eine kurze Rückfrage, ob der Kurs um acht in Raum drei stattfindet.",
+          "key": "Is the class at eight in room three?",
+          "criteria": [
+            "Ich habe Zeit und Raum genannt.",
+            "Meine Frage beginnt mit Is und endet mit einem Fragezeichen."
+          ]
+        },
+        {
+          "skill": "SPEAK",
+          "kind": "OPEN",
+          "prompt": "Bitte um Wiederholung und bestätige anschließend die Uhrzeit vier Uhr.",
+          "key": "Could you say that again? Four o'clock, is that right?",
+          "criteria": [
+            "Ich habe um Wiederholung gebeten.",
+            "Ich habe die Uhrzeit bestätigt."
+          ]
+        }
+      ],
+      "words": [
+        {
+          "term": "repeat",
+          "translation": "wiederholen",
+          "pos": "Verb",
+          "example": "Could you repeat that?",
+          "forms": "repeats, repeated",
+          "synonyms": [
+            "say again"
+          ]
+        },
+        {
+          "term": "room",
+          "translation": "Raum",
+          "pos": "Nomen",
+          "example": "The room is big.",
+          "forms": "rooms"
+        },
+        {
+          "term": "class",
+          "translation": "Unterricht",
+          "pos": "Nomen",
+          "example": "Class starts at four.",
+          "forms": "classes"
+        },
+        {
+          "term": "excuse me",
+          "translation": "Entschuldigung",
+          "pos": "Höflichkeitsform",
+          "example": "Excuse me, can you help?",
+          "usage": "höfliche Anrede"
+        }
+      ],
+      "assessment": {
+        "skill": "LISTEN",
+        "kind": "AUDIO",
+        "context": "The meeting is in room twelve. Sorry, room twenty? No, room twelve.",
+        "prompt": "Welcher Raum wird bestätigt?",
+        "key": "12",
+        "choices": [
+          "12",
+          "20",
+          "2"
+        ],
+        "reason": "Die letzte Antwort bestätigt twelve."
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "My * is here.",
+    "de": "Mein * ist hier.",
+    "more": "That's my * in the photo.",
+    "other": "Das ist mein * auf dem Foto.",
+    "words": [
+      {
+        "term": "uncle",
+        "german": "Onkel",
+        "forms": "Plural · uncles"
+      },
+      {
+        "term": "grandfather",
+        "german": "Großvater",
+        "synonyms": [
+          "grandpa"
+        ],
+        "forms": "Plural · grandfathers",
+        "sentenceAlternatives": [
+          [
+            "My grandpa is here."
+          ],
+          [
+            "That's my grandpa in the photo."
+          ]
+        ]
+      },
+      {
+        "term": "son",
+        "german": "Sohn",
+        "forms": "Plural · sons"
+      },
+      {
+        "term": "husband",
+        "german": "Ehemann",
+        "forms": "Plural · husbands"
+      },
+      {
+        "term": "nephew",
+        "german": "Neffe",
+        "forms": "Plural · nephews"
+      },
+      {
+        "term": "cousin",
+        "german": "Cousin",
+        "alternatives": [
+          "Cousine"
+        ],
+        "forms": "Plural · cousins"
+      },
+      {
+        "term": "friend",
+        "german": "Freund",
+        "alternatives": [
+          "Freundin"
+        ],
+        "forms": "Plural · friends"
+      },
+      {
+        "term": "neighbour",
+        "german": "Nachbar",
+        "synonyms": [
+          "neighbor"
+        ],
+        "alternatives": [
+          "Nachbarin"
+        ],
+        "forms": "Plural · neighbours",
+        "sentenceAlternatives": [
+          [
+            "My neighbor is here."
+          ],
+          [
+            "That's my neighbor in the photo."
+          ]
+        ]
+      },
+      {
+        "term": "grandson",
+        "german": "Enkel",
+        "forms": "Plural · grandsons"
+      },
+      {
+        "term": "dad",
+        "german": "Papa",
+        "synonyms": [
+          "father"
+        ],
+        "alternatives": [
+          "Vater"
+        ],
+        "forms": "Plural · dads",
+        "sentenceAlternatives": [
+          [
+            "My father is here."
+          ],
+          [
+            "That's my father in the photo."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "My * lives here.",
+    "de": "Meine * wohnt hier.",
+    "more": "Can you call my * today?",
+    "other": "Kannst du heute meine * anrufen?",
+    "words": [
+      {
+        "term": "wife",
+        "german": "Ehefrau",
+        "alternatives": [
+          "Frau"
+        ],
+        "forms": "Plural · wives"
+      },
+      {
+        "term": "niece",
+        "german": "Nichte",
+        "forms": "Plural · nieces"
+      },
+      {
+        "term": "granddaughter",
+        "german": "Enkelin",
+        "forms": "Plural · granddaughters"
+      },
+      {
+        "term": "girlfriend",
+        "german": "Freundin",
+        "forms": "Plural · girlfriends"
+      },
+      {
+        "term": "stepmother",
+        "german": "Stiefmutter",
+        "forms": "Plural · stepmothers"
+      },
+      {
+        "term": "great-grandmother",
+        "german": "Urgroßmutter",
+        "forms": "Plural · great-grandmothers"
+      },
+      {
+        "term": "sister-in-law",
+        "german": "Schwägerin",
+        "forms": "Plural · sisters-in-law"
+      },
+      {
+        "term": "classmate",
+        "german": "Mitschülerin",
+        "alternatives": [
+          "Mitschüler"
+        ],
+        "forms": "Plural · classmates"
+      },
+      {
+        "term": "colleague",
+        "german": "Kollegin",
+        "alternatives": [
+          "Kollege"
+        ],
+        "forms": "Plural · colleagues"
+      },
+      {
+        "term": "flatmate",
+        "german": "Mitbewohnerin",
+        "synonyms": [
+          "roommate"
+        ],
+        "forms": "Plural · flatmates",
+        "sentenceAlternatives": [
+          [],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "These are my *.",
+    "de": "Das sind meine *.",
+    "more": "My * often come to dinner.",
+    "other": "Meine * kommen oft zum Abendessen.",
+    "words": [
+      {
+        "term": "grandparents",
+        "german": "Großeltern"
+      },
+      {
+        "term": "twins",
+        "german": "Zwillinge",
+        "forms": "Singular · twin"
+      },
+      {
+        "term": "relatives",
+        "german": "Verwandte",
+        "translation": "Das sind meine Verwandten.",
+        "other": "Meine Verwandten kommen oft zum Abendessen.",
+        "forms": "Singular · relative"
+      },
+      {
+        "term": "children",
+        "german": "Kinder",
+        "forms": "Singular · child"
+      },
+      {
+        "term": "guests",
+        "german": "Gäste"
+      },
+      {
+        "term": "school friends",
+        "german": "Schulfreunde"
+      },
+      {
+        "term": "teammates",
+        "german": "Teammitglieder"
+      },
+      {
+        "term": "brothers and sisters",
+        "german": "Geschwister"
+      },
+      {
+        "term": "grandchildren",
+        "german": "Enkelkinder",
+        "forms": "Singular · grandchild"
+      },
+      {
+        "term": "in-laws",
+        "german": "Schwiegereltern"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "We *.",
+    "de": "Wir *.",
+    "more": "My friends and I *.",
+    "other": "Meine Freunde und ich *.",
+    "words": [
+      {
+        "term": "meet up",
+        "german": "sich treffen",
+        "translation": "Wir treffen uns.",
+        "other": "Meine Freunde und ich treffen uns."
+      },
+      {
+        "term": "talk",
+        "german": "reden"
+      },
+      {
+        "term": "eat together",
+        "german": "zusammen essen",
+        "translation": "Wir essen zusammen.",
+        "other": "Meine Freunde und ich essen zusammen."
+      },
+      {
+        "term": "laugh",
+        "german": "lachen"
+      },
+      {
+        "term": "go out",
+        "german": "ausgehen",
+        "translation": "Wir gehen aus.",
+        "other": "Meine Freunde und ich gehen aus."
+      },
+      {
+        "term": "chat online",
+        "german": "online chatten",
+        "translation": "Wir chatten online.",
+        "other": "Meine Freunde und ich chatten online."
+      },
+      {
+        "term": "tell stories",
+        "german": "Geschichten erzählen",
+        "translation": "Wir erzählen Geschichten.",
+        "other": "Meine Freunde und ich erzählen Geschichten."
+      },
+      {
+        "term": "help each other",
+        "german": "einander helfen",
+        "translation": "Wir helfen einander.",
+        "other": "Meine Freunde und ich helfen einander."
+      },
+      {
+        "term": "have fun",
+        "german": "Spaß haben",
+        "translation": "Wir haben Spaß.",
+        "other": "Meine Freunde und ich haben Spaß."
+      },
+      {
+        "term": "make plans",
+        "german": "Pläne schmieden",
+        "translation": "Wir schmieden Pläne.",
+        "other": "Meine Freunde und ich schmieden Pläne."
+      }
+    ]
+  }
+]

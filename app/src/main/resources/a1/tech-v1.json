@@ -1,0 +1,265 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "My * is new.",
+    "de": "* ist neu.",
+    "more": "Where is my *?",
+    "other": "Wo ist *?",
+    "words": [
+      {
+        "term": "laptop",
+        "german": "der Laptop",
+        "translation": "mein Laptop ist neu.",
+        "other": "Wo ist mein Laptop?",
+        "forms": "Plural · laptops"
+      },
+      {
+        "term": "computer",
+        "german": "der Computer",
+        "translation": "mein Computer ist neu.",
+        "other": "Wo ist mein Computer?",
+        "forms": "Plural · computers"
+      },
+      {
+        "term": "tablet",
+        "german": "das Tablet",
+        "translation": "mein Tablet ist neu.",
+        "other": "Wo ist mein Tablet?",
+        "forms": "Plural · tablets"
+      },
+      {
+        "term": "screen",
+        "german": "der Bildschirm",
+        "translation": "mein Bildschirm ist neu.",
+        "other": "Wo ist mein Bildschirm?",
+        "forms": "Plural · screens"
+      },
+      {
+        "term": "charger",
+        "german": "das Ladegerät",
+        "translation": "mein Ladegerät ist neu.",
+        "other": "Wo ist mein Ladegerät?",
+        "forms": "Plural · chargers"
+      },
+      {
+        "term": "printer",
+        "german": "der Drucker",
+        "translation": "mein Drucker ist neu.",
+        "other": "Wo ist mein Drucker?",
+        "forms": "Plural · printers"
+      },
+      {
+        "term": "radio",
+        "german": "das Radio",
+        "translation": "mein Radio ist neu.",
+        "other": "Wo ist mein Radio?",
+        "forms": "Plural · radios"
+      },
+      {
+        "term": "television",
+        "german": "der Fernseher",
+        "translation": "mein Fernseher ist neu.",
+        "other": "Wo ist mein Fernseher?",
+        "forms": "Plural · televisions"
+      },
+      {
+        "term": "smartphone",
+        "german": "das Smartphone",
+        "translation": "mein Smartphone ist neu.",
+        "other": "Wo ist mein Smartphone?",
+        "forms": "Plural · smartphones"
+      },
+      {
+        "term": "watch",
+        "german": "die Uhr",
+        "translation": "meine Uhr ist neu.",
+        "other": "Wo ist meine Uhr?",
+        "forms": "Plural · watches"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "Can I *?",
+    "de": "Kann ich *?",
+    "more": "I need to * now.",
+    "other": "Ich muss jetzt *.",
+    "words": [
+      {
+        "term": "switch it on",
+        "german": "es einschalten",
+        "other": "Ich muss es jetzt einschalten."
+      },
+      {
+        "term": "turn it off",
+        "german": "es ausschalten",
+        "other": "Ich muss es jetzt ausschalten."
+      },
+      {
+        "term": "click here",
+        "german": "hier klicken"
+      },
+      {
+        "term": "log in",
+        "german": "mich anmelden",
+        "other": "Ich muss mich jetzt anmelden."
+      },
+      {
+        "term": "log out",
+        "german": "mich abmelden",
+        "other": "Ich muss mich jetzt abmelden."
+      },
+      {
+        "term": "enter the password",
+        "german": "das Passwort eingeben"
+      },
+      {
+        "term": "print a page",
+        "german": "eine Seite ausdrucken"
+      },
+      {
+        "term": "download the app",
+        "german": "die App herunterladen"
+      },
+      {
+        "term": "send a photo",
+        "german": "ein Foto senden"
+      },
+      {
+        "term": "start the video",
+        "german": "das Video starten"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Check the *.",
+    "de": "Überprüfe *!",
+    "more": "Can you check the * again?",
+    "other": "Kannst du * noch einmal prüfen?",
+    "words": [
+      {
+        "term": "battery",
+        "german": "der Akku",
+        "translation": "Überprüfe den Akku!",
+        "other": "Kannst du den Akku noch einmal prüfen?",
+        "forms": "Plural · batteries"
+      },
+      {
+        "term": "connection",
+        "german": "die Verbindung",
+        "forms": "Plural · connections"
+      },
+      {
+        "term": "link",
+        "german": "der Link",
+        "translation": "Überprüfe den Link!",
+        "other": "Kannst du den Link noch einmal prüfen?",
+        "forms": "Plural · links"
+      },
+      {
+        "term": "password",
+        "german": "das Passwort",
+        "forms": "Plural · passwords"
+      },
+      {
+        "term": "username",
+        "german": "der Benutzername",
+        "translation": "Überprüfe den Benutzernamen!",
+        "other": "Kannst du den Benutzernamen noch einmal prüfen?",
+        "forms": "Plural · usernames"
+      },
+      {
+        "term": "website",
+        "german": "die Webseite",
+        "forms": "Plural · websites"
+      },
+      {
+        "term": "settings",
+        "german": "die Einstellungen"
+      },
+      {
+        "term": "volume",
+        "german": "die Lautstärke"
+      },
+      {
+        "term": "file",
+        "german": "die Datei",
+        "forms": "Plural · files"
+      },
+      {
+        "term": "document",
+        "german": "das Dokument",
+        "forms": "Plural · documents"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "The computer is *.",
+    "de": "Der Computer ist *.",
+    "more": "Is your computer * too?",
+    "other": "Ist dein Computer auch *?",
+    "words": [
+      {
+        "term": "slow",
+        "german": "langsam",
+        "antonyms": [
+          "fast"
+        ]
+      },
+      {
+        "term": "fast",
+        "german": "schnell",
+        "synonyms": [
+          "quick"
+        ],
+        "antonyms": [
+          "slow"
+        ],
+        "sentenceAlternatives": [
+          [],
+          []
+        ]
+      },
+      {
+        "term": "broken",
+        "german": "kaputt"
+      },
+      {
+        "term": "noisy",
+        "german": "laut"
+      },
+      {
+        "term": "quiet",
+        "german": "leise"
+      },
+      {
+        "term": "online",
+        "german": "online",
+        "antonyms": [
+          "offline"
+        ]
+      },
+      {
+        "term": "offline",
+        "german": "offline",
+        "antonyms": [
+          "online"
+        ]
+      },
+      {
+        "term": "ready",
+        "german": "bereit"
+      },
+      {
+        "term": "busy",
+        "german": "beschäftigt"
+      },
+      {
+        "term": "off",
+        "german": "ausgeschaltet"
+      }
+    ]
+  }
+]

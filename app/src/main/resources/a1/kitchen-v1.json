@@ -1,0 +1,250 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I need *.",
+    "de": "Ich brauche *.",
+    "more": "Have we got * in the kitchen?",
+    "other": "Haben wir * in der Küche?",
+    "words": [
+      {
+        "term": "a bowl",
+        "german": "eine Schüssel",
+        "forms": "Plural · bowls"
+      },
+      {
+        "term": "a cup",
+        "german": "eine Tasse",
+        "forms": "Plural · cups"
+      },
+      {
+        "term": "a glass",
+        "german": "ein Glas",
+        "forms": "Plural · glasses"
+      },
+      {
+        "term": "a knife",
+        "german": "ein Messer",
+        "forms": "Plural · knives"
+      },
+      {
+        "term": "a pan",
+        "german": "eine Pfanne",
+        "forms": "Plural · pans"
+      },
+      {
+        "term": "a pot",
+        "german": "ein Topf",
+        "translation": "Ich brauche einen Topf.",
+        "other": "Haben wir einen Topf in der Küche?",
+        "forms": "Plural · pots"
+      },
+      {
+        "term": "a lid",
+        "german": "ein Deckel",
+        "translation": "Ich brauche einen Deckel.",
+        "other": "Haben wir einen Deckel in der Küche?",
+        "forms": "Plural · lids"
+      },
+      {
+        "term": "a tray",
+        "german": "ein Tablett",
+        "forms": "Plural · trays"
+      },
+      {
+        "term": "a kettle",
+        "german": "ein Wasserkocher",
+        "translation": "Ich brauche einen Wasserkocher.",
+        "other": "Haben wir einen Wasserkocher in der Küche?",
+        "forms": "Plural · kettles"
+      },
+      {
+        "term": "a chopping board",
+        "german": "ein Schneidebrett",
+        "forms": "Plural · chopping boards"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "We need more *.",
+    "de": "Wir brauchen mehr *.",
+    "more": "We have enough *.",
+    "other": "Wir haben genug *.",
+    "words": [
+      {
+        "term": "salt",
+        "german": "Salz",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "pepper",
+        "german": "Pfeffer",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "oil",
+        "german": "Öl",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "flour",
+        "german": "Mehl",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "sugar",
+        "german": "Zucker",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "garlic",
+        "german": "Knoblauch"
+      },
+      {
+        "term": "vinegar",
+        "german": "Essig",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "cream",
+        "german": "Sahne"
+      },
+      {
+        "term": "lemon juice",
+        "german": "Zitronensaft",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "chocolate",
+        "german": "Schokolade"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I can *.",
+    "de": "Ich kann *.",
+    "more": "Can you * before dinner?",
+    "other": "Kannst du vor dem Abendessen *?",
+    "words": [
+      {
+        "term": "wash the fruit",
+        "german": "das Obst waschen"
+      },
+      {
+        "term": "cut the bread",
+        "german": "das Brot schneiden"
+      },
+      {
+        "term": "peel the potatoes",
+        "german": "die Kartoffeln schälen"
+      },
+      {
+        "term": "boil the water",
+        "german": "das Wasser kochen"
+      },
+      {
+        "term": "mix the eggs",
+        "german": "die Eier verrühren"
+      },
+      {
+        "term": "bake a cake",
+        "german": "einen Kuchen backen"
+      },
+      {
+        "term": "set the table",
+        "german": "den Tisch decken"
+      },
+      {
+        "term": "pour the milk",
+        "german": "die Milch eingießen"
+      },
+      {
+        "term": "serve the food",
+        "german": "das Essen servieren"
+      },
+      {
+        "term": "wash up",
+        "german": "abwaschen"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I'd like *.",
+    "de": "Ich hätte gern *.",
+    "more": "Can I have * to take away?",
+    "other": "Kann ich * zum Mitnehmen haben?",
+    "words": [
+      {
+        "term": "a burger",
+        "german": "ein Burger",
+        "translation": "Ich hätte gern einen Burger.",
+        "other": "Kann ich einen Burger zum Mitnehmen haben?",
+        "forms": "Plural · burgers"
+      },
+      {
+        "term": "a pizza",
+        "german": "eine Pizza",
+        "forms": "Plural · pizzas"
+      },
+      {
+        "term": "a piece of cake",
+        "german": "ein Stück Kuchen",
+        "forms": "Plural · pieces of cake"
+      },
+      {
+        "term": "an ice cream",
+        "german": "ein Eis",
+        "forms": "Plural · ice creams"
+      },
+      {
+        "term": "a biscuit",
+        "german": "ein Keks",
+        "synonyms": [
+          "a cookie"
+        ],
+        "translation": "Ich hätte gern einen Keks.",
+        "other": "Kann ich einen Keks zum Mitnehmen haben?",
+        "forms": "Plural · biscuits",
+        "sentenceAlternatives": [
+          [
+            "I'd like a cookie."
+          ],
+          [
+            "Can I have a cookie to take away?"
+          ]
+        ]
+      },
+      {
+        "term": "a roll",
+        "german": "ein Brötchen",
+        "forms": "Plural · rolls"
+      },
+      {
+        "term": "a slice of toast",
+        "german": "eine Scheibe Toast",
+        "forms": "Plural · slices of toast"
+      },
+      {
+        "term": "a pancake",
+        "german": "ein Pfannkuchen",
+        "translation": "Ich hätte gern einen Pfannkuchen.",
+        "other": "Kann ich einen Pfannkuchen zum Mitnehmen haben?",
+        "forms": "Plural · pancakes"
+      },
+      {
+        "term": "a muffin",
+        "german": "ein Muffin",
+        "translation": "Ich hätte gern einen Muffin.",
+        "other": "Kann ich einen Muffin zum Mitnehmen haben?",
+        "forms": "Plural · muffins"
+      },
+      {
+        "term": "a sausage",
+        "german": "eine Wurst",
+        "forms": "Plural · sausages"
+      }
+    ]
+  }
+]

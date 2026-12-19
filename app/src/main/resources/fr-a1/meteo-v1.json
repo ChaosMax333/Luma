@@ -1,0 +1,782 @@
+[
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il pleut",
+   "german": "regnet es"
+  },
+  "examples": [
+   {
+    "source": "Heute regnet es.",
+    "target": "Aujourd’hui, il pleut."
+   },
+   {
+    "source": "Morgen regnet es auch.",
+    "target": "Demain, il pleut aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il neige",
+   "german": "schneit es"
+  },
+  "examples": [
+   {
+    "source": "Heute schneit es.",
+    "target": "Aujourd’hui, il neige."
+   },
+   {
+    "source": "Morgen schneit es auch.",
+    "target": "Demain, il neige aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il fait beau",
+   "german": "ist es schön"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es schön.",
+    "target": "Aujourd’hui, il fait beau."
+   },
+   {
+    "source": "Morgen ist es auch schön.",
+    "target": "Demain, il fait beau aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il fait chaud",
+   "german": "ist es heiß"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es heiß.",
+    "target": "Aujourd’hui, il fait chaud."
+   },
+   {
+    "source": "Morgen ist es auch heiß.",
+    "target": "Demain, il fait chaud aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il fait froid",
+   "german": "ist es kalt"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es kalt.",
+    "target": "Aujourd’hui, il fait froid."
+   },
+   {
+    "source": "Morgen ist es auch kalt.",
+    "target": "Demain, il fait froid aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il y a du vent",
+   "german": "ist es windig"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es windig.",
+    "target": "Aujourd’hui, il y a du vent."
+   },
+   {
+    "source": "Morgen ist es auch windig.",
+    "target": "Demain, il y a du vent aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il fait frais",
+   "german": "ist es kühl"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es kühl.",
+    "target": "Aujourd’hui, il fait frais."
+   },
+   {
+    "source": "Morgen ist es auch kühl.",
+    "target": "Demain, il fait frais aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il y a du brouillard",
+   "german": "ist es neblig"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es neblig.",
+    "target": "Aujourd’hui, il y a du brouillard."
+   },
+   {
+    "source": "Morgen ist es auch neblig.",
+    "target": "Demain, il y a du brouillard aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il gèle",
+   "german": "friert es"
+  },
+  "examples": [
+   {
+    "source": "Heute friert es.",
+    "target": "Aujourd’hui, il gèle."
+   },
+   {
+    "source": "Morgen friert es auch.",
+    "target": "Demain, il gèle aussi."
+   }
+  ]
+ },
+ {
+  "part": "Wetter",
+  "band": 1,
+  "entry": {
+   "term": "il fait doux",
+   "german": "ist es mild"
+  },
+  "examples": [
+   {
+    "source": "Heute ist es mild.",
+    "target": "Aujourd’hui, il fait doux."
+   },
+   {
+    "source": "Morgen ist es auch mild.",
+    "target": "Demain, il fait doux aussi."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "lune",
+   "gender": "f",
+   "article": "la",
+   "plural": "lunes",
+   "mass": false,
+   "forms": "feminin · Plural · les lunes",
+   "term": "la lune",
+   "german": "der Mond"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Mond an!",
+    "target": "Regarde la lune !"
+   },
+   {
+    "source": "Man sieht den Mond in der Ferne.",
+    "target": "On voit la lune au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "soleil",
+   "gender": "m",
+   "article": "le",
+   "plural": "soleils",
+   "mass": false,
+   "forms": "maskulin · Plural · les soleils",
+   "term": "le soleil",
+   "german": "die Sonne"
+  },
+  "examples": [
+   {
+    "source": "Schau dir die Sonne an!",
+    "target": "Regarde le soleil !"
+   },
+   {
+    "source": "Man sieht die Sonne in der Ferne.",
+    "target": "On voit le soleil au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "nuage",
+   "gender": "m",
+   "article": "le",
+   "plural": "nuages",
+   "mass": false,
+   "forms": "maskulin · Plural · les nuages",
+   "term": "le nuage",
+   "german": "die Wolke"
+  },
+  "examples": [
+   {
+    "source": "Schau dir die Wolke an!",
+    "target": "Regarde le nuage !"
+   },
+   {
+    "source": "Man sieht die Wolke in der Ferne.",
+    "target": "On voit le nuage au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pluie",
+   "gender": "f",
+   "article": "la",
+   "plural": "pluies",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la pluie",
+   "german": "der Regen"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Regen an!",
+    "target": "Regarde la pluie !"
+   },
+   {
+    "source": "Man sieht den Regen in der Ferne.",
+    "target": "On voit la pluie au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "neige",
+   "gender": "f",
+   "article": "la",
+   "plural": "neiges",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la neige",
+   "german": "der Schnee"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Schnee an!",
+    "target": "Regarde la neige !"
+   },
+   {
+    "source": "Man sieht den Schnee in der Ferne.",
+    "target": "On voit la neige au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ciel",
+   "gender": "m",
+   "article": "le",
+   "plural": "ciels",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le ciel",
+   "german": "der Himmel"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Himmel an!",
+    "target": "Regarde le ciel !"
+   },
+   {
+    "source": "Man sieht den Himmel in der Ferne.",
+    "target": "On voit le ciel au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "arc-en-ciel",
+   "gender": "m",
+   "article": "l’",
+   "plural": "arcs-en-ciel",
+   "mass": false,
+   "forms": "maskulin · Plural · les arcs-en-ciel",
+   "term": "l’arc-en-ciel",
+   "german": "der Regenbogen"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Regenbogen an!",
+    "target": "Regarde l’arc-en-ciel !"
+   },
+   {
+    "source": "Man sieht den Regenbogen in der Ferne.",
+    "target": "On voit l’arc-en-ciel au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "orage",
+   "gender": "m",
+   "article": "l’",
+   "plural": "orages",
+   "mass": false,
+   "forms": "maskulin · Plural · les orages",
+   "term": "l’orage",
+   "german": "das Gewitter"
+  },
+  "examples": [
+   {
+    "source": "Schau dir das Gewitter an!",
+    "target": "Regarde l’orage !"
+   },
+   {
+    "source": "Man sieht das Gewitter in der Ferne.",
+    "target": "On voit l’orage au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "montagne",
+   "gender": "f",
+   "article": "la",
+   "plural": "montagnes",
+   "mass": false,
+   "forms": "feminin · Plural · les montagnes",
+   "term": "la montagne",
+   "german": "der Berg"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Berg an!",
+    "target": "Regarde la montagne !"
+   },
+   {
+    "source": "Man sieht den Berg in der Ferne.",
+    "target": "On voit la montagne au loin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "mer",
+   "gender": "f",
+   "article": "la",
+   "plural": "mers",
+   "mass": false,
+   "forms": "feminin · Plural · les mers",
+   "term": "la mer",
+   "german": "das Meer"
+  },
+  "examples": [
+   {
+    "source": "Schau dir das Meer an!",
+    "target": "Regarde la mer !"
+   },
+   {
+    "source": "Man sieht das Meer in der Ferne.",
+    "target": "On voit la mer au loin."
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "au printemps",
+   "german": "im Frühling"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Frühling los.",
+    "target": "Nous partons au printemps."
+   },
+   {
+    "source": "Reist du im Frühling?",
+    "target": "Tu voyages au printemps ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en été",
+   "german": "im Sommer"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Sommer los.",
+    "target": "Nous partons en été."
+   },
+   {
+    "source": "Reist du im Sommer?",
+    "target": "Tu voyages en été ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en automne",
+   "german": "im Herbst"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Herbst los.",
+    "target": "Nous partons en automne."
+   },
+   {
+    "source": "Reist du im Herbst?",
+    "target": "Tu voyages en automne ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en hiver",
+   "german": "im Winter"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Winter los.",
+    "target": "Nous partons en hiver."
+   },
+   {
+    "source": "Reist du im Winter?",
+    "target": "Tu voyages en hiver ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en janvier",
+   "german": "im Januar"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Januar los.",
+    "target": "Nous partons en janvier."
+   },
+   {
+    "source": "Reist du im Januar?",
+    "target": "Tu voyages en janvier ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en février",
+   "german": "im Februar"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Februar los.",
+    "target": "Nous partons en février."
+   },
+   {
+    "source": "Reist du im Februar?",
+    "target": "Tu voyages en février ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en mars",
+   "german": "im März"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im März los.",
+    "target": "Nous partons en mars."
+   },
+   {
+    "source": "Reist du im März?",
+    "target": "Tu voyages en mars ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en avril",
+   "german": "im April"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im April los.",
+    "target": "Nous partons en avril."
+   },
+   {
+    "source": "Reist du im April?",
+    "target": "Tu voyages en avril ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en mai",
+   "german": "im Mai"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Mai los.",
+    "target": "Nous partons en mai."
+   },
+   {
+    "source": "Reist du im Mai?",
+    "target": "Tu voyages en mai ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 3,
+  "entry": {
+   "term": "en juin",
+   "german": "im Juni"
+  },
+  "examples": [
+   {
+    "source": "Wir fahren im Juni los.",
+    "target": "Nous partons en juin."
+   },
+   {
+    "source": "Reist du im Juni?",
+    "target": "Tu voyages en juin ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en juillet",
+   "german": "im Juli"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im Juli.",
+    "target": "Le cours commence en juillet."
+   },
+   {
+    "source": "Kommen Sie im Juli an?",
+    "target": "Vous arrivez en juillet ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en août",
+   "german": "im August"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im August.",
+    "target": "Le cours commence en août."
+   },
+   {
+    "source": "Kommen Sie im August an?",
+    "target": "Vous arrivez en août ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en septembre",
+   "german": "im September"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im September.",
+    "target": "Le cours commence en septembre."
+   },
+   {
+    "source": "Kommen Sie im September an?",
+    "target": "Vous arrivez en septembre ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en octobre",
+   "german": "im Oktober"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im Oktober.",
+    "target": "Le cours commence en octobre."
+   },
+   {
+    "source": "Kommen Sie im Oktober an?",
+    "target": "Vous arrivez en octobre ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en novembre",
+   "german": "im November"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im November.",
+    "target": "Le cours commence en novembre."
+   },
+   {
+    "source": "Kommen Sie im November an?",
+    "target": "Vous arrivez en novembre ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "en décembre",
+   "german": "im Dezember"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt im Dezember.",
+    "target": "Le cours commence en décembre."
+   },
+   {
+    "source": "Kommen Sie im Dezember an?",
+    "target": "Vous arrivez en décembre ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "samedi",
+   "german": "am Samstag"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt am Samstag.",
+    "target": "Le cours commence samedi."
+   },
+   {
+    "source": "Kommen Sie am Samstag an?",
+    "target": "Vous arrivez samedi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "dimanche",
+   "german": "am Sonntag"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt am Sonntag.",
+    "target": "Le cours commence dimanche."
+   },
+   {
+    "source": "Kommen Sie am Sonntag an?",
+    "target": "Vous arrivez dimanche ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "la semaine prochaine",
+   "german": "nächste Woche"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt nächste Woche.",
+    "target": "Le cours commence la semaine prochaine."
+   },
+   {
+    "source": "Kommen Sie nächste Woche an?",
+    "target": "Vous arrivez la semaine prochaine ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "l’année prochaine",
+   "german": "nächstes Jahr"
+  },
+  "examples": [
+   {
+    "source": "Der Kurs beginnt nächstes Jahr.",
+    "target": "Le cours commence l’année prochaine."
+   },
+   {
+    "source": "Kommen Sie nächstes Jahr an?",
+    "target": "Vous arrivez l’année prochaine ?"
+   }
+  ]
+ }
+]

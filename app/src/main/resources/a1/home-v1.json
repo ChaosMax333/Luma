@@ -1,0 +1,242 @@
+[
+  {
+    "pos": "Ortsangabe",
+    "en": "I'm *.",
+    "de": "Ich bin *.",
+    "more": "Can we eat * tonight?",
+    "other": "Können wir heute Abend * essen?",
+    "words": [
+      {
+        "term": "in the kitchen",
+        "german": "in der Küche"
+      },
+      {
+        "term": "in the living room",
+        "german": "im Wohnzimmer"
+      },
+      {
+        "term": "in the dining room",
+        "german": "im Esszimmer"
+      },
+      {
+        "term": "in the garden",
+        "german": "im Garten"
+      },
+      {
+        "term": "on the balcony",
+        "german": "auf dem Balkon"
+      },
+      {
+        "term": "in the yard",
+        "german": "im Hof"
+      },
+      {
+        "term": "upstairs",
+        "german": "oben",
+        "antonyms": [
+          "downstairs"
+        ]
+      },
+      {
+        "term": "downstairs",
+        "german": "unten",
+        "antonyms": [
+          "upstairs"
+        ]
+      },
+      {
+        "term": "outside",
+        "german": "draußen",
+        "antonyms": [
+          "inside"
+        ]
+      },
+      {
+        "term": "inside",
+        "german": "drinnen",
+        "antonyms": [
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "We need *.",
+    "de": "Wir brauchen *.",
+    "more": "There's space for * by the window.",
+    "other": "Am Fenster ist Platz für *.",
+    "words": [
+      {
+        "term": "a chair",
+        "german": "ein Stuhl",
+        "translation": "Wir brauchen einen Stuhl.",
+        "other": "Am Fenster ist Platz für einen Stuhl.",
+        "forms": "Plural · chairs"
+      },
+      {
+        "term": "a sofa",
+        "german": "ein Sofa",
+        "forms": "Plural · sofas"
+      },
+      {
+        "term": "a bed",
+        "german": "ein Bett",
+        "forms": "Plural · beds"
+      },
+      {
+        "term": "a desk",
+        "german": "ein Schreibtisch",
+        "translation": "Wir brauchen einen Schreibtisch.",
+        "other": "Am Fenster ist Platz für einen Schreibtisch.",
+        "forms": "Plural · desks"
+      },
+      {
+        "term": "a cupboard",
+        "german": "ein Schrank",
+        "translation": "Wir brauchen einen Schrank.",
+        "other": "Am Fenster ist Platz für einen Schrank.",
+        "forms": "Plural · cupboards"
+      },
+      {
+        "term": "a table",
+        "german": "ein Tisch",
+        "translation": "Wir brauchen einen Tisch.",
+        "other": "Am Fenster ist Platz für einen Tisch.",
+        "forms": "Plural · tables"
+      },
+      {
+        "term": "a shelf",
+        "german": "ein Regal",
+        "forms": "Plural · shelves"
+      },
+      {
+        "term": "a plant",
+        "german": "eine Pflanze",
+        "forms": "Plural · plants"
+      },
+      {
+        "term": "a mirror",
+        "german": "ein Spiegel",
+        "translation": "Wir brauchen einen Spiegel.",
+        "other": "Am Fenster ist Platz für einen Spiegel.",
+        "forms": "Plural · mirrors"
+      },
+      {
+        "term": "a carpet",
+        "german": "ein Teppich",
+        "translation": "Wir brauchen einen Teppich.",
+        "other": "Am Fenster ist Platz für einen Teppich.",
+        "forms": "Plural · carpets"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Where is the *?",
+    "de": "Wo ist *?",
+    "more": "The * is new.",
+    "other": "* ist neu.",
+    "words": [
+      {
+        "term": "fridge",
+        "german": "der Kühlschrank",
+        "forms": "Plural · fridges"
+      },
+      {
+        "term": "oven",
+        "german": "der Backofen",
+        "forms": "Plural · ovens"
+      },
+      {
+        "term": "washing machine",
+        "german": "die Waschmaschine",
+        "forms": "Plural · washing machines"
+      },
+      {
+        "term": "dishwasher",
+        "german": "die Spülmaschine",
+        "forms": "Plural · dishwashers"
+      },
+      {
+        "term": "toaster",
+        "german": "der Toaster",
+        "forms": "Plural · toasters"
+      },
+      {
+        "term": "bin",
+        "german": "der Mülleimer",
+        "forms": "Plural · bins"
+      },
+      {
+        "term": "sink",
+        "german": "das Spülbecken",
+        "forms": "Plural · sinks"
+      },
+      {
+        "term": "window",
+        "german": "das Fenster",
+        "forms": "Plural · windows"
+      },
+      {
+        "term": "clock",
+        "german": "die Uhr",
+        "forms": "Plural · clocks"
+      },
+      {
+        "term": "toilet",
+        "german": "die Toilette",
+        "forms": "Plural · toilets"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I have to *.",
+    "de": "Ich muss *.",
+    "more": "I usually have to * on Saturday.",
+    "other": "Ich muss am Samstag normalerweise *.",
+    "words": [
+      {
+        "term": "clean the bathroom",
+        "german": "das Bad putzen"
+      },
+      {
+        "term": "tidy my room",
+        "german": "mein Zimmer aufräumen"
+      },
+      {
+        "term": "make the bed",
+        "german": "das Bett machen"
+      },
+      {
+        "term": "water the plants",
+        "german": "die Pflanzen gießen"
+      },
+      {
+        "term": "do the washing",
+        "german": "die Wäsche waschen"
+      },
+      {
+        "term": "take out the rubbish",
+        "german": "den Müll rausbringen"
+      },
+      {
+        "term": "open the windows",
+        "german": "die Fenster öffnen"
+      },
+      {
+        "term": "close the curtains",
+        "german": "die Vorhänge schließen"
+      },
+      {
+        "term": "sweep the floor",
+        "german": "den Boden fegen"
+      },
+      {
+        "term": "feed the cat",
+        "german": "die Katze füttern"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+: "${ANDROID_HOME:?}" "${LUMA_KEYSTORE:?}" "${LUMA_KEY_ALIAS:?}" "${LUMA_STORE_PASSWORD:?}" "${LUMA_KEY_PASSWORD:?}"
+tools="$ANDROID_HOME/build-tools/35.0.0"
+apk=${1:?APK fehlt}
+output=${2:?Ausgabeordner fehlt}
+package=$("$tools/aapt" dump badging "$apk" | sed -n '1p')
+code=$(sed -n "s/^package: name='de[.]luma' versionCode='\([1-9][0-9]*\)'.*/\1/p" <<< "$package")
+[[ -n "$code" ]] || { echo "Ungültiges Luma-Paket" >&2; exit 1; }
+mkdir -p "$output"
+tmp=$(mktemp -d)
+trap 'rm -f -- "$tmp/aligned.apk" "$tmp/signed.apk"; rmdir "$tmp"' EXIT
+"$tools/zipalign" -P 16 -f 4 "$apk" "$tmp/aligned.apk"
+"$tools/apksigner" sign --ks "$LUMA_KEYSTORE" --ks-key-alias "$LUMA_KEY_ALIAS" \
+    --ks-pass env:LUMA_STORE_PASSWORD --key-pass env:LUMA_KEY_PASSWORD --v4-signing-enabled false \
+    --out "$tmp/signed.apk" "$tmp/aligned.apk"
+"$tools/apksigner" verify --verbose --print-certs "$tmp/signed.apk"
+"$tools/zipalign" -c -P 16 4 "$tmp/signed.apk"
+mv "$tmp/signed.apk" "$output/Luma-$code.apk"
+sha256sum "$output/Luma-$code.apk"

@@ -1,0 +1,722 @@
+[
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "deux",
+   "german": "zwei"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe zwei Fahrräder.",
+    "target": "Je vois deux vélos."
+   },
+   {
+    "source": "Wir haben zwei Fahrkarten.",
+    "target": "Nous avons deux billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "trois",
+   "german": "drei"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe drei Fahrräder.",
+    "target": "Je vois trois vélos."
+   },
+   {
+    "source": "Wir haben drei Fahrkarten.",
+    "target": "Nous avons trois billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "quatre",
+   "german": "vier"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe vier Fahrräder.",
+    "target": "Je vois quatre vélos."
+   },
+   {
+    "source": "Wir haben vier Fahrkarten.",
+    "target": "Nous avons quatre billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "cinq",
+   "german": "fünf"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe fünf Fahrräder.",
+    "target": "Je vois cinq vélos."
+   },
+   {
+    "source": "Wir haben fünf Fahrkarten.",
+    "target": "Nous avons cinq billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "six",
+   "german": "sechs"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe sechs Fahrräder.",
+    "target": "Je vois six vélos."
+   },
+   {
+    "source": "Wir haben sechs Fahrkarten.",
+    "target": "Nous avons six billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "sept",
+   "german": "sieben"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe sieben Fahrräder.",
+    "target": "Je vois sept vélos."
+   },
+   {
+    "source": "Wir haben sieben Fahrkarten.",
+    "target": "Nous avons sept billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "huit",
+   "german": "acht"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe acht Fahrräder.",
+    "target": "Je vois huit vélos."
+   },
+   {
+    "source": "Wir haben acht Fahrkarten.",
+    "target": "Nous avons huit billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "neuf",
+   "german": "neun"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe neun Fahrräder.",
+    "target": "Je vois neuf vélos."
+   },
+   {
+    "source": "Wir haben neun Fahrkarten.",
+    "target": "Nous avons neuf billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "dix",
+   "german": "zehn"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe zehn Fahrräder.",
+    "target": "Je vois dix vélos."
+   },
+   {
+    "source": "Wir haben zehn Fahrkarten.",
+    "target": "Nous avons dix billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 1,
+  "entry": {
+   "term": "onze",
+   "german": "elf"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe elf Fahrräder.",
+    "target": "Je vois onze vélos."
+   },
+   {
+    "source": "Wir haben elf Fahrkarten.",
+    "target": "Nous avons onze billets."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "douze",
+   "german": "zwölf"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch zwölf Plätze frei.",
+    "target": "Il reste douze places."
+   },
+   {
+    "source": "Das kostet zwölf Euro.",
+    "target": "Ça coûte douze euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "treize",
+   "german": "dreizehn"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch dreizehn Plätze frei.",
+    "target": "Il reste treize places."
+   },
+   {
+    "source": "Das kostet dreizehn Euro.",
+    "target": "Ça coûte treize euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "quatorze",
+   "german": "vierzehn"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch vierzehn Plätze frei.",
+    "target": "Il reste quatorze places."
+   },
+   {
+    "source": "Das kostet vierzehn Euro.",
+    "target": "Ça coûte quatorze euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "quinze",
+   "german": "fünfzehn"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch fünfzehn Plätze frei.",
+    "target": "Il reste quinze places."
+   },
+   {
+    "source": "Das kostet fünfzehn Euro.",
+    "target": "Ça coûte quinze euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "seize",
+   "german": "sechzehn"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch sechzehn Plätze frei.",
+    "target": "Il reste seize places."
+   },
+   {
+    "source": "Das kostet sechzehn Euro.",
+    "target": "Ça coûte seize euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "vingt",
+   "german": "zwanzig"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch zwanzig Plätze frei.",
+    "target": "Il reste vingt places."
+   },
+   {
+    "source": "Das kostet zwanzig Euro.",
+    "target": "Ça coûte vingt euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "trente",
+   "german": "dreißig"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch dreißig Plätze frei.",
+    "target": "Il reste trente places."
+   },
+   {
+    "source": "Das kostet dreißig Euro.",
+    "target": "Ça coûte trente euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "quarante",
+   "german": "vierzig"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch vierzig Plätze frei.",
+    "target": "Il reste quarante places."
+   },
+   {
+    "source": "Das kostet vierzig Euro.",
+    "target": "Ça coûte quarante euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "cinquante",
+   "german": "fünfzig"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch fünfzig Plätze frei.",
+    "target": "Il reste cinquante places."
+   },
+   {
+    "source": "Das kostet fünfzig Euro.",
+    "target": "Ça coûte cinquante euros."
+   }
+  ]
+ },
+ {
+  "part": "Zahl",
+  "band": 2,
+  "entry": {
+   "term": "cent",
+   "german": "hundert"
+  },
+  "examples": [
+   {
+    "source": "Es sind noch hundert Plätze frei.",
+    "target": "Il reste cent places."
+   },
+   {
+    "source": "Das kostet hundert Euro.",
+    "target": "Ça coûte cent euros."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "une heure",
+   "german": "ein Uhr"
+  },
+  "examples": [
+   {
+    "source": "Es ist ein Uhr.",
+    "target": "Il est une heure."
+   },
+   {
+    "source": "Der Zug fährt um ein Uhr ab.",
+    "target": "Le train part à une heure."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "midi",
+   "german": "zwölf Uhr mittags"
+  },
+  "examples": [
+   {
+    "source": "Es ist zwölf Uhr mittags.",
+    "target": "Il est midi."
+   },
+   {
+    "source": "Der Zug fährt um zwölf Uhr mittags ab.",
+    "target": "Le train part à midi."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "minuit",
+   "german": "Mitternacht"
+  },
+  "examples": [
+   {
+    "source": "Es ist Mitternacht.",
+    "target": "Il est minuit."
+   },
+   {
+    "source": "Der Zug fährt um Mitternacht ab.",
+    "target": "Le train part à minuit."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "huit heures",
+   "german": "acht Uhr"
+  },
+  "examples": [
+   {
+    "source": "Es ist acht Uhr.",
+    "target": "Il est huit heures."
+   },
+   {
+    "source": "Der Zug fährt um acht Uhr ab.",
+    "target": "Le train part à huit heures."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "six heures et quart",
+   "german": "Viertel nach sechs"
+  },
+  "examples": [
+   {
+    "source": "Es ist Viertel nach sechs.",
+    "target": "Il est six heures et quart."
+   },
+   {
+    "source": "Der Zug fährt um Viertel nach sechs ab.",
+    "target": "Le train part à six heures et quart."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "dix heures et demie",
+   "german": "halb elf"
+  },
+  "examples": [
+   {
+    "source": "Es ist halb elf.",
+    "target": "Il est dix heures et demie."
+   },
+   {
+    "source": "Der Zug fährt um halb elf ab.",
+    "target": "Le train part à dix heures et demie."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "trois heures moins le quart",
+   "german": "Viertel vor drei"
+  },
+  "examples": [
+   {
+    "source": "Es ist Viertel vor drei.",
+    "target": "Il est trois heures moins le quart."
+   },
+   {
+    "source": "Der Zug fährt um Viertel vor drei ab.",
+    "target": "Le train part à trois heures moins le quart."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "neuf heures cinq",
+   "german": "fünf nach neun"
+  },
+  "examples": [
+   {
+    "source": "Es ist fünf nach neun.",
+    "target": "Il est neuf heures cinq."
+   },
+   {
+    "source": "Der Zug fährt um fünf nach neun ab.",
+    "target": "Le train part à neuf heures cinq."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "deux heures moins dix",
+   "german": "zehn vor zwei"
+  },
+  "examples": [
+   {
+    "source": "Es ist zehn vor zwei.",
+    "target": "Il est deux heures moins dix."
+   },
+   {
+    "source": "Der Zug fährt um zehn vor zwei ab.",
+    "target": "Le train part à deux heures moins dix."
+   }
+  ]
+ },
+ {
+  "part": "Uhrzeit",
+  "band": 3,
+  "entry": {
+   "term": "dix-huit heures",
+   "german": "achtzehn Uhr"
+  },
+  "examples": [
+   {
+    "source": "Es ist achtzehn Uhr.",
+    "target": "Il est dix-huit heures."
+   },
+   {
+    "source": "Der Zug fährt um achtzehn Uhr ab.",
+    "target": "Le train part à dix-huit heures."
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "aujourd’hui",
+   "german": "heute"
+  },
+  "examples": [
+   {
+    "source": "Er kommt heute an.",
+    "target": "Il arrive aujourd’hui."
+   },
+   {
+    "source": "Sehen wir uns heute?",
+    "target": "On se voit aujourd’hui ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "demain",
+   "german": "morgen"
+  },
+  "examples": [
+   {
+    "source": "Er kommt morgen an.",
+    "target": "Il arrive demain."
+   },
+   {
+    "source": "Sehen wir uns morgen?",
+    "target": "On se voit demain ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "ce soir",
+   "german": "heute Abend"
+  },
+  "examples": [
+   {
+    "source": "Er kommt heute Abend an.",
+    "target": "Il arrive ce soir."
+   },
+   {
+    "source": "Sehen wir uns heute Abend?",
+    "target": "On se voit ce soir ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "après-demain",
+   "german": "übermorgen"
+  },
+  "examples": [
+   {
+    "source": "Er kommt übermorgen an.",
+    "target": "Il arrive après-demain."
+   },
+   {
+    "source": "Sehen wir uns übermorgen?",
+    "target": "On se voit après-demain ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "lundi",
+   "german": "am Montag"
+  },
+  "examples": [
+   {
+    "source": "Er kommt am Montag an.",
+    "target": "Il arrive lundi."
+   },
+   {
+    "source": "Sehen wir uns am Montag?",
+    "target": "On se voit lundi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "mardi",
+   "german": "am Dienstag"
+  },
+  "examples": [
+   {
+    "source": "Er kommt am Dienstag an.",
+    "target": "Il arrive mardi."
+   },
+   {
+    "source": "Sehen wir uns am Dienstag?",
+    "target": "On se voit mardi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "mercredi",
+   "german": "am Mittwoch"
+  },
+  "examples": [
+   {
+    "source": "Er kommt am Mittwoch an.",
+    "target": "Il arrive mercredi."
+   },
+   {
+    "source": "Sehen wir uns am Mittwoch?",
+    "target": "On se voit mercredi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "jeudi",
+   "german": "am Donnerstag"
+  },
+  "examples": [
+   {
+    "source": "Er kommt am Donnerstag an.",
+    "target": "Il arrive jeudi."
+   },
+   {
+    "source": "Sehen wir uns am Donnerstag?",
+    "target": "On se voit jeudi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "vendredi",
+   "german": "am Freitag"
+  },
+  "examples": [
+   {
+    "source": "Er kommt am Freitag an.",
+    "target": "Il arrive vendredi."
+   },
+   {
+    "source": "Sehen wir uns am Freitag?",
+    "target": "On se voit vendredi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 4,
+  "entry": {
+   "term": "ce week-end",
+   "german": "an diesem Wochenende"
+  },
+  "examples": [
+   {
+    "source": "Er kommt an diesem Wochenende an.",
+    "target": "Il arrive ce week-end."
+   },
+   {
+    "source": "Sehen wir uns an diesem Wochenende?",
+    "target": "On se voit ce week-end ?"
+   }
+  ]
+ }
+]

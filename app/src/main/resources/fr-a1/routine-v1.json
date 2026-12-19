@@ -1,0 +1,815 @@
+[
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me réveille",
+   "german": "wache auf"
+  },
+  "examples": [
+   {
+    "source": "Ich wache auf.",
+    "target": "Je me réveille."
+   },
+   {
+    "source": "Normalerweise wache ich auf.",
+    "target": "D’habitude, je me réveille."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me lève",
+   "german": "stehe auf"
+  },
+  "examples": [
+   {
+    "source": "Ich stehe auf.",
+    "target": "Je me lève."
+   },
+   {
+    "source": "Normalerweise stehe ich auf.",
+    "target": "D’habitude, je me lève."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me douche",
+   "german": "dusche mich"
+  },
+  "examples": [
+   {
+    "source": "Ich dusche mich.",
+    "target": "Je me douche."
+   },
+   {
+    "source": "Normalerweise dusche ich mich.",
+    "target": "D’habitude, je me douche."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "m’habille",
+   "german": "ziehe mich an"
+  },
+  "examples": [
+   {
+    "source": "Ich ziehe mich an.",
+    "target": "Je m’habille."
+   },
+   {
+    "source": "Normalerweise ziehe ich mich an.",
+    "target": "D’habitude, je m’habille."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me brosse les dents",
+   "german": "putze mir die Zähne"
+  },
+  "examples": [
+   {
+    "source": "Ich putze mir die Zähne.",
+    "target": "Je me brosse les dents."
+   },
+   {
+    "source": "Normalerweise putze ich mir die Zähne.",
+    "target": "D’habitude, je me brosse les dents."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "prends le petit déjeuner",
+   "german": "frühstücke"
+  },
+  "examples": [
+   {
+    "source": "Ich frühstücke.",
+    "target": "Je prends le petit déjeuner."
+   },
+   {
+    "source": "Normalerweise frühstücke ich.",
+    "target": "D’habitude, je prends le petit déjeuner."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "pars au travail",
+   "german": "gehe zur Arbeit"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe zur Arbeit.",
+    "target": "Je pars au travail."
+   },
+   {
+    "source": "Normalerweise gehe ich zur Arbeit.",
+    "target": "D’habitude, je pars au travail."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "rentre chez moi",
+   "german": "komme nach Hause"
+  },
+  "examples": [
+   {
+    "source": "Ich komme nach Hause.",
+    "target": "Je rentre chez moi."
+   },
+   {
+    "source": "Normalerweise komme ich nach Hause.",
+    "target": "D’habitude, je rentre chez moi."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me repose",
+   "german": "ruhe mich aus"
+  },
+  "examples": [
+   {
+    "source": "Ich ruhe mich aus.",
+    "target": "Je me repose."
+   },
+   {
+    "source": "Normalerweise ruhe ich mich aus.",
+    "target": "D’habitude, je me repose."
+   }
+  ]
+ },
+ {
+  "part": "Routine",
+  "band": 1,
+  "entry": {
+   "term": "me couche",
+   "german": "gehe ins Bett"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe ins Bett.",
+    "target": "Je me couche."
+   },
+   {
+    "source": "Normalerweise gehe ich ins Bett.",
+    "target": "D’habitude, je me couche."
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "le matin",
+   "german": "morgens"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite morgens.",
+    "target": "Je travaille le matin."
+   },
+   {
+    "source": "Liest du morgens?",
+    "target": "Tu lis le matin ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "le soir",
+   "german": "abends"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite abends.",
+    "target": "Je travaille le soir."
+   },
+   {
+    "source": "Liest du abends?",
+    "target": "Tu lis le soir ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "l’après-midi",
+   "german": "nachmittags"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite nachmittags.",
+    "target": "Je travaille l’après-midi."
+   },
+   {
+    "source": "Liest du nachmittags?",
+    "target": "Tu lis l’après-midi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "la nuit",
+   "german": "nachts"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite nachts.",
+    "target": "Je travaille la nuit."
+   },
+   {
+    "source": "Liest du nachts?",
+    "target": "Tu lis la nuit ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "tous les jours",
+   "german": "jeden Tag"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite jeden Tag.",
+    "target": "Je travaille tous les jours."
+   },
+   {
+    "source": "Liest du jeden Tag?",
+    "target": "Tu lis tous les jours ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "chaque semaine",
+   "german": "jede Woche"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite jede Woche.",
+    "target": "Je travaille chaque semaine."
+   },
+   {
+    "source": "Liest du jede Woche?",
+    "target": "Tu lis chaque semaine ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "le lundi",
+   "german": "montags"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite montags.",
+    "target": "Je travaille le lundi."
+   },
+   {
+    "source": "Liest du montags?",
+    "target": "Tu lis le lundi ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "le dimanche",
+   "german": "sonntags"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite sonntags.",
+    "target": "Je travaille le dimanche."
+   },
+   {
+    "source": "Liest du sonntags?",
+    "target": "Tu lis le dimanche ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "en ce moment",
+   "german": "im Moment"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite im Moment.",
+    "target": "Je travaille en ce moment."
+   },
+   {
+    "source": "Liest du im Moment?",
+    "target": "Tu lis en ce moment ?"
+   }
+  ]
+ },
+ {
+  "part": "Zeitangabe",
+  "band": 2,
+  "entry": {
+   "term": "pendant les vacances",
+   "german": "in den Ferien"
+  },
+  "examples": [
+   {
+    "source": "Ich arbeite in den Ferien.",
+    "target": "Je travaille pendant les vacances."
+   },
+   {
+    "source": "Liest du in den Ferien?",
+    "target": "Tu lis pendant les vacances ?"
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "souvent",
+   "german": "oft",
+   "synonyms": [
+    "fréquemment"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je cuisine fréquemment."
+    ],
+    [
+     "Nous mangeons fréquemment ici."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich koche oft.",
+    "target": "Je cuisine souvent."
+   },
+   {
+    "source": "Wir essen oft hier.",
+    "target": "Nous mangeons souvent ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "parfois",
+   "german": "manchmal",
+   "synonyms": [
+    "quelquefois"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je cuisine quelquefois."
+    ],
+    [
+     "Nous mangeons quelquefois ici."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich koche manchmal.",
+    "target": "Je cuisine parfois."
+   },
+   {
+    "source": "Wir essen manchmal hier.",
+    "target": "Nous mangeons parfois ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "toujours",
+   "german": "immer"
+  },
+  "examples": [
+   {
+    "source": "Ich koche immer.",
+    "target": "Je cuisine toujours."
+   },
+   {
+    "source": "Wir essen immer hier.",
+    "target": "Nous mangeons toujours ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "rarement",
+   "german": "selten"
+  },
+  "examples": [
+   {
+    "source": "Ich koche selten.",
+    "target": "Je cuisine rarement."
+   },
+   {
+    "source": "Wir essen selten hier.",
+    "target": "Nous mangeons rarement ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "ensemble",
+   "german": "zusammen"
+  },
+  "examples": [
+   {
+    "source": "Ich koche zusammen.",
+    "target": "Je cuisine ensemble."
+   },
+   {
+    "source": "Wir essen zusammen hier.",
+    "target": "Nous mangeons ensemble ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "seul",
+   "german": "allein (als Mann)"
+  },
+  "examples": [
+   {
+    "source": "Ich koche allein (als Mann).",
+    "target": "Je cuisine seul."
+   },
+   {
+    "source": "Wir essen allein (als Mann) hier.",
+    "target": "Nous mangeons seul ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "aussi",
+   "german": "auch"
+  },
+  "examples": [
+   {
+    "source": "Ich koche auch.",
+    "target": "Je cuisine aussi."
+   },
+   {
+    "source": "Wir essen auch hier.",
+    "target": "Nous mangeons aussi ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "maintenant",
+   "german": "jetzt",
+   "synonyms": [
+    "à présent"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je cuisine à présent."
+    ],
+    [
+     "Nous mangeons à présent ici."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich koche jetzt.",
+    "target": "Je cuisine maintenant."
+   },
+   {
+    "source": "Wir essen jetzt hier.",
+    "target": "Nous mangeons maintenant ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "déjà",
+   "german": "schon"
+  },
+  "examples": [
+   {
+    "source": "Ich koche schon.",
+    "target": "Je cuisine déjà."
+   },
+   {
+    "source": "Wir essen schon hier.",
+    "target": "Nous mangeons déjà ici."
+   }
+  ]
+ },
+ {
+  "part": "Adverb",
+  "band": 3,
+  "entry": {
+   "term": "encore",
+   "german": "noch"
+  },
+  "examples": [
+   {
+    "source": "Ich koche noch.",
+    "target": "Je cuisine encore."
+   },
+   {
+    "source": "Wir essen noch hier.",
+    "target": "Nous mangeons encore ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "journée",
+   "gender": "f",
+   "article": "la",
+   "plural": "journées",
+   "mass": false,
+   "forms": "feminin · Plural · les journées",
+   "term": "la journée",
+   "german": "der Tag"
+  },
+  "examples": [
+   {
+    "source": "Der Tag beginnt bald.",
+    "target": "La journée commence bientôt."
+   },
+   {
+    "source": "Ich warte auf den Tag.",
+    "target": "J’attends la journée."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "semaine",
+   "gender": "f",
+   "article": "la",
+   "plural": "semaines",
+   "mass": false,
+   "forms": "feminin · Plural · les semaines",
+   "term": "la semaine",
+   "german": "die Woche"
+  },
+  "examples": [
+   {
+    "source": "Die Woche beginnt bald.",
+    "target": "La semaine commence bientôt."
+   },
+   {
+    "source": "Ich warte auf die Woche.",
+    "target": "J’attends la semaine."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "année",
+   "gender": "f",
+   "article": "l’",
+   "plural": "années",
+   "mass": false,
+   "forms": "feminin · Plural · les années",
+   "term": "l’année",
+   "german": "das Jahr"
+  },
+  "examples": [
+   {
+    "source": "Das Jahr beginnt bald.",
+    "target": "L’année commence bientôt."
+   },
+   {
+    "source": "Ich warte auf das Jahr.",
+    "target": "J’attends l’année."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "pause",
+   "gender": "f",
+   "article": "la",
+   "plural": "pauses",
+   "mass": false,
+   "forms": "feminin · Plural · les pauses",
+   "term": "la pause",
+   "german": "die Pause"
+  },
+  "examples": [
+   {
+    "source": "Die Pause beginnt bald.",
+    "target": "La pause commence bientôt."
+   },
+   {
+    "source": "Ich warte auf die Pause.",
+    "target": "J’attends la pause."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "cours",
+   "gender": "m",
+   "article": "le",
+   "plural": "cours",
+   "mass": false,
+   "forms": "maskulin · Plural · les cours",
+   "term": "le cours",
+   "german": "der Unterricht"
+  },
+  "examples": [
+   {
+    "source": "Der Unterricht beginnt bald.",
+    "target": "Le cours commence bientôt."
+   },
+   {
+    "source": "Ich warte auf den Unterricht.",
+    "target": "J’attends le cours."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "travail",
+   "gender": "m",
+   "article": "le",
+   "plural": "travaux",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le travail",
+   "german": "die Arbeit"
+  },
+  "examples": [
+   {
+    "source": "Die Arbeit beginnt bald.",
+    "target": "Le travail commence bientôt."
+   },
+   {
+    "source": "Ich warte auf die Arbeit.",
+    "target": "J’attends le travail."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "week-end",
+   "gender": "m",
+   "article": "le",
+   "plural": "week-ends",
+   "mass": false,
+   "forms": "maskulin · Plural · les week-ends",
+   "term": "le week-end",
+   "german": "das Wochenende"
+  },
+  "examples": [
+   {
+    "source": "Das Wochenende beginnt bald.",
+    "target": "Le week-end commence bientôt."
+   },
+   {
+    "source": "Ich warte auf das Wochenende.",
+    "target": "J’attends le week-end."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "leçon",
+   "gender": "f",
+   "article": "la",
+   "plural": "leçons",
+   "mass": false,
+   "forms": "feminin · Plural · les leçons",
+   "term": "la leçon",
+   "german": "die Unterrichtsstunde"
+  },
+  "examples": [
+   {
+    "source": "Die Unterrichtsstunde beginnt bald.",
+    "target": "La leçon commence bientôt."
+   },
+   {
+    "source": "Ich warte auf die Unterrichtsstunde.",
+    "target": "J’attends la leçon."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "match",
+   "gender": "m",
+   "article": "le",
+   "plural": "matchs",
+   "mass": false,
+   "forms": "maskulin · Plural · les matchs",
+   "term": "le match",
+   "german": "das Spiel (Sport)"
+  },
+  "examples": [
+   {
+    "source": "Das Spiel (Sport) beginnt bald.",
+    "target": "Le match commence bientôt."
+   },
+   {
+    "source": "Ich warte auf das Spiel (Sport).",
+    "target": "J’attends le match."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "soirée",
+   "gender": "f",
+   "article": "la",
+   "plural": "soirées",
+   "mass": false,
+   "forms": "feminin · Plural · les soirées",
+   "term": "la soirée",
+   "german": "die Abendveranstaltung"
+  },
+  "examples": [
+   {
+    "source": "Die Abendveranstaltung beginnt bald.",
+    "target": "La soirée commence bientôt."
+   },
+   {
+    "source": "Ich warte auf die Abendveranstaltung.",
+    "target": "J’attends la soirée."
+   }
+  ]
+ }
+]

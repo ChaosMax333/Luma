@@ -1,0 +1,842 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "supermarché",
+   "gender": "m",
+   "article": "le",
+   "plural": "supermarchés",
+   "mass": false,
+   "forms": "maskulin · Plural · les supermarchés",
+   "term": "le supermarché",
+   "german": "der Supermarkt"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Supermarkt.",
+    "target": "Je cherche le supermarché."
+   },
+   {
+    "source": "Der Supermarkt ist in der Nähe des Marktes.",
+    "target": "Le supermarché est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "boulangerie",
+   "gender": "f",
+   "article": "la",
+   "plural": "boulangeries",
+   "mass": false,
+   "forms": "feminin · Plural · les boulangeries",
+   "term": "la boulangerie",
+   "german": "die Bäckerei"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Bäckerei.",
+    "target": "Je cherche la boulangerie."
+   },
+   {
+    "source": "Die Bäckerei ist in der Nähe des Marktes.",
+    "target": "La boulangerie est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "pharmacie",
+   "gender": "f",
+   "article": "la",
+   "plural": "pharmacies",
+   "mass": false,
+   "forms": "feminin · Plural · les pharmacies",
+   "term": "la pharmacie",
+   "german": "die Apotheke"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Apotheke.",
+    "target": "Je cherche la pharmacie."
+   },
+   {
+    "source": "Die Apotheke ist in der Nähe des Marktes.",
+    "target": "La pharmacie est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "librairie",
+   "gender": "f",
+   "article": "la",
+   "plural": "librairies",
+   "mass": false,
+   "forms": "feminin · Plural · les librairies",
+   "term": "la librairie",
+   "german": "die Buchhandlung"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Buchhandlung.",
+    "target": "Je cherche la librairie."
+   },
+   {
+    "source": "Die Buchhandlung ist in der Nähe des Marktes.",
+    "target": "La librairie est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "boucherie",
+   "gender": "f",
+   "article": "la",
+   "plural": "boucheries",
+   "mass": false,
+   "forms": "feminin · Plural · les boucheries",
+   "term": "la boucherie",
+   "german": "die Metzgerei"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Metzgerei.",
+    "target": "Je cherche la boucherie."
+   },
+   {
+    "source": "Die Metzgerei ist in der Nähe des Marktes.",
+    "target": "La boucherie est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "poste",
+   "gender": "f",
+   "article": "la",
+   "plural": "postes",
+   "mass": false,
+   "forms": "feminin · Plural · les postes",
+   "term": "la poste",
+   "german": "die Post"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Post.",
+    "target": "Je cherche la poste."
+   },
+   {
+    "source": "Die Post ist in der Nähe des Marktes.",
+    "target": "La poste est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "banque",
+   "gender": "f",
+   "article": "la",
+   "plural": "banques",
+   "mass": false,
+   "forms": "feminin · Plural · les banques",
+   "term": "la banque",
+   "german": "die Bank"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Bank.",
+    "target": "Je cherche la banque."
+   },
+   {
+    "source": "Die Bank ist in der Nähe des Marktes.",
+    "target": "La banque est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "boutique",
+   "gender": "f",
+   "article": "la",
+   "plural": "boutiques",
+   "mass": false,
+   "forms": "feminin · Plural · les boutiques",
+   "term": "la boutique",
+   "german": "die Boutique"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Boutique.",
+    "target": "Je cherche la boutique."
+   },
+   {
+    "source": "Die Boutique ist in der Nähe des Marktes.",
+    "target": "La boutique est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "magasin",
+   "gender": "m",
+   "article": "le",
+   "plural": "magasins",
+   "mass": false,
+   "forms": "maskulin · Plural · les magasins",
+   "term": "le magasin",
+   "german": "der Laden"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Laden.",
+    "target": "Je cherche le magasin."
+   },
+   {
+    "source": "Der Laden ist in der Nähe des Marktes.",
+    "target": "Le magasin est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "épicerie",
+   "gender": "f",
+   "article": "l’",
+   "plural": "épiceries",
+   "mass": false,
+   "forms": "feminin · Plural · les épiceries",
+   "term": "l’épicerie",
+   "german": "das Lebensmittelgeschäft"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Lebensmittelgeschäft.",
+    "target": "Je cherche l’épicerie."
+   },
+   {
+    "source": "Das Lebensmittelgeschäft ist in der Nähe des Marktes.",
+    "target": "L’épicerie est près du marché."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "carte bancaire",
+   "gender": "f",
+   "article": "la",
+   "plural": "cartes bancaires",
+   "mass": false,
+   "forms": "feminin · Plural · les cartes bancaires",
+   "term": "la carte bancaire",
+   "german": "die Bankkarte"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Bankkarte.",
+    "target": "Voici la carte bancaire."
+   },
+   {
+    "source": "Sehen Sie die Bankkarte?",
+    "target": "Vous voyez la carte bancaire ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "prix",
+   "gender": "m",
+   "article": "le",
+   "plural": "prix",
+   "mass": false,
+   "forms": "maskulin · Plural · les prix",
+   "term": "le prix",
+   "german": "der Preis"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Preis.",
+    "target": "Voici le prix."
+   },
+   {
+    "source": "Sehen Sie den Preis?",
+    "target": "Vous voyez le prix ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "reçu",
+   "gender": "m",
+   "article": "le",
+   "plural": "reçus",
+   "mass": false,
+   "forms": "maskulin · Plural · les reçus",
+   "term": "le reçu",
+   "german": "der Kassenbon"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Kassenbon.",
+    "target": "Voici le reçu."
+   },
+   {
+    "source": "Sehen Sie den Kassenbon?",
+    "target": "Vous voyez le reçu ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "monnaie",
+   "gender": "f",
+   "article": "la",
+   "plural": "monnaies",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la monnaie",
+   "german": "das Wechselgeld"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Wechselgeld.",
+    "target": "Voici la monnaie."
+   },
+   {
+    "source": "Sehen Sie das Wechselgeld?",
+    "target": "Vous voyez la monnaie ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "portefeuille",
+   "gender": "m",
+   "article": "le",
+   "plural": "portefeuilles",
+   "mass": false,
+   "forms": "maskulin · Plural · les portefeuilles",
+   "term": "le portefeuille",
+   "german": "der Geldbeutel"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Geldbeutel.",
+    "target": "Voici le portefeuille."
+   },
+   {
+    "source": "Sehen Sie den Geldbeutel?",
+    "target": "Vous voyez le portefeuille ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pièce",
+   "gender": "f",
+   "article": "la",
+   "plural": "pièces",
+   "mass": false,
+   "forms": "feminin · Plural · les pièces",
+   "term": "la pièce",
+   "german": "die Münze"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Münze.",
+    "target": "Voici la pièce."
+   },
+   {
+    "source": "Sehen Sie die Münze?",
+    "target": "Vous voyez la pièce ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "panier",
+   "gender": "m",
+   "article": "le",
+   "plural": "paniers",
+   "mass": false,
+   "forms": "maskulin · Plural · les paniers",
+   "term": "le panier",
+   "german": "der Korb"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Korb.",
+    "target": "Voici le panier."
+   },
+   {
+    "source": "Sehen Sie den Korb?",
+    "target": "Vous voyez le panier ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "sac",
+   "gender": "m",
+   "article": "le",
+   "plural": "sacs",
+   "mass": false,
+   "forms": "maskulin · Plural · les sacs",
+   "term": "le sac",
+   "german": "die Tasche"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Tasche.",
+    "target": "Voici le sac."
+   },
+   {
+    "source": "Sehen Sie die Tasche?",
+    "target": "Vous voyez le sac ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "caisse",
+   "gender": "f",
+   "article": "la",
+   "plural": "caisses",
+   "mass": false,
+   "forms": "feminin · Plural · les caisses",
+   "term": "la caisse",
+   "german": "die Kasse"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Kasse.",
+    "target": "Voici la caisse."
+   },
+   {
+    "source": "Sehen Sie die Kasse?",
+    "target": "Vous voyez la caisse ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "réduction",
+   "gender": "f",
+   "article": "la",
+   "plural": "réductions",
+   "mass": false,
+   "forms": "feminin · Plural · les réductions",
+   "term": "la réduction",
+   "german": "die Ermäßigung"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Ermäßigung.",
+    "target": "Voici la réduction."
+   },
+   {
+    "source": "Sehen Sie die Ermäßigung?",
+    "target": "Vous voyez la réduction ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "payer en espèces",
+   "german": "bar bezahlen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte bar bezahlen.",
+    "target": "Je voudrais payer en espèces."
+   },
+   {
+    "source": "Kann ich bar bezahlen?",
+    "target": "Est-ce que je peux payer en espèces ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "payer par carte",
+   "german": "mit Karte bezahlen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte mit Karte bezahlen.",
+    "target": "Je voudrais payer par carte."
+   },
+   {
+    "source": "Kann ich mit Karte bezahlen?",
+    "target": "Est-ce que je peux payer par carte ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "essayer cette veste",
+   "german": "diese Jacke anprobieren"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte diese Jacke anprobieren.",
+    "target": "Je voudrais essayer cette veste."
+   },
+   {
+    "source": "Kann ich diese Jacke anprobieren?",
+    "target": "Est-ce que je peux essayer cette veste ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "changer de taille",
+   "german": "die Größe wechseln"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte die Größe wechseln.",
+    "target": "Je voudrais changer de taille."
+   },
+   {
+    "source": "Kann ich die Größe wechseln?",
+    "target": "Est-ce que je peux changer de taille ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "acheter un cadeau",
+   "german": "ein Geschenk kaufen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte ein Geschenk kaufen.",
+    "target": "Je voudrais acheter un cadeau."
+   },
+   {
+    "source": "Kann ich ein Geschenk kaufen?",
+    "target": "Est-ce que je peux acheter un cadeau ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "rendre cet article",
+   "german": "diesen Artikel zurückgeben"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte diesen Artikel zurückgeben.",
+    "target": "Je voudrais rendre cet article."
+   },
+   {
+    "source": "Kann ich diesen Artikel zurückgeben?",
+    "target": "Est-ce que je peux rendre cet article ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "comparer les prix",
+   "german": "Preise vergleichen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Preise vergleichen.",
+    "target": "Je voudrais comparer les prix."
+   },
+   {
+    "source": "Kann ich Preise vergleichen?",
+    "target": "Est-ce que je peux comparer les prix ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "avoir un reçu",
+   "german": "einen Beleg bekommen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte einen Beleg bekommen.",
+    "target": "Je voudrais avoir un reçu."
+   },
+   {
+    "source": "Kann ich einen Beleg bekommen?",
+    "target": "Est-ce que je peux avoir un reçu ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "retirer de l’argent",
+   "german": "Geld abheben"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Geld abheben.",
+    "target": "Je voudrais retirer de l’argent."
+   },
+   {
+    "source": "Kann ich Geld abheben?",
+    "target": "Est-ce que je peux retirer de l’argent ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "faire les courses",
+   "german": "einkaufen gehen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte einkaufen gehen.",
+    "target": "Je voudrais faire les courses."
+   },
+   {
+    "source": "Kann ich einkaufen gehen?",
+    "target": "Est-ce que je peux faire les courses ?"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Ça coûte combien",
+   "german": "Was kostet das"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Was kostet das?“",
+    "target": "Le client demande « Ça coûte combien ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Was kostet das?“",
+    "target": "La cliente écrit « Ça coûte combien ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "C’est combien le kilo",
+   "german": "Was kostet das Kilo"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Was kostet das Kilo?“",
+    "target": "Le client demande « C’est combien le kilo ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Was kostet das Kilo?“",
+    "target": "La cliente écrit « C’est combien le kilo ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Où est la caisse",
+   "german": "Wo ist die Kasse"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Wo ist die Kasse?“",
+    "target": "Le client demande « Où est la caisse ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Wo ist die Kasse?“",
+    "target": "La cliente écrit « Où est la caisse ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Je peux essayer",
+   "german": "Darf ich anprobieren"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Darf ich anprobieren?“",
+    "target": "Le client demande « Je peux essayer ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Darf ich anprobieren?“",
+    "target": "La cliente écrit « Je peux essayer ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous avez la taille M",
+   "german": "Haben Sie Größe M"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Haben Sie Größe M?“",
+    "target": "Le client demande « Vous avez la taille M ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Haben Sie Größe M?“",
+    "target": "La cliente écrit « Vous avez la taille M ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "C’est en promotion",
+   "german": "Ist das im Angebot"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Ist das im Angebot?“",
+    "target": "Le client demande « C’est en promotion ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Ist das im Angebot?“",
+    "target": "La cliente écrit « C’est en promotion ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous fermez à quelle heure",
+   "german": "Wann schließen Sie"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Wann schließen Sie?“",
+    "target": "Le client demande « Vous fermez à quelle heure ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Wann schließen Sie?“",
+    "target": "La cliente écrit « Vous fermez à quelle heure ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous acceptez les cartes",
+   "german": "Akzeptieren Sie Karten"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Akzeptieren Sie Karten?“",
+    "target": "Le client demande « Vous acceptez les cartes ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Akzeptieren Sie Karten?“",
+    "target": "La cliente écrit « Vous acceptez les cartes ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "C’est gratuit",
+   "german": "Ist das kostenlos"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Ist das kostenlos?“",
+    "target": "Le client demande « C’est gratuit ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Ist das kostenlos?“",
+    "target": "La cliente écrit « C’est gratuit ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 4,
+  "entry": {
+   "term": "Vous avez un sac",
+   "german": "Haben Sie eine Tüte"
+  },
+  "examples": [
+   {
+    "source": "Der Kunde fragt „Haben Sie eine Tüte?“",
+    "target": "Le client demande « Vous avez un sac ? »"
+   },
+   {
+    "source": "Die Kundin schreibt „Haben Sie eine Tüte?“",
+    "target": "La cliente écrit « Vous avez un sac ? »"
+   }
+  ]
+ }
+]

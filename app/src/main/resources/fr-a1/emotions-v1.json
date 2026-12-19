@@ -1,0 +1,766 @@
+[
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "content",
+   "german": "froh",
+   "synonyms": [
+    "satisfait"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il est satisfait."
+    ],
+    [
+     "Paul est satisfait aussi."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er ist froh.",
+    "target": "Il est content."
+   },
+   {
+    "source": "Paul ist auch froh.",
+    "target": "Paul est content aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "triste",
+   "german": "traurig"
+  },
+  "examples": [
+   {
+    "source": "Er ist traurig.",
+    "target": "Il est triste."
+   },
+   {
+    "source": "Paul ist auch traurig.",
+    "target": "Paul est triste aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "heureux",
+   "german": "glücklich",
+   "synonyms": [
+    "joyeux"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il est joyeux."
+    ],
+    [
+     "Paul est joyeux aussi."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er ist glücklich.",
+    "target": "Il est heureux."
+   },
+   {
+    "source": "Paul ist auch glücklich.",
+    "target": "Paul est heureux aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "fatigué",
+   "german": "müde"
+  },
+  "examples": [
+   {
+    "source": "Er ist müde.",
+    "target": "Il est fatigué."
+   },
+   {
+    "source": "Paul ist auch müde.",
+    "target": "Paul est fatigué aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "malade",
+   "german": "krank"
+  },
+  "examples": [
+   {
+    "source": "Er ist krank.",
+    "target": "Il est malade."
+   },
+   {
+    "source": "Paul ist auch krank.",
+    "target": "Paul est malade aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "calme",
+   "german": "ruhig"
+  },
+  "examples": [
+   {
+    "source": "Er ist ruhig.",
+    "target": "Il est calme."
+   },
+   {
+    "source": "Paul ist auch ruhig.",
+    "target": "Paul est calme aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "nerveux",
+   "german": "nervös"
+  },
+  "examples": [
+   {
+    "source": "Er ist nervös.",
+    "target": "Il est nerveux."
+   },
+   {
+    "source": "Paul ist auch nervös.",
+    "target": "Paul est nerveux aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "surpris",
+   "german": "überrascht"
+  },
+  "examples": [
+   {
+    "source": "Er ist überrascht.",
+    "target": "Il est surpris."
+   },
+   {
+    "source": "Paul ist auch überrascht.",
+    "target": "Paul est surpris aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "inquiet",
+   "german": "besorgt"
+  },
+  "examples": [
+   {
+    "source": "Er ist besorgt.",
+    "target": "Il est inquiet."
+   },
+   {
+    "source": "Paul ist auch besorgt.",
+    "target": "Paul est inquiet aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "en colère",
+   "german": "wütend"
+  },
+  "examples": [
+   {
+    "source": "Er ist wütend.",
+    "target": "Il est en colère."
+   },
+   {
+    "source": "Paul ist auch wütend.",
+    "target": "Paul est en colère aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "timide",
+   "german": "schüchtern"
+  },
+  "examples": [
+   {
+    "source": "Sie ist schüchtern.",
+    "target": "Elle est timide."
+   },
+   {
+    "source": "Lina wirkt schüchtern.",
+    "target": "Lina semble timide."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "gentille",
+   "german": "nett"
+  },
+  "examples": [
+   {
+    "source": "Sie ist nett.",
+    "target": "Elle est gentille."
+   },
+   {
+    "source": "Lina wirkt nett.",
+    "target": "Lina semble gentille."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "souriante",
+   "german": "lächelnd"
+  },
+  "examples": [
+   {
+    "source": "Sie ist lächelnd.",
+    "target": "Elle est souriante."
+   },
+   {
+    "source": "Lina wirkt lächelnd.",
+    "target": "Lina semble souriante."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "déçue",
+   "german": "enttäuscht"
+  },
+  "examples": [
+   {
+    "source": "Sie ist enttäuscht.",
+    "target": "Elle est déçue."
+   },
+   {
+    "source": "Lina wirkt enttäuscht.",
+    "target": "Lina semble déçue."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "stressée",
+   "german": "gestresst"
+  },
+  "examples": [
+   {
+    "source": "Sie ist gestresst.",
+    "target": "Elle est stressée."
+   },
+   {
+    "source": "Lina wirkt gestresst.",
+    "target": "Lina semble stressée."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "ravie",
+   "german": "begeistert"
+  },
+  "examples": [
+   {
+    "source": "Sie ist begeistert.",
+    "target": "Elle est ravie."
+   },
+   {
+    "source": "Lina wirkt begeistert.",
+    "target": "Lina semble ravie."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "fière",
+   "german": "stolz"
+  },
+  "examples": [
+   {
+    "source": "Sie ist stolz.",
+    "target": "Elle est fière."
+   },
+   {
+    "source": "Lina wirkt stolz.",
+    "target": "Lina semble fière."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "motivée",
+   "german": "motiviert"
+  },
+  "examples": [
+   {
+    "source": "Sie ist motiviert.",
+    "target": "Elle est motivée."
+   },
+   {
+    "source": "Lina wirkt motiviert.",
+    "target": "Lina semble motivée."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "prête",
+   "german": "bereit"
+  },
+  "examples": [
+   {
+    "source": "Sie ist bereit.",
+    "target": "Elle est prête."
+   },
+   {
+    "source": "Lina wirkt bereit.",
+    "target": "Lina semble prête."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "occupée",
+   "german": "beschäftigt"
+  },
+  "examples": [
+   {
+    "source": "Sie ist beschäftigt.",
+    "target": "Elle est occupée."
+   },
+   {
+    "source": "Lina wirkt beschäftigt.",
+    "target": "Lina semble occupée."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "peur",
+   "german": "Angst"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Angst.",
+    "target": "J’ai peur."
+   },
+   {
+    "source": "Hast du Angst?",
+    "target": "Tu as peur ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "un peu faim",
+   "german": "ein bisschen Hunger"
+  },
+  "examples": [
+   {
+    "source": "Ich habe ein bisschen Hunger.",
+    "target": "J’ai un peu faim."
+   },
+   {
+    "source": "Hast du ein bisschen Hunger?",
+    "target": "Tu as un peu faim ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "envie de dormir",
+   "german": "Lust zu schlafen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Lust zu schlafen.",
+    "target": "J’ai envie de dormir."
+   },
+   {
+    "source": "Hast du Lust zu schlafen?",
+    "target": "Tu as envie de dormir ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "de la chance",
+   "german": "Glück"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Glück.",
+    "target": "J’ai de la chance."
+   },
+   {
+    "source": "Hast du Glück?",
+    "target": "Tu as de la chance ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "raison",
+   "german": "recht"
+  },
+  "examples": [
+   {
+    "source": "Ich habe recht.",
+    "target": "J’ai raison."
+   },
+   {
+    "source": "Hast du recht?",
+    "target": "Tu as raison ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "tort",
+   "german": "unrecht"
+  },
+  "examples": [
+   {
+    "source": "Ich habe unrecht.",
+    "target": "J’ai tort."
+   },
+   {
+    "source": "Hast du unrecht?",
+    "target": "Tu as tort ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "du temps",
+   "german": "Zeit"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Zeit.",
+    "target": "J’ai du temps."
+   },
+   {
+    "source": "Hast du Zeit?",
+    "target": "Tu as du temps ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "un problème",
+   "german": "ein Problem"
+  },
+  "examples": [
+   {
+    "source": "Ich habe ein Problem.",
+    "target": "J’ai un problème."
+   },
+   {
+    "source": "Hast du ein Problem?",
+    "target": "Tu as un problème ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "une idée",
+   "german": "eine Idee"
+  },
+  "examples": [
+   {
+    "source": "Ich habe eine Idee.",
+    "target": "J’ai une idée."
+   },
+   {
+    "source": "Hast du eine Idee?",
+    "target": "Tu as une idée ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "une question",
+   "german": "eine Frage"
+  },
+  "examples": [
+   {
+    "source": "Ich habe eine Frage.",
+    "target": "J’ai une question."
+   },
+   {
+    "source": "Hast du eine Frage?",
+    "target": "Tu as une question ?"
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Quel dommage",
+   "german": "Wie schade"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Wie schade“.",
+    "target": "Lina dit « Quel dommage »."
+   },
+   {
+    "source": "Paul schreibt „Wie schade“.",
+    "target": "Paul écrit « Quel dommage »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Tant mieux",
+   "german": "Umso besser"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Umso besser“.",
+    "target": "Lina dit « Tant mieux »."
+   },
+   {
+    "source": "Paul schreibt „Umso besser“.",
+    "target": "Paul écrit « Tant mieux »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Pas de problème",
+   "german": "Kein Problem",
+   "synonyms": [
+    "Aucun problème"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Lina dit « Aucun problème »."
+    ],
+    [
+     "Paul écrit « Aucun problème »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Kein Problem“.",
+    "target": "Lina dit « Pas de problème »."
+   },
+   {
+    "source": "Paul schreibt „Kein Problem“.",
+    "target": "Paul écrit « Pas de problème »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Super",
+   "german": "Super"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Super“.",
+    "target": "Lina dit « Super »."
+   },
+   {
+    "source": "Paul schreibt „Super“.",
+    "target": "Paul écrit « Super »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Bonne chance",
+   "german": "Viel Glück"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Viel Glück“.",
+    "target": "Lina dit « Bonne chance »."
+   },
+   {
+    "source": "Paul schreibt „Viel Glück“.",
+    "target": "Paul écrit « Bonne chance »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Bon courage",
+   "german": "Viel Erfolg"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Viel Erfolg“.",
+    "target": "Lina dit « Bon courage »."
+   },
+   {
+    "source": "Paul schreibt „Viel Erfolg“.",
+    "target": "Paul écrit « Bon courage »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Quelle surprise",
+   "german": "Was für eine Überraschung"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Was für eine Überraschung“.",
+    "target": "Lina dit « Quelle surprise »."
+   },
+   {
+    "source": "Paul schreibt „Was für eine Überraschung“.",
+    "target": "Paul écrit « Quelle surprise »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Ça me plaît",
+   "german": "Das gefällt mir"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Das gefällt mir“.",
+    "target": "Lina dit « Ça me plaît »."
+   },
+   {
+    "source": "Paul schreibt „Das gefällt mir“.",
+    "target": "Paul écrit « Ça me plaît »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "J’en ai assez",
+   "german": "Ich habe genug davon",
+   "synonyms": [
+    "J’en ai marre"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Lina dit « J’en ai marre »."
+    ],
+    [
+     "Paul écrit « J’en ai marre »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Ich habe genug davon“.",
+    "target": "Lina dit « J’en ai assez »."
+   },
+   {
+    "source": "Paul schreibt „Ich habe genug davon“.",
+    "target": "Paul écrit « J’en ai assez »."
+   }
+  ]
+ },
+ {
+  "part": "Reaktion",
+  "band": 4,
+  "entry": {
+   "term": "Tout va bien",
+   "german": "Alles ist gut"
+  },
+  "examples": [
+   {
+    "source": "Lina sagt „Alles ist gut“.",
+    "target": "Lina dit « Tout va bien »."
+   },
+   {
+    "source": "Paul schreibt „Alles ist gut“.",
+    "target": "Paul écrit « Tout va bien »."
+   }
+  ]
+ }
+]

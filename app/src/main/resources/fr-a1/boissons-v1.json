@@ -1,0 +1,755 @@
+[
+ {
+  "entry": {
+   "term": "un café au lait",
+   "german": "einen Milchkaffee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un café au lait.",
+    "source": "Ich bestelle einen Milchkaffee."
+   },
+   {
+    "target": "Tu veux un café au lait ?",
+    "source": "Möchtest du einen Milchkaffee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un café noir",
+   "german": "einen schwarzen Kaffee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un café noir.",
+    "source": "Ich bestelle einen schwarzen Kaffee."
+   },
+   {
+    "target": "Tu veux un café noir ?",
+    "source": "Möchtest du einen schwarzen Kaffee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un expresso",
+   "german": "einen Espresso",
+   "synonyms": [
+    "un espresso"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je commande un espresso."
+    ],
+    [
+     "Tu veux un espresso ?"
+    ]
+   ]
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un expresso.",
+    "source": "Ich bestelle einen Espresso."
+   },
+   {
+    "target": "Tu veux un expresso ?",
+    "source": "Möchtest du einen Espresso?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un café décaféiné",
+   "german": "einen entkoffeinierten Kaffee",
+   "synonyms": [
+    "un déca"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je commande un déca."
+    ],
+    [
+     "Tu veux un déca ?"
+    ]
+   ]
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un café décaféiné.",
+    "source": "Ich bestelle einen entkoffeinierten Kaffee."
+   },
+   {
+    "target": "Tu veux un café décaféiné ?",
+    "source": "Möchtest du einen entkoffeinierten Kaffee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un thé vert",
+   "german": "einen grünen Tee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un thé vert.",
+    "source": "Ich bestelle einen grünen Tee."
+   },
+   {
+    "target": "Tu veux un thé vert ?",
+    "source": "Möchtest du einen grünen Tee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un thé noir",
+   "german": "einen schwarzen Tee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un thé noir.",
+    "source": "Ich bestelle einen schwarzen Tee."
+   },
+   {
+    "target": "Tu veux un thé noir ?",
+    "source": "Möchtest du einen schwarzen Tee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un thé à la menthe",
+   "german": "einen Minztee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un thé à la menthe.",
+    "source": "Ich bestelle einen Minztee."
+   },
+   {
+    "target": "Tu veux un thé à la menthe ?",
+    "source": "Möchtest du einen Minztee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une tisane",
+   "german": "einen Kräutertee"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande une tisane.",
+    "source": "Ich bestelle einen Kräutertee."
+   },
+   {
+    "target": "Tu veux une tisane ?",
+    "source": "Möchtest du einen Kräutertee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un chocolat viennois",
+   "german": "einen Kakao mit Sahne"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un chocolat viennois.",
+    "source": "Ich bestelle einen Kakao mit Sahne."
+   },
+   {
+    "target": "Tu veux un chocolat viennois ?",
+    "source": "Möchtest du einen Kakao mit Sahne?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un cappuccino",
+   "german": "einen Cappuccino"
+  },
+  "part": "Getränk",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je commande un cappuccino.",
+    "source": "Ich bestelle einen Cappuccino."
+   },
+   {
+    "target": "Tu veux un cappuccino ?",
+    "source": "Möchtest du einen Cappuccino?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un jus d’orange",
+   "german": "einen Orangensaft"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un jus d’orange.",
+    "source": "Ich bevorzuge einen Orangensaft."
+   },
+   {
+    "target": "Vous désirez un jus d’orange ?",
+    "source": "Wünschen Sie einen Orangensaft?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un jus de pomme",
+   "german": "einen Apfelsaft"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un jus de pomme.",
+    "source": "Ich bevorzuge einen Apfelsaft."
+   },
+   {
+    "target": "Vous désirez un jus de pomme ?",
+    "source": "Wünschen Sie einen Apfelsaft?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un jus de tomate",
+   "german": "einen Tomatensaft"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un jus de tomate.",
+    "source": "Ich bevorzuge einen Tomatensaft."
+   },
+   {
+    "target": "Vous désirez un jus de tomate ?",
+    "source": "Wünschen Sie einen Tomatensaft?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une eau gazeuse",
+   "german": "ein Sprudelwasser",
+   "synonyms": [
+    "une eau pétillante"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je préfère une eau pétillante."
+    ],
+    [
+     "Vous désirez une eau pétillante ?"
+    ]
+   ]
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère une eau gazeuse.",
+    "source": "Ich bevorzuge ein Sprudelwasser."
+   },
+   {
+    "target": "Vous désirez une eau gazeuse ?",
+    "source": "Wünschen Sie ein Sprudelwasser?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une eau plate",
+   "german": "ein stilles Wasser"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère une eau plate.",
+    "source": "Ich bevorzuge ein stilles Wasser."
+   },
+   {
+    "target": "Vous désirez une eau plate ?",
+    "source": "Wünschen Sie ein stilles Wasser?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un thé glacé",
+   "german": "einen Eistee"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un thé glacé.",
+    "source": "Ich bevorzuge einen Eistee."
+   },
+   {
+    "target": "Vous désirez un thé glacé ?",
+    "source": "Wünschen Sie einen Eistee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un citron pressé",
+   "german": "einen frisch gepressten Zitronensaft"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un citron pressé.",
+    "source": "Ich bevorzuge einen frisch gepressten Zitronensaft."
+   },
+   {
+    "target": "Vous désirez un citron pressé ?",
+    "source": "Wünschen Sie einen frisch gepressten Zitronensaft?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une menthe à l’eau",
+   "german": "einen Minzsirup mit Wasser"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère une menthe à l’eau.",
+    "source": "Ich bevorzuge einen Minzsirup mit Wasser."
+   },
+   {
+    "target": "Vous désirez une menthe à l’eau ?",
+    "source": "Wünschen Sie einen Minzsirup mit Wasser?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un café glacé",
+   "german": "einen gekühlten Kaffee"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un café glacé.",
+    "source": "Ich bevorzuge einen gekühlten Kaffee."
+   },
+   {
+    "target": "Vous désirez un café glacé ?",
+    "source": "Wünschen Sie einen gekühlten Kaffee?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un jus de raisin",
+   "german": "einen Traubensaft"
+  },
+  "part": "Kaltgetränk",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je préfère un jus de raisin.",
+    "source": "Ich bevorzuge einen Traubensaft."
+   },
+   {
+    "target": "Vous désirez un jus de raisin ?",
+    "source": "Wünschen Sie einen Traubensaft?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un sandwich au jambon",
+   "german": "ein Schinkenbrot"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un sandwich au jambon.",
+    "source": "Ich nehme auch ein Schinkenbrot."
+   },
+   {
+    "target": "Vous avez encore un sandwich au jambon ?",
+    "source": "Haben Sie noch ein Schinkenbrot?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un sandwich au fromage",
+   "german": "ein Käsebrot"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un sandwich au fromage.",
+    "source": "Ich nehme auch ein Käsebrot."
+   },
+   {
+    "target": "Vous avez encore un sandwich au fromage ?",
+    "source": "Haben Sie noch ein Käsebrot?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un croque-monsieur",
+   "german": "ein überbackenes Schinkensandwich"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un croque-monsieur.",
+    "source": "Ich nehme auch ein überbackenes Schinkensandwich."
+   },
+   {
+    "target": "Vous avez encore un croque-monsieur ?",
+    "source": "Haben Sie noch ein überbackenes Schinkensandwich?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une tartine beurrée",
+   "german": "ein Butterbrot"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi une tartine beurrée.",
+    "source": "Ich nehme auch ein Butterbrot."
+   },
+   {
+    "target": "Vous avez encore une tartine beurrée ?",
+    "source": "Haben Sie noch ein Butterbrot?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un pain aux raisins",
+   "german": "eine Rosinenschnecke"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un pain aux raisins.",
+    "source": "Ich nehme auch eine Rosinenschnecke."
+   },
+   {
+    "target": "Vous avez encore un pain aux raisins ?",
+    "source": "Haben Sie noch eine Rosinenschnecke?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une part de gâteau",
+   "german": "ein Stück Kuchen"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi une part de gâteau.",
+    "source": "Ich nehme auch ein Stück Kuchen."
+   },
+   {
+    "target": "Vous avez encore une part de gâteau ?",
+    "source": "Haben Sie noch ein Stück Kuchen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un muffin au chocolat",
+   "german": "einen Schokomuffin"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un muffin au chocolat.",
+    "source": "Ich nehme auch einen Schokomuffin."
+   },
+   {
+    "target": "Vous avez encore un muffin au chocolat ?",
+    "source": "Haben Sie noch einen Schokomuffin?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une part de quiche",
+   "german": "ein Stück Quiche"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi une part de quiche.",
+    "source": "Ich nehme auch ein Stück Quiche."
+   },
+   {
+    "target": "Vous avez encore une part de quiche ?",
+    "source": "Haben Sie noch ein Stück Quiche?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un croissant aux amandes",
+   "german": "ein Mandelcroissant"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi un croissant aux amandes.",
+    "source": "Ich nehme auch ein Mandelcroissant."
+   },
+   {
+    "target": "Vous avez encore un croissant aux amandes ?",
+    "source": "Haben Sie noch ein Mandelcroissant?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une salade de fruits",
+   "german": "einen Obstsalat"
+  },
+  "part": "Imbiss",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je prends aussi une salade de fruits.",
+    "source": "Ich nehme auch einen Obstsalat."
+   },
+   {
+    "target": "Vous avez encore une salade de fruits ?",
+    "source": "Haben Sie noch einen Obstsalat?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "boire un café",
+   "german": "einen Kaffee trinken"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais boire un café.",
+    "source": "Hier möchte ich einen Kaffee trinken."
+   },
+   {
+    "target": "Je vais boire un café.",
+    "source": "Ich werde einen Kaffee trinken."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "prendre le petit déjeuner",
+   "german": "frühstücken"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais prendre le petit déjeuner.",
+    "source": "Hier möchte ich frühstücken."
+   },
+   {
+    "target": "Je vais prendre le petit déjeuner.",
+    "source": "Ich werde frühstücken."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "manger un morceau",
+   "german": "eine Kleinigkeit essen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais manger un morceau.",
+    "source": "Hier möchte ich eine Kleinigkeit essen."
+   },
+   {
+    "target": "Je vais manger un morceau.",
+    "source": "Ich werde eine Kleinigkeit essen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "commander au comptoir",
+   "german": "an der Theke bestellen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais commander au comptoir.",
+    "source": "Hier möchte ich an der Theke bestellen."
+   },
+   {
+    "target": "Je vais commander au comptoir.",
+    "source": "Ich werde an der Theke bestellen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "choisir un gâteau",
+   "german": "einen Kuchen aussuchen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais choisir un gâteau.",
+    "source": "Hier möchte ich einen Kuchen aussuchen."
+   },
+   {
+    "target": "Je vais choisir un gâteau.",
+    "source": "Ich werde einen Kuchen aussuchen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "ajouter du sucre",
+   "german": "Zucker hinzufügen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais ajouter du sucre.",
+    "source": "Hier möchte ich Zucker hinzufügen."
+   },
+   {
+    "target": "Je vais ajouter du sucre.",
+    "source": "Ich werde Zucker hinzufügen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "demander du lait",
+   "german": "um Milch bitten"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais demander du lait.",
+    "source": "Hier möchte ich um Milch bitten."
+   },
+   {
+    "target": "Je vais demander du lait.",
+    "source": "Ich werde um Milch bitten."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "retrouver mes amis",
+   "german": "meine Freunde treffen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais retrouver mes amis.",
+    "source": "Hier möchte ich meine Freunde treffen."
+   },
+   {
+    "target": "Je vais retrouver mes amis.",
+    "source": "Ich werde meine Freunde treffen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "lire le journal",
+   "german": "Zeitung lesen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais lire le journal.",
+    "source": "Hier möchte ich Zeitung lesen."
+   },
+   {
+    "target": "Je vais lire le journal.",
+    "source": "Ich werde Zeitung lesen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "utiliser le wifi",
+   "german": "das WLAN nutzen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Ici, je voudrais utiliser le wifi.",
+    "source": "Hier möchte ich das WLAN nutzen."
+   },
+   {
+    "target": "Je vais utiliser le wifi.",
+    "source": "Ich werde das WLAN nutzen."
+   }
+  ]
+ }
+]

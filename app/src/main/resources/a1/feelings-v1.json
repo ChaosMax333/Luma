@@ -1,0 +1,270 @@
+[
+  {
+    "pos": "Adjektiv",
+    "en": "I'm *.",
+    "de": "Ich bin *.",
+    "more": "Are you * too?",
+    "other": "Bist du auch *?",
+    "words": [
+      {
+        "term": "angry",
+        "german": "wütend"
+      },
+      {
+        "term": "afraid",
+        "german": "ängstlich"
+      },
+      {
+        "term": "worried",
+        "german": "besorgt"
+      },
+      {
+        "term": "excited",
+        "german": "aufgeregt"
+      },
+      {
+        "term": "bored",
+        "german": "gelangweilt"
+      },
+      {
+        "term": "surprised",
+        "german": "überrascht"
+      },
+      {
+        "term": "proud",
+        "german": "stolz"
+      },
+      {
+        "term": "calm",
+        "german": "ruhig"
+      },
+      {
+        "term": "lonely",
+        "german": "einsam"
+      },
+      {
+        "term": "upset",
+        "german": "aufgebracht"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "She is *.",
+    "de": "Sie ist *.",
+    "more": "My friend is usually *.",
+    "other": "Meine Freundin ist normalerweise *.",
+    "words": [
+      {
+        "term": "kind",
+        "german": "lieb"
+      },
+      {
+        "term": "friendly",
+        "german": "freundlich"
+      },
+      {
+        "term": "helpful",
+        "german": "hilfsbereit"
+      },
+      {
+        "term": "polite",
+        "german": "höflich",
+        "antonyms": [
+          "rude"
+        ]
+      },
+      {
+        "term": "rude",
+        "german": "unhöflich",
+        "antonyms": [
+          "polite"
+        ]
+      },
+      {
+        "term": "shy",
+        "german": "schüchtern"
+      },
+      {
+        "term": "clever",
+        "german": "klug",
+        "synonyms": [
+          "smart"
+        ],
+        "alternatives": [
+          "schlau"
+        ],
+        "sentenceAlternatives": [
+          [
+            "She is smart."
+          ],
+          [
+            "My friend is usually smart."
+          ]
+        ]
+      },
+      {
+        "term": "honest",
+        "german": "ehrlich"
+      },
+      {
+        "term": "patient",
+        "german": "geduldig"
+      },
+      {
+        "term": "brave",
+        "german": "mutig"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "It looks *.",
+    "de": "Es sieht * aus.",
+    "more": "I think it looks * today.",
+    "other": "Ich finde, es sieht heute * aus.",
+    "words": [
+      {
+        "term": "nice",
+        "german": "nett",
+        "alternatives": [
+          "schön"
+        ]
+      },
+      {
+        "term": "beautiful",
+        "german": "schön",
+        "synonyms": [
+          "pretty"
+        ],
+        "antonyms": [
+          "ugly"
+        ],
+        "sentenceAlternatives": [
+          [
+            "It looks pretty."
+          ],
+          [
+            "I think it looks pretty today."
+          ]
+        ]
+      },
+      {
+        "term": "ugly",
+        "german": "hässlich",
+        "antonyms": [
+          "beautiful"
+        ]
+      },
+      {
+        "term": "strange",
+        "german": "seltsam"
+      },
+      {
+        "term": "different",
+        "german": "anders"
+      },
+      {
+        "term": "new",
+        "german": "neu",
+        "antonyms": [
+          "old"
+        ]
+      },
+      {
+        "term": "old",
+        "german": "alt",
+        "antonyms": [
+          "new"
+        ]
+      },
+      {
+        "term": "good",
+        "german": "gut",
+        "antonyms": [
+          "bad"
+        ]
+      },
+      {
+        "term": "bad",
+        "german": "schlecht",
+        "antonyms": [
+          "good"
+        ]
+      },
+      {
+        "term": "modern",
+        "german": "modern"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "Sam says “*”.",
+    "de": "Sam sagt „*“.",
+    "more": "I sometimes say “*”.",
+    "other": "Ich sage manchmal „*“.",
+    "words": [
+      {
+        "term": "I'm fine",
+        "german": "Mir geht es gut",
+        "example": "I'm fine, thank you.",
+        "translation": "Mir geht es gut, danke."
+      },
+      {
+        "term": "Not bad",
+        "german": "Nicht schlecht",
+        "example": "The food is not bad.",
+        "translation": "Das Essen ist nicht schlecht."
+      },
+      {
+        "term": "I'm not sure",
+        "german": "Ich bin nicht sicher",
+        "example": "I'm not sure about the time.",
+        "translation": "Ich bin mir bei der Uhrzeit nicht sicher."
+      },
+      {
+        "term": "Don't worry",
+        "german": "Mach dir keine Sorgen",
+        "example": "Don't worry about me.",
+        "translation": "Mach dir keine Sorgen um mich."
+      },
+      {
+        "term": "I'm OK",
+        "german": "Ich bin okay",
+        "example": "I'm OK now.",
+        "translation": "Mir geht es jetzt wieder gut."
+      },
+      {
+        "term": "What a pity",
+        "german": "Wie schade",
+        "example": "What a pity we can't go!",
+        "translation": "Wie schade, dass wir nicht gehen können!"
+      },
+      {
+        "term": "It's all right",
+        "german": "Alles in Ordnung",
+        "example": "It's all right to ask for help.",
+        "translation": "Es ist in Ordnung, um Hilfe zu bitten."
+      },
+      {
+        "term": "I'm glad",
+        "german": "Ich freue mich",
+        "example": "I'm glad you're here.",
+        "translation": "Ich freue mich, dass du hier bist."
+      },
+      {
+        "term": "That's great",
+        "german": "Das ist toll",
+        "example": "That's great news!",
+        "translation": "Das sind tolle Neuigkeiten!"
+      },
+      {
+        "term": "I'm afraid so",
+        "german": "Ich fürchte ja",
+        "example": "Yes, I'm afraid so.",
+        "translation": "Ja, ich fürchte schon."
+      }
+    ]
+  }
+]

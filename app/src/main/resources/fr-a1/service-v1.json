@@ -1,0 +1,733 @@
+[
+ {
+  "entry": {
+   "term": "une entrée",
+   "german": "eine Vorspeise"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une entrée.",
+    "source": "Ich hätte gern eine Vorspeise."
+   },
+   {
+    "target": "Vous prenez une entrée ?",
+    "source": "Nehmen Sie eine Vorspeise?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un plat principal",
+   "german": "ein Hauptgericht"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais un plat principal.",
+    "source": "Ich hätte gern ein Hauptgericht."
+   },
+   {
+    "target": "Vous prenez un plat principal ?",
+    "source": "Nehmen Sie ein Hauptgericht?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un menu enfant",
+   "german": "ein Kindermenü"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais un menu enfant.",
+    "source": "Ich hätte gern ein Kindermenü."
+   },
+   {
+    "target": "Vous prenez un menu enfant ?",
+    "source": "Nehmen Sie ein Kindermenü?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un plat végétarien",
+   "german": "ein vegetarisches Gericht"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais un plat végétarien.",
+    "source": "Ich hätte gern ein vegetarisches Gericht."
+   },
+   {
+    "target": "Vous prenez un plat végétarien ?",
+    "source": "Nehmen Sie ein vegetarisches Gericht?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une assiette de frites",
+   "german": "einen Teller Pommes"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une assiette de frites.",
+    "source": "Ich hätte gern einen Teller Pommes."
+   },
+   {
+    "target": "Vous prenez une assiette de frites ?",
+    "source": "Nehmen Sie einen Teller Pommes?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une salade verte",
+   "german": "einen grünen Salat"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une salade verte.",
+    "source": "Ich hätte gern einen grünen Salat."
+   },
+   {
+    "target": "Vous prenez une salade verte ?",
+    "source": "Nehmen Sie einen grünen Salat?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une soupe à l’oignon",
+   "german": "eine Zwiebelsuppe"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une soupe à l’oignon.",
+    "source": "Ich hätte gern eine Zwiebelsuppe."
+   },
+   {
+    "target": "Vous prenez une soupe à l’oignon ?",
+    "source": "Nehmen Sie eine Zwiebelsuppe?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une portion de riz",
+   "german": "eine Portion Reis"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une portion de riz.",
+    "source": "Ich hätte gern eine Portion Reis."
+   },
+   {
+    "target": "Vous prenez une portion de riz ?",
+    "source": "Nehmen Sie eine Portion Reis?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un filet de poisson",
+   "german": "ein Fischfilet"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais un filet de poisson.",
+    "source": "Ich hätte gern ein Fischfilet."
+   },
+   {
+    "target": "Vous prenez un filet de poisson ?",
+    "source": "Nehmen Sie ein Fischfilet?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une tarte aux pommes",
+   "german": "einen Apfelkuchen"
+  },
+  "part": "Bestellung",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je voudrais une tarte aux pommes.",
+    "source": "Ich hätte gern einen Apfelkuchen."
+   },
+   {
+    "target": "Vous prenez une tarte aux pommes ?",
+    "source": "Nehmen Sie einen Apfelkuchen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "sans sel",
+   "german": "ohne Salz"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat sans sel.",
+    "source": "Ich nehme das Gericht ohne Salz."
+   },
+   {
+    "target": "On peut avoir ce plat sans sel ?",
+    "source": "Kann man dieses Gericht ohne Salz bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "sans beurre",
+   "german": "ohne Butter"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat sans beurre.",
+    "source": "Ich nehme das Gericht ohne Butter."
+   },
+   {
+    "target": "On peut avoir ce plat sans beurre ?",
+    "source": "Kann man dieses Gericht ohne Butter bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "sans gluten",
+   "german": "glutenfrei"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat sans gluten.",
+    "source": "Ich nehme das Gericht glutenfrei."
+   },
+   {
+    "target": "On peut avoir ce plat sans gluten ?",
+    "source": "Kann man dieses Gericht glutenfrei bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "sans fromage",
+   "german": "ohne Käse"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat sans fromage.",
+    "source": "Ich nehme das Gericht ohne Käse."
+   },
+   {
+    "target": "On peut avoir ce plat sans fromage ?",
+    "source": "Kann man dieses Gericht ohne Käse bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "sans oignons",
+   "german": "ohne Zwiebeln"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat sans oignons.",
+    "source": "Ich nehme das Gericht ohne Zwiebeln."
+   },
+   {
+    "target": "On peut avoir ce plat sans oignons ?",
+    "source": "Kann man dieses Gericht ohne Zwiebeln bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "avec des légumes",
+   "german": "mit Gemüse"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat avec des légumes.",
+    "source": "Ich nehme das Gericht mit Gemüse."
+   },
+   {
+    "target": "On peut avoir ce plat avec des légumes ?",
+    "source": "Kann man dieses Gericht mit Gemüse bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "avec du pain",
+   "german": "mit Brot"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat avec du pain.",
+    "source": "Ich nehme das Gericht mit Brot."
+   },
+   {
+    "target": "On peut avoir ce plat avec du pain ?",
+    "source": "Kann man dieses Gericht mit Brot bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "avec du riz",
+   "german": "mit Reis"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat avec du riz.",
+    "source": "Ich nehme das Gericht mit Reis."
+   },
+   {
+    "target": "On peut avoir ce plat avec du riz ?",
+    "source": "Kann man dieses Gericht mit Reis bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "avec des pommes de terre",
+   "german": "mit Kartoffeln"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat avec des pommes de terre.",
+    "source": "Ich nehme das Gericht mit Kartoffeln."
+   },
+   {
+    "target": "On peut avoir ce plat avec des pommes de terre ?",
+    "source": "Kann man dieses Gericht mit Kartoffeln bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "avec une salade",
+   "german": "mit einem Salat"
+  },
+  "part": "Sonderwunsch",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je prends le plat avec une salade.",
+    "source": "Ich nehme das Gericht mit einem Salat."
+   },
+   {
+    "target": "On peut avoir ce plat avec une salade ?",
+    "source": "Kann man dieses Gericht mit einem Salat bekommen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un autre verre",
+   "german": "ein weiteres Glas"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut un autre verre.",
+    "source": "Wir brauchen ein weiteres Glas."
+   },
+   {
+    "target": "Vous pouvez apporter un autre verre ?",
+    "source": "Können Sie ein weiteres Glas bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une petite cuillère",
+   "german": "einen kleinen Löffel"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une petite cuillère.",
+    "source": "Wir brauchen einen kleinen Löffel."
+   },
+   {
+    "target": "Vous pouvez apporter une petite cuillère ?",
+    "source": "Können Sie einen kleinen Löffel bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un couteau propre",
+   "german": "ein sauberes Messer"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut un couteau propre.",
+    "source": "Wir brauchen ein sauberes Messer."
+   },
+   {
+    "target": "Vous pouvez apporter un couteau propre ?",
+    "source": "Können Sie ein sauberes Messer bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une fourchette propre",
+   "german": "eine saubere Gabel"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une fourchette propre.",
+    "source": "Wir brauchen eine saubere Gabel."
+   },
+   {
+    "target": "Vous pouvez apporter une fourchette propre ?",
+    "source": "Können Sie eine saubere Gabel bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une serviette en papier",
+   "german": "eine Papierserviette"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une serviette en papier.",
+    "source": "Wir brauchen eine Papierserviette."
+   },
+   {
+    "target": "Vous pouvez apporter une serviette en papier ?",
+    "source": "Können Sie eine Papierserviette bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une carafe d’eau",
+   "german": "eine Karaffe Wasser"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une carafe d’eau.",
+    "source": "Wir brauchen eine Karaffe Wasser."
+   },
+   {
+    "target": "Vous pouvez apporter une carafe d’eau ?",
+    "source": "Können Sie eine Karaffe Wasser bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une assiette vide",
+   "german": "einen leeren Teller"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une assiette vide.",
+    "source": "Wir brauchen einen leeren Teller."
+   },
+   {
+    "target": "Vous pouvez apporter une assiette vide ?",
+    "source": "Können Sie einen leeren Teller bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chaise haute",
+   "german": "einen Hochstuhl"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une chaise haute.",
+    "source": "Wir brauchen einen Hochstuhl."
+   },
+   {
+    "target": "Vous pouvez apporter une chaise haute ?",
+    "source": "Können Sie einen Hochstuhl bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une corbeille de pain",
+   "german": "einen Brotkorb"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut une corbeille de pain.",
+    "source": "Wir brauchen einen Brotkorb."
+   },
+   {
+    "target": "Vous pouvez apporter une corbeille de pain ?",
+    "source": "Können Sie einen Brotkorb bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "la carte des desserts",
+   "german": "die Dessertkarte"
+  },
+  "part": "Tischbedarf",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Il nous faut la carte des desserts.",
+    "source": "Wir brauchen die Dessertkarte."
+   },
+   {
+    "target": "Vous pouvez apporter la carte des desserts ?",
+    "source": "Können Sie die Dessertkarte bringen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "réserver une table",
+   "german": "einen Tisch reservieren"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais réserver une table.",
+    "source": "Ich möchte einen Tisch reservieren."
+   },
+   {
+    "target": "Je peux réserver une table ?",
+    "source": "Kann ich einen Tisch reservieren?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "voir le menu",
+   "german": "die Speisekarte sehen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais voir le menu.",
+    "source": "Ich möchte die Speisekarte sehen."
+   },
+   {
+    "target": "Je peux voir le menu ?",
+    "source": "Kann ich die Speisekarte sehen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "commander maintenant",
+   "german": "jetzt bestellen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais commander maintenant.",
+    "source": "Ich möchte jetzt bestellen."
+   },
+   {
+    "target": "Je peux commander maintenant ?",
+    "source": "Kann ich jetzt bestellen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "attendre mes amis",
+   "german": "auf meine Freunde warten"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais attendre mes amis.",
+    "source": "Ich möchte auf meine Freunde warten."
+   },
+   {
+    "target": "Je peux attendre mes amis ?",
+    "source": "Kann ich auf meine Freunde warten?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "partager ce plat",
+   "german": "dieses Gericht teilen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais partager ce plat.",
+    "source": "Ich möchte dieses Gericht teilen."
+   },
+   {
+    "target": "Je peux partager ce plat ?",
+    "source": "Kann ich dieses Gericht teilen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "goûter le vin",
+   "german": "den Wein probieren"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais goûter le vin.",
+    "source": "Ich möchte den Wein probieren."
+   },
+   {
+    "target": "Je peux goûter le vin ?",
+    "source": "Kann ich den Wein probieren?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "emporter le reste",
+   "german": "den Rest mitnehmen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais emporter le reste.",
+    "source": "Ich möchte den Rest mitnehmen."
+   },
+   {
+    "target": "Je peux emporter le reste ?",
+    "source": "Kann ich den Rest mitnehmen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "demander l’addition",
+   "german": "um die Rechnung bitten"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais demander l’addition.",
+    "source": "Ich möchte um die Rechnung bitten."
+   },
+   {
+    "target": "Je peux demander l’addition ?",
+    "source": "Kann ich um die Rechnung bitten?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "payer séparément",
+   "german": "getrennt bezahlen",
+   "synonyms": [
+    "régler séparément"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je voudrais régler séparément."
+    ],
+    [
+     "Je peux régler séparément ?"
+    ]
+   ]
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais payer séparément.",
+    "source": "Ich möchte getrennt bezahlen."
+   },
+   {
+    "target": "Je peux payer séparément ?",
+    "source": "Kann ich getrennt bezahlen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "laisser un pourboire",
+   "german": "Trinkgeld geben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je voudrais laisser un pourboire.",
+    "source": "Ich möchte Trinkgeld geben."
+   },
+   {
+    "target": "Je peux laisser un pourboire ?",
+    "source": "Kann ich Trinkgeld geben?"
+   }
+  ]
+ }
+]

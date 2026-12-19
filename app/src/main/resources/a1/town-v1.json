@@ -1,0 +1,247 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "Where is the *?",
+    "de": "Wo ist *?",
+    "more": "The * is on your left.",
+    "other": "* ist auf deiner linken Seite.",
+    "words": [
+      {
+        "term": "cinema",
+        "german": "das Kino",
+        "synonyms": [
+          "movie theater"
+        ],
+        "forms": "Plural · cinemas",
+        "sentenceAlternatives": [
+          [
+            "Where is the movie theater?"
+          ],
+          [
+            "The movie theater is on your left."
+          ]
+        ]
+      },
+      {
+        "term": "theatre",
+        "german": "das Theater",
+        "synonyms": [
+          "theater"
+        ],
+        "forms": "Plural · theatres",
+        "sentenceAlternatives": [
+          [
+            "Where is the theater?"
+          ],
+          [
+            "The theater is on your left."
+          ]
+        ]
+      },
+      {
+        "term": "church",
+        "german": "die Kirche",
+        "forms": "Plural · churches"
+      },
+      {
+        "term": "castle",
+        "german": "das Schloss",
+        "forms": "Plural · castles"
+      },
+      {
+        "term": "hospital",
+        "german": "das Krankenhaus",
+        "forms": "Plural · hospitals"
+      },
+      {
+        "term": "town hall",
+        "german": "das Rathaus",
+        "forms": "Plural · town halls"
+      },
+      {
+        "term": "police station",
+        "german": "die Polizeiwache",
+        "forms": "Plural · police stations"
+      },
+      {
+        "term": "sports centre",
+        "german": "das Sportzentrum",
+        "forms": "Plural · sports centres"
+      },
+      {
+        "term": "zoo",
+        "german": "der Zoo",
+        "forms": "Plural · zoos"
+      },
+      {
+        "term": "swimming pool",
+        "german": "das Schwimmbad",
+        "forms": "Plural · swimming pools"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "The hotel is *.",
+    "de": "Das Hotel ist *.",
+    "more": "Is there a café *?",
+    "other": "Gibt es * ein Café?",
+    "words": [
+      {
+        "term": "near here",
+        "german": "hier in der Nähe"
+      },
+      {
+        "term": "on the left",
+        "german": "auf der linken Seite"
+      },
+      {
+        "term": "on the right",
+        "german": "auf der rechten Seite"
+      },
+      {
+        "term": "across the street",
+        "german": "auf der anderen Straßenseite"
+      },
+      {
+        "term": "in the town centre",
+        "german": "im Stadtzentrum"
+      },
+      {
+        "term": "next to the river",
+        "german": "neben dem Fluss"
+      },
+      {
+        "term": "behind the church",
+        "german": "hinter der Kirche"
+      },
+      {
+        "term": "in the square",
+        "german": "auf dem Platz"
+      },
+      {
+        "term": "between the shops",
+        "german": "zwischen den Läden"
+      },
+      {
+        "term": "at the end of the road",
+        "german": "am Ende der Straße"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "We must *.",
+    "de": "Wir müssen *.",
+    "more": "Do we have to * now?",
+    "other": "Müssen wir jetzt *?",
+    "words": [
+      {
+        "term": "turn left",
+        "german": "links abbiegen",
+        "antonyms": [
+          "turn right"
+        ]
+      },
+      {
+        "term": "turn right",
+        "german": "rechts abbiegen",
+        "antonyms": [
+          "turn left"
+        ]
+      },
+      {
+        "term": "go straight on",
+        "german": "geradeaus gehen"
+      },
+      {
+        "term": "cross the road",
+        "german": "die Straße überqueren"
+      },
+      {
+        "term": "go back",
+        "german": "zurückgehen"
+      },
+      {
+        "term": "follow the signs",
+        "german": "den Schildern folgen"
+      },
+      {
+        "term": "walk across the bridge",
+        "german": "über die Brücke gehen"
+      },
+      {
+        "term": "go up the stairs",
+        "german": "die Treppe hinaufgehen"
+      },
+      {
+        "term": "turn around",
+        "german": "umkehren",
+        "alternatives": [
+          "sich umdrehen"
+        ]
+      },
+      {
+        "term": "ask for directions",
+        "german": "nach dem Weg fragen"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I can see the *.",
+    "de": "Ich kann * sehen.",
+    "more": "Can you find the * on the map?",
+    "other": "Findest du * auf der Karte?",
+    "words": [
+      {
+        "term": "roundabout",
+        "german": "der Kreisverkehr",
+        "translation": "Ich kann den Kreisverkehr sehen.",
+        "other": "Findest du den Kreisverkehr auf der Karte?"
+      },
+      {
+        "term": "traffic lights",
+        "german": "die Ampel"
+      },
+      {
+        "term": "street",
+        "german": "die Straße"
+      },
+      {
+        "term": "path",
+        "german": "der Weg",
+        "translation": "Ich kann den Weg sehen.",
+        "other": "Findest du den Weg auf der Karte?"
+      },
+      {
+        "term": "building",
+        "german": "das Gebäude"
+      },
+      {
+        "term": "car park entrance",
+        "german": "die Parkplatzeinfahrt"
+      },
+      {
+        "term": "tower",
+        "german": "der Turm",
+        "translation": "Ich kann den Turm sehen.",
+        "other": "Findest du den Turm auf der Karte?"
+      },
+      {
+        "term": "tunnel",
+        "german": "der Tunnel",
+        "translation": "Ich kann den Tunnel sehen.",
+        "other": "Findest du den Tunnel auf der Karte?"
+      },
+      {
+        "term": "bus route",
+        "german": "die Buslinie"
+      },
+      {
+        "term": "railway line",
+        "german": "die Bahnstrecke"
+      }
+    ]
+  }
+]

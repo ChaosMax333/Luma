@@ -1,0 +1,243 @@
+[
+  {
+    "pos": "Präposition",
+    "en": "The ball is * the box.",
+    "de": "Der Ball liegt * der Kiste.",
+    "more": "Is the toy * the box?",
+    "other": "Liegt das Spielzeug * der Kiste?",
+    "words": [
+      {
+        "term": "in",
+        "german": "in"
+      },
+      {
+        "term": "on",
+        "german": "auf"
+      },
+      {
+        "term": "under",
+        "german": "unter",
+        "synonyms": [
+          "underneath"
+        ],
+        "sentenceAlternatives": [
+          [
+            "The ball is underneath the box."
+          ],
+          [
+            "Is the toy underneath the box?"
+          ]
+        ]
+      },
+      {
+        "term": "behind",
+        "german": "hinter",
+        "antonyms": [
+          "in front of"
+        ]
+      },
+      {
+        "term": "in front of",
+        "german": "vor",
+        "antonyms": [
+          "behind"
+        ]
+      },
+      {
+        "term": "beside",
+        "german": "neben",
+        "synonyms": [
+          "next to"
+        ],
+        "sentenceAlternatives": [
+          [
+            "The ball is next to the box."
+          ],
+          [
+            "Is the toy next to the box?"
+          ]
+        ]
+      },
+      {
+        "term": "above",
+        "german": "über",
+        "antonyms": [
+          "below"
+        ]
+      },
+      {
+        "term": "near",
+        "german": "nahe"
+      },
+      {
+        "term": "below",
+        "german": "unterhalb",
+        "antonyms": [
+          "above"
+        ]
+      },
+      {
+        "term": "inside of",
+        "german": "innerhalb"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "My keys are *.",
+    "de": "Meine Schlüssel sind *.",
+    "more": "I usually leave my phone *.",
+    "other": "Ich lasse mein Handy normalerweise * liegen.",
+    "words": [
+      {
+        "term": "on the table",
+        "german": "auf dem Tisch"
+      },
+      {
+        "term": "under the bed",
+        "german": "unter dem Bett"
+      },
+      {
+        "term": "in my pocket",
+        "german": "in meiner Tasche"
+      },
+      {
+        "term": "in the car",
+        "german": "im Auto"
+      },
+      {
+        "term": "on the floor",
+        "german": "auf dem Boden"
+      },
+      {
+        "term": "by the door",
+        "german": "an der Tür"
+      },
+      {
+        "term": "under the chair",
+        "german": "unter dem Stuhl"
+      },
+      {
+        "term": "on the shelf",
+        "german": "im Regal"
+      },
+      {
+        "term": "in the drawer",
+        "german": "in der Schublade"
+      },
+      {
+        "term": "on the sofa",
+        "german": "auf dem Sofa"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "I live *.",
+    "de": "Ich wohne *.",
+    "more": "Do your parents live * too?",
+    "other": "Wohnen deine Eltern auch *?",
+    "words": [
+      {
+        "term": "here",
+        "german": "hier"
+      },
+      {
+        "term": "there",
+        "german": "dort"
+      },
+      {
+        "term": "nearby",
+        "german": "in der Nähe",
+        "synonyms": [
+          "close by"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I live close by."
+          ],
+          [
+            "Do your parents live close by too?"
+          ]
+        ]
+      },
+      {
+        "term": "far away",
+        "german": "weit weg"
+      },
+      {
+        "term": "next door",
+        "german": "nebenan"
+      },
+      {
+        "term": "abroad",
+        "german": "im Ausland"
+      },
+      {
+        "term": "in the country",
+        "german": "auf dem Land"
+      },
+      {
+        "term": "in town",
+        "german": "in der Stadt"
+      },
+      {
+        "term": "on the first floor",
+        "german": "im ersten Stock"
+      },
+      {
+        "term": "at the top of the hill",
+        "german": "oben auf dem Hügel"
+      }
+    ]
+  },
+  {
+    "pos": "Präpositionalgruppe",
+    "en": "We walk *.",
+    "de": "Wir gehen *.",
+    "more": "Do you often walk * after lunch?",
+    "other": "Gehst du nach dem Mittagessen oft *?",
+    "words": [
+      {
+        "term": "through the park",
+        "german": "durch den Park"
+      },
+      {
+        "term": "along the river",
+        "german": "am Fluss entlang"
+      },
+      {
+        "term": "past the school",
+        "german": "an der Schule vorbei"
+      },
+      {
+        "term": "around the lake",
+        "german": "um den See herum"
+      },
+      {
+        "term": "over the bridge",
+        "german": "über die Brücke"
+      },
+      {
+        "term": "to the shops",
+        "german": "zu den Geschäften"
+      },
+      {
+        "term": "down the hill",
+        "german": "den Hügel hinunter"
+      },
+      {
+        "term": "up the road",
+        "german": "die Straße hinauf"
+      },
+      {
+        "term": "towards the station",
+        "german": "in Richtung Bahnhof"
+      },
+      {
+        "term": "across the field",
+        "german": "über das Feld"
+      }
+    ]
+  }
+]

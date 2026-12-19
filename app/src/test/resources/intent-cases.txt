@@ -1,0 +1,332 @@
+lunch|0|natural|I would like the soup.
+lunch|0|natural|I'd like some soup.
+lunch|0|natural|I want soup.
+lunch|0|natural|Can I have the soup?
+lunch|0|natural|Could I get some soup?
+lunch|0|natural|Soup, please.
+lunch|0|natural|I'll have the soup.
+lunch|0|natural|The soup sounds good.
+lunch|0|natural|How about the soup?
+lunch|0|natural|Just soup
+lunch|0|natural|The soup for me please
+lunch|0|natural|Please bring me the soup.
+lunch|0|natural|I'll take a bowl of soup.
+lunch|0|natural|I'm in the mood for soup.
+lunch|0|natural|For lunch I would like soup
+lunch|0|natural|I want to order the soup
+lunch|0|natural|What about some soup?
+lunch|0|natural|I think I'll have soup.
+lunch|0|natural|I'd prefer a bowl of soup
+lunch|0|natural|I will go with soup
+lunch|0|natural|I would love to have some soup
+lunch|0|natural|I'll stick with the soup
+lunch|0|natural|Might I have soup?
+lunch|0|natural|Let me try the soup.
+lunch|0|natural|Soup would be great!
+lunch|0|natural|I am craving some soup
+lunch|0|natural|Can we have two bowls of soup?
+lunch|0|natural|I'd love a hot soup.
+lunch|0|natural|We would like soup for lunch
+lunch|0|natural|Soup looks delicious.
+lunch|0|natural|The soup is fine.
+lunch|0|natural|Hi there, can I get the soup please?
+lunch|0|natural|Good afternoon, I'd like a bowl of soup
+lunch|0|natural|I'll start with soup
+lunch|0|natural|The soup will do
+lunch|0|natural|I will eat the soup
+lunch|0|natural|I will order soup
+lunch|0|natural|May I try the soup please?
+lunch|0|natural|I would prefer soup
+lunch|0|natural|Soup would be lovely
+lunch|0|natural|I choose soup
+lunch|0|natural|I am going to have soup
+lunch|0|natural|I would like to try the soup
+lunch|0|natural|Get me a bowl of soup
+lunch|0|natural|I think I want soup
+lunch|0|natural|Please serve me some soup
+lunch|0|natural|I would go for the soup
+lunch|0|natural|Tomato soup please
+lunch|0|natural|One large bowl of soup
+lunch|0|natural|Two soups please
+lunch|0|natural|Could you give me some soup
+lunch|0|natural|Would it be possible to get soup?
+lunch|0|natural|Soup without bread
+lunch|0|natural|I would like soup with bread
+lunch|0|natural|I will go for the mushroom soup
+lunch|0|natural|Chicken soup for me
+lunch|0|natural|Some vegetable soup
+lunch|0|natural|One portion of soup, thanks
+lunch|0|natural|The soup would be perfect
+lunch|0|natural|I'll take three bowls of soup to go
+lunch|0|natural|Not a sandwich but soup
+lunch|0|natural|I don't want the sandwich but I'd like the soup
+lunch|0|natural|Yes, I'd like soup.
+lunch|0|natural|The soup sounds good to me.
+lunch|0|variants|Give me some broth
+lunch|0|variants|I'll order the soup of the day
+lunch|0|variants|Chowder please
+lunch|0|variants|The soup du jour sounds great
+lunch|0|variants|Gimme a bowl of soup
+lunch|0|variants|Lemme have soup
+lunch|0|variants|I wanna get soup
+lunch|0|variants|I'm gonna have the soup
+lunch|0|variants|Soup pls
+lunch|0|variants|Hey, soup for me
+lunch|0|variants|I fancy soup
+lunch|0|variants|I'll grab the soup
+lunch|0|variants|Soup sounds lovely
+lunch|0|variants|Hook me up with soup
+lunch|0|variants|Um, I will have soup
+lunch|0|variants|A bowl of soup thx
+lunch|0|variants|I'll do soup
+lunch|0|variants|I pick the soup
+lunch|0|variants|I would love soup today
+lunch|0|variants|Make it soup
+lunch|0|variants|For lunch, soup
+lunch|0|variants|I am after soup
+lunch|0|variants|I'd go with soup
+lunch|0|variants|A couple of soups
+lunch|0|variants|I would like the soup instead
+lunch|0|grammar|I wants soup
+lunch|0|grammar|I would likes soup
+lunch|0|grammar|I am want the soup
+lunch|0|grammar|I would liking soup
+lunch|0|grammar|Can I has the soup
+lunch|0|grammar|Me want soup
+lunch|0|grammar|I wanting soup
+lunch|0|grammar|I will has soup
+lunch|0|grammar|I would to have soup
+lunch|0|grammar|I would has the soup
+lunch|0|grammar|I would soup
+lunch|0|grammar|Could I has soup
+lunch|0|grammar|I will having soup
+lunch|0|grammar|Can I gets soup
+lunch|0|grammar|I take soup
+lunch|0|speech|I would have to soup.
+lunch|0|speech|I wood like the soup
+lunch|0|speech|Eye would like some soup
+lunch|0|speech|Aisle have the soup
+lunch|0|speech|All have soup
+lunch|0|speech|I will half the soup
+lunch|0|speech|Can I half some soup
+lunch|0|speech|Could eye get the soup
+lunch|0|speech|I would like to soup
+lunch|0|speech|A bowel of soup please
+lunch|0|speech|A bow of soup
+lunch|0|speech|I would like the suit
+lunch|0|speech|I'd like some super
+lunch|0|speech|I wood love soup
+lunch|0|spelling|Suop please
+lunch|0|spelling|I want sopu
+lunch|0|spelling|A bowl of soop
+lunch|0|spelling|I'll have soupp
+lunch|0|spelling|I wuld like soup
+lunch|0|spelling|I would lik soup
+lunch|0|spelling|I would like the soup plese
+lunch|1|variants|Sandwich, please
+lunch|1|variants|A chicken sandwich
+lunch|1|variants|I'll get the sandwich
+lunch|1|variants|Gimme a sandwich
+lunch|1|variants|I want a sub
+lunch|1|variants|I would like a sarnie
+lunch|1|variants|A sammie please
+lunch|1|variants|The sandwich sounds perfect
+lunch|1|variants|No soup but a sandwich
+lunch|1|variants|I will have two sandwiches
+lunch|1|variants|I'll take the sandwich instead
+lunch|1|variants|Can you get me a sandwich?
+lunch|1|variants|Can I try the sandwich?
+lunch|1|variants|One cheese sandwich please
+lunch|1|variants|A sandwich with cheese
+lunch|1|variants|I'd love to try the sandwich
+lunch|1|variants|The sandwich looks good
+lunch|1|variants|May I order a sandwich?
+lunch|1|variants|I am having the sandwich
+lunch|1|variants|Make it a sandwich
+lunch|1|variants|One sandwhich
+lunch|1|variants|I want a sand wich
+lunch|1|variants|I want a large sandwich
+lunch|1|variants|We will take sandwiches
+lunch|1|variants|I pick a sandwich
+lunch|1|variants|Could we have two sandwiches
+lunch|1|variants|I'd rather have the sandwich
+cafe|0|variants|A cup of joe
+cafe|0|variants|I need a coffee
+cafe|0|variants|Espresso please
+cafe|0|variants|Get me a coffee
+cafe|0|variants|A latte for me
+cafe|0|variants|A flat white
+cafe|0|variants|I'll have an americano
+cafe|0|variants|Cappuccino to go
+cafe|0|variants|I want two coffees
+cafe|0|variants|Coffee with milk
+cafe|0|variants|Black coffee please
+cafe|0|variants|A coffee without sugar
+cafe|0|variants|I would like decaf coffee
+cafe|0|variants|A mug of coffee
+cafe|0|variants|I could use a coffee
+cafe|0|variants|I would like a coffee for here
+cafe|0|variants|Could I get a coffee?
+cafe|0|variants|I'd prefer a coffee
+cafe|0|variants|I wants a coffee
+cafe|0|variants|I would likes some coffee
+cafe|0|variants|Coffee would be nice
+cafe|0|variants|Make it coffee
+cafe|0|variants|I'll have my coffee black
+cafe|0|variants|Coffee sounds great
+cafe|0|variants|Can you bring me a coffee
+cafe|0|variants|Cofefe
+cafe|0|variants|A coffe please
+cafe|0|variants|A cofee
+cafe|0|variants|I would have to coffee
+cafe|0|variants|I'll try coffee
+cafe|0|variants|A large coffee
+cafe|0|variants|I would like a cup of coffee
+cafe|0|variants|Just coffee please
+cafe|0|variants|I want some java
+cafe|1|variants|Tea would be lovely.
+cafe|1|variants|A cuppa please
+cafe|1|variants|A brew
+cafe|1|variants|I prefer tea
+cafe|1|variants|I'd love a cup of tea
+cafe|1|variants|An iced tea
+cafe|1|variants|Can I have a pot of tea
+cafe|1|variants|I want green tea
+cafe|1|variants|Tea with milk
+cafe|1|variants|Two teas to go
+cafe|1|variants|I need tea
+cafe|1|variants|Tea sounds good
+cafe|1|variants|I'll go with tea
+cafe|1|variants|I want a cup of t
+cafe|1|variants|I would like tae
+cafe|1|variants|How about tea
+cafe|1|variants|I am in the mood for tea
+cafe|1|variants|Gimme tea
+cafe|1|variants|The tea looks good
+cafe|1|variants|Let's have tea
+cafe|1|variants|A black tea please
+cafe|1|variants|I would have to tea
+cafe|1|variants|Maybe tea
+cafe|1|variants|I think I'll take tea
+lunch|-|negation|I don't want soup
+lunch|-|negation|I do not want the soup
+lunch|-|negation|I wouldn't like soup
+lunch|-|negation|No soup please
+lunch|-|negation|I never eat soup
+lunch|-|negation|Anything but soup
+lunch|-|negation|Not soup
+lunch|-|negation|I hate soup
+lunch|-|negation|I dislike the soup
+lunch|-|negation|I don't like soup
+lunch|-|negation|I can't eat soup
+lunch|-|negation|Don't bring me soup
+lunch|-|negation|Please do not give me soup
+lunch|-|negation|I won't have soup
+lunch|-|negation|I am allergic to soup
+lunch|-|negation|I would not like the soup
+lunch|-|negation|I would like no soup
+lunch|-|negation|I want anything except soup
+lunch|-|negation|Not the soup please
+lunch|-|negation|I don't want soup or a sandwich
+lunch|-|negation|I don't want a sandwich
+lunch|-|negation|Don't give me the sandwich
+lunch|-|negation|I don't want either
+lunch|-|negation|Neither soup nor sandwich
+lunch|-|negation|Without soup
+lunch|-|negation|I'm not having soup
+lunch|-|negation|I am avoiding soup
+lunch|-|negation|Soup is not for me
+lunch|-|negation|No thanks
+lunch|-|negation|Nothing today
+lunch|-|negation|I don't want the soup but I don't want the sandwich either
+lunch|-|negation|I want zero soups
+lunch|-|ambiguous|Soup or sandwich?
+lunch|-|ambiguous|I want soup and a sandwich
+lunch|-|ambiguous|Can I have both?
+lunch|-|ambiguous|Either is fine
+lunch|-|ambiguous|I can't decide
+lunch|-|ambiguous|The soup or the sandwich sounds good
+lunch|-|ambiguous|Soup maybe sandwich
+lunch|-|ambiguous|I want a sandwich or soup
+lunch|-|ambiguous|Is the soup good?
+lunch|-|ambiguous|Yes please
+lunch|-|ambiguous|Whatever
+lunch|-|ambiguous|Maybe
+lunch|-|ambiguous|Soup and sandwich please
+lunch|-|ambiguous|A bowl of soup or two
+lunch|-|ambiguous|I'm thinking about soup
+lunch|-|ambiguous|What is in the soup?
+lunch|-|ambiguous|Soup and coffee
+lunch|-|ambiguous|They both sound good
+lunch|-|ambiguous|Is it soup?
+lunch|-|ambiguous|Anything
+lunch|-|ambiguous|That one
+lunch|-|ambiguous|I want soup or something else
+lunch|-|unrelated|My mother made soup
+lunch|-|unrelated|Yesterday I spilled soup
+lunch|-|unrelated|I had soup yesterday
+lunch|-|unrelated|The soup was cold
+lunch|-|unrelated|I bought a can of soup
+lunch|-|unrelated|The soup is sold out
+lunch|-|unrelated|Soup is a noun
+lunch|-|unrelated|How much is the soup?
+lunch|-|unrelated|Where is the station?
+lunch|-|unrelated|Coffee please
+lunch|-|unrelated|Pizza please
+lunch|-|unrelated|I want to book a taxi
+lunch|-|unrelated|A cup of tea
+lunch|-|unrelated|I want soap
+lunch|-|unrelated|I would like a spaceship
+lunch|-|unrelated|This is my lunch
+lunch|-|unrelated|You like soup
+lunch|-|unrelated|My friend wants soup
+lunch|-|unrelated|Can you cook soup?
+lunch|-|unrelated|I am a chef
+lunch|-|unrelated|Please help me
+lunch|-|unrelated|Hello
+lunch|-|unrelated|Goodbye
+lunch|-|unrelated|Can I have the bill?
+lunch|-|unrelated|I want to return this
+lunch|-|unrelated|I saw soup on TV
+lunch|-|unrelated|A souvenir please
+lunch|-|unrelated|I would like to have a conversation
+lunch|-|unrelated|It is cold outside
+lunch|-|unrelated|How do you make a sandwich?
+lunch|-|unrelated|Do you have tomato soup?
+lunch|-|unrelated|A soupy mess
+lunch|-|unrelated|I took the soup
+lunch|-|unrelated|I ate soup for lunch
+lunch|-|unrelated|Are you selling soup?
+lunch|-|unrelated|I have to work
+lunch|-|unrelated|I paid for the soup
+lunch|-|unrelated|Give me some soup recipes
+lunch|-|unrelated|A bowl of soup fell
+lunch|-|unrelated|The soup costs five pounds
+cafe|-|negation|I don't want coffee
+cafe|-|negation|No tea
+cafe|-|negation|I never drink coffee
+cafe|-|negation|Not a latte
+cafe|-|negation|No coffee
+cafe|-|negation|I hate tea
+cafe|-|negation|I do not want either drink
+cafe|-|negation|No more coffee
+cafe|-|negation|I would not like tea
+cafe|-|negation|Not the coffee
+cafe|-|negation|Don't get me a coffee
+cafe|-|negation|I'm allergic to coffee
+cafe|-|ambiguous|Coffee or tea
+cafe|-|ambiguous|Tea and coffee
+cafe|-|ambiguous|Both tea and coffee
+cafe|-|ambiguous|I want coffee or tea
+cafe|-|ambiguous|Tea or coffee please
+cafe|-|ambiguous|Is the coffee good?
+cafe|-|ambiguous|Maybe coffee or maybe tea
+cafe|-|ambiguous|I have tea at home
+cafe|-|ambiguous|Yesterday I had coffee
+cafe|-|ambiguous|A teapot
+cafe|-|ambiguous|Tea time
+cafe|-|ambiguous|I sell coffee
+cafe|-|ambiguous|I am making coffee
+cafe|-|ambiguous|I want soup
+cafe|-|ambiguous|My coffee is cold
+cafe|-|ambiguous|Coffee is expensive

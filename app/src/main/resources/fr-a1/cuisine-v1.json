@@ -1,0 +1,902 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "couteau",
+   "gender": "m",
+   "article": "le",
+   "plural": "couteaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les couteaux",
+   "term": "le couteau",
+   "german": "das Messer"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Messer?",
+    "target": "Où est le couteau ?"
+   },
+   {
+    "source": "Ich suche das Messer.",
+    "target": "Je cherche le couteau."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "fourchette",
+   "gender": "f",
+   "article": "la",
+   "plural": "fourchettes",
+   "mass": false,
+   "forms": "feminin · Plural · les fourchettes",
+   "term": "la fourchette",
+   "german": "die Gabel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Gabel?",
+    "target": "Où est la fourchette ?"
+   },
+   {
+    "source": "Ich suche die Gabel.",
+    "target": "Je cherche la fourchette."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cuillère",
+   "gender": "f",
+   "article": "la",
+   "plural": "cuillères",
+   "mass": false,
+   "forms": "feminin · Plural · les cuillères",
+   "term": "la cuillère",
+   "german": "der Löffel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Löffel?",
+    "target": "Où est la cuillère ?"
+   },
+   {
+    "source": "Ich suche den Löffel.",
+    "target": "Je cherche la cuillère."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "assiette",
+   "gender": "f",
+   "article": "l’",
+   "plural": "assiettes",
+   "mass": false,
+   "forms": "feminin · Plural · les assiettes",
+   "term": "l’assiette",
+   "german": "der Teller"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Teller?",
+    "target": "Où est l’assiette ?"
+   },
+   {
+    "source": "Ich suche den Teller.",
+    "target": "Je cherche l’assiette."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "verre",
+   "gender": "m",
+   "article": "le",
+   "plural": "verres",
+   "mass": false,
+   "forms": "maskulin · Plural · les verres",
+   "term": "le verre",
+   "german": "das Glas"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Glas?",
+    "target": "Où est le verre ?"
+   },
+   {
+    "source": "Ich suche das Glas.",
+    "target": "Je cherche le verre."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "tasse",
+   "gender": "f",
+   "article": "la",
+   "plural": "tasses",
+   "mass": false,
+   "forms": "feminin · Plural · les tasses",
+   "term": "la tasse",
+   "german": "die Tasse"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Tasse?",
+    "target": "Où est la tasse ?"
+   },
+   {
+    "source": "Ich suche die Tasse.",
+    "target": "Je cherche la tasse."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "poêle",
+   "gender": "f",
+   "article": "la",
+   "plural": "poêles",
+   "mass": false,
+   "forms": "feminin · Plural · les poêles",
+   "term": "la poêle",
+   "german": "die Pfanne"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Pfanne?",
+    "target": "Où est la poêle ?"
+   },
+   {
+    "source": "Ich suche die Pfanne.",
+    "target": "Je cherche la poêle."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "casserole",
+   "gender": "f",
+   "article": "la",
+   "plural": "casseroles",
+   "mass": false,
+   "forms": "feminin · Plural · les casseroles",
+   "term": "la casserole",
+   "german": "der Kochtopf"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Kochtopf?",
+    "target": "Où est la casserole ?"
+   },
+   {
+    "source": "Ich suche den Kochtopf.",
+    "target": "Je cherche la casserole."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bol",
+   "gender": "m",
+   "article": "le",
+   "plural": "bols",
+   "mass": false,
+   "forms": "maskulin · Plural · les bols",
+   "term": "le bol",
+   "german": "die Schüssel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Schüssel?",
+    "target": "Où est le bol ?"
+   },
+   {
+    "source": "Ich suche die Schüssel.",
+    "target": "Je cherche le bol."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "serviette",
+   "gender": "f",
+   "article": "la",
+   "plural": "serviettes",
+   "mass": false,
+   "forms": "feminin · Plural · les serviettes",
+   "term": "la serviette",
+   "german": "die Serviette"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Serviette?",
+    "target": "Où est la serviette ?"
+   },
+   {
+    "source": "Ich suche die Serviette.",
+    "target": "Je cherche la serviette."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "sel",
+   "gender": "m",
+   "article": "le",
+   "plural": "sels",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le sel",
+   "german": "das Salz"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe das Salz dazu.",
+    "target": "J’ajoute le sel."
+   },
+   {
+    "source": "Kannst du mir das Salz reichen?",
+    "target": "Tu peux me passer le sel ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "poivre",
+   "gender": "m",
+   "article": "le",
+   "plural": "poivres",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le poivre",
+   "german": "der Pfeffer"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe den Pfeffer dazu.",
+    "target": "J’ajoute le poivre."
+   },
+   {
+    "source": "Kannst du mir den Pfeffer reichen?",
+    "target": "Tu peux me passer le poivre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "sucre",
+   "gender": "m",
+   "article": "le",
+   "plural": "sucres",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le sucre",
+   "german": "der Zucker"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe den Zucker dazu.",
+    "target": "J’ajoute le sucre."
+   },
+   {
+    "source": "Kannst du mir den Zucker reichen?",
+    "target": "Tu peux me passer le sucre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "farine",
+   "gender": "f",
+   "article": "la",
+   "plural": "farines",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la farine",
+   "german": "das Mehl"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe das Mehl dazu.",
+    "target": "J’ajoute la farine."
+   },
+   {
+    "source": "Kannst du mir das Mehl reichen?",
+    "target": "Tu peux me passer la farine ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "huile",
+   "gender": "f",
+   "article": "l’",
+   "plural": "huiles",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "l’huile",
+   "german": "das Öl"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe das Öl dazu.",
+    "target": "J’ajoute l’huile."
+   },
+   {
+    "source": "Kannst du mir das Öl reichen?",
+    "target": "Tu peux me passer l’huile ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "vinaigre",
+   "gender": "m",
+   "article": "le",
+   "plural": "vinaigres",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le vinaigre",
+   "german": "der Essig"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe den Essig dazu.",
+    "target": "J’ajoute le vinaigre."
+   },
+   {
+    "source": "Kannst du mir den Essig reichen?",
+    "target": "Tu peux me passer le vinaigre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "crème",
+   "gender": "f",
+   "article": "la",
+   "plural": "crèmes",
+   "mass": false,
+   "forms": "feminin · Plural · les crèmes",
+   "term": "la crème",
+   "german": "die Sahne"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe die Sahne dazu.",
+    "target": "J’ajoute la crème."
+   },
+   {
+    "source": "Kannst du mir die Sahne reichen?",
+    "target": "Tu peux me passer la crème ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "levure",
+   "gender": "f",
+   "article": "la",
+   "plural": "levures",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la levure",
+   "german": "die Hefe"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe die Hefe dazu.",
+    "target": "J’ajoute la levure."
+   },
+   {
+    "source": "Kannst du mir die Hefe reichen?",
+    "target": "Tu peux me passer la levure ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ail",
+   "gender": "m",
+   "article": "l’",
+   "plural": "ails",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "l’ail",
+   "german": "der Knoblauch"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe den Knoblauch dazu.",
+    "target": "J’ajoute l’ail."
+   },
+   {
+    "source": "Kannst du mir den Knoblauch reichen?",
+    "target": "Tu peux me passer l’ail ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "œuf",
+   "gender": "m",
+   "article": "l’",
+   "plural": "œufs",
+   "mass": false,
+   "forms": "maskulin · Plural · les œufs",
+   "term": "l’œuf",
+   "german": "das Ei"
+  },
+  "examples": [
+   {
+    "source": "Ich gebe das Ei dazu.",
+    "target": "J’ajoute l’œuf."
+   },
+   {
+    "source": "Kannst du mir das Ei reichen?",
+    "target": "Tu peux me passer l’œuf ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "couper le pain",
+   "german": "das Brot schneiden"
+  },
+  "examples": [
+   {
+    "source": "Man muss das Brot schneiden.",
+    "target": "Il faut couper le pain."
+   },
+   {
+    "source": "Kannst du das Brot schneiden?",
+    "target": "Tu peux couper le pain ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "faire cuire le riz",
+   "german": "den Reis kochen"
+  },
+  "examples": [
+   {
+    "source": "Man muss den Reis kochen.",
+    "target": "Il faut faire cuire le riz."
+   },
+   {
+    "source": "Kannst du den Reis kochen?",
+    "target": "Tu peux faire cuire le riz ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "mettre la table",
+   "german": "den Tisch decken"
+  },
+  "examples": [
+   {
+    "source": "Man muss den Tisch decken.",
+    "target": "Il faut mettre la table."
+   },
+   {
+    "source": "Kannst du den Tisch decken?",
+    "target": "Tu peux mettre la table ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "faire la vaisselle",
+   "german": "abwaschen"
+  },
+  "examples": [
+   {
+    "source": "Man muss abwaschen.",
+    "target": "Il faut faire la vaisselle."
+   },
+   {
+    "source": "Kannst du abwaschen?",
+    "target": "Tu peux faire la vaisselle ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "faire bouillir l’eau",
+   "german": "das Wasser aufkochen"
+  },
+  "examples": [
+   {
+    "source": "Man muss das Wasser aufkochen.",
+    "target": "Il faut faire bouillir l’eau."
+   },
+   {
+    "source": "Kannst du das Wasser aufkochen?",
+    "target": "Tu peux faire bouillir l’eau ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "allumer le four",
+   "german": "den Ofen einschalten"
+  },
+  "examples": [
+   {
+    "source": "Man muss den Ofen einschalten.",
+    "target": "Il faut allumer le four."
+   },
+   {
+    "source": "Kannst du den Ofen einschalten?",
+    "target": "Tu peux allumer le four ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "préparer le dîner",
+   "german": "das Abendessen zubereiten"
+  },
+  "examples": [
+   {
+    "source": "Man muss das Abendessen zubereiten.",
+    "target": "Il faut préparer le dîner."
+   },
+   {
+    "source": "Kannst du das Abendessen zubereiten?",
+    "target": "Tu peux préparer le dîner ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "mélanger la pâte",
+   "german": "den Teig mischen"
+  },
+  "examples": [
+   {
+    "source": "Man muss den Teig mischen.",
+    "target": "Il faut mélanger la pâte."
+   },
+   {
+    "source": "Kannst du den Teig mischen?",
+    "target": "Tu peux mélanger la pâte ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "laver les légumes",
+   "german": "das Gemüse waschen"
+  },
+  "examples": [
+   {
+    "source": "Man muss das Gemüse waschen.",
+    "target": "Il faut laver les légumes."
+   },
+   {
+    "source": "Kannst du das Gemüse waschen?",
+    "target": "Tu peux laver les légumes ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 3,
+  "entry": {
+   "term": "goûter la sauce",
+   "german": "die Soße probieren"
+  },
+  "examples": [
+   {
+    "source": "Man muss die Soße probieren.",
+    "target": "Il faut goûter la sauce."
+   },
+   {
+    "source": "Kannst du die Soße probieren?",
+    "target": "Tu peux goûter la sauce ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "baguette",
+   "gender": "f",
+   "article": "la",
+   "plural": "baguettes",
+   "mass": false,
+   "forms": "feminin · Plural · les baguettes",
+   "term": "la baguette",
+   "german": "das Baguette"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle das Baguette.",
+    "target": "Je choisis la baguette."
+   },
+   {
+    "source": "Das Baguette ist noch erhältlich.",
+    "target": "La baguette est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "croissant",
+   "gender": "m",
+   "article": "le",
+   "plural": "croissants",
+   "mass": false,
+   "forms": "maskulin · Plural · les croissants",
+   "term": "le croissant",
+   "german": "das Croissant"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle das Croissant.",
+    "target": "Je choisis le croissant."
+   },
+   {
+    "source": "Das Croissant ist noch erhältlich.",
+    "target": "Le croissant est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "tarte",
+   "gender": "f",
+   "article": "la",
+   "plural": "tartes",
+   "mass": false,
+   "forms": "feminin · Plural · les tartes",
+   "term": "la tarte",
+   "german": "die Torte"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle die Torte.",
+    "target": "Je choisis la tarte."
+   },
+   {
+    "source": "Die Torte ist noch erhältlich.",
+    "target": "La tarte est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "pain au chocolat",
+   "gender": "m",
+   "article": "le",
+   "plural": "pains au chocolat",
+   "mass": false,
+   "forms": "maskulin · Plural · les pains au chocolat",
+   "term": "le pain au chocolat",
+   "german": "das Schokobrötchen"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle das Schokobrötchen.",
+    "target": "Je choisis le pain au chocolat."
+   },
+   {
+    "source": "Das Schokobrötchen ist noch erhältlich.",
+    "target": "Le pain au chocolat est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "brioche",
+   "gender": "f",
+   "article": "la",
+   "plural": "brioches",
+   "mass": false,
+   "forms": "feminin · Plural · les brioches",
+   "term": "la brioche",
+   "german": "die Brioche"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle die Brioche.",
+    "target": "Je choisis la brioche."
+   },
+   {
+    "source": "Die Brioche ist noch erhältlich.",
+    "target": "La brioche est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "biscuit",
+   "gender": "m",
+   "article": "le",
+   "plural": "biscuits",
+   "mass": false,
+   "forms": "maskulin · Plural · les biscuits",
+   "term": "le biscuit",
+   "german": "der Keks"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle den Keks.",
+    "target": "Je choisis le biscuit."
+   },
+   {
+    "source": "Der Keks ist noch erhältlich.",
+    "target": "Le biscuit est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "petit pain",
+   "gender": "m",
+   "article": "le",
+   "plural": "petits pains",
+   "mass": false,
+   "forms": "maskulin · Plural · les petits pains",
+   "term": "le petit pain",
+   "german": "das Brötchen"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle das Brötchen.",
+    "target": "Je choisis le petit pain."
+   },
+   {
+    "source": "Das Brötchen ist noch erhältlich.",
+    "target": "Le petit pain est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "crêpe",
+   "gender": "f",
+   "article": "la",
+   "plural": "crêpes",
+   "mass": false,
+   "forms": "feminin · Plural · les crêpes",
+   "term": "la crêpe",
+   "german": "der Crêpe"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle den Crêpe.",
+    "target": "Je choisis la crêpe."
+   },
+   {
+    "source": "Der Crêpe ist noch erhältlich.",
+    "target": "La crêpe est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "gaufre",
+   "gender": "f",
+   "article": "la",
+   "plural": "gaufres",
+   "mass": false,
+   "forms": "feminin · Plural · les gaufres",
+   "term": "la gaufre",
+   "german": "die Waffel"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle die Waffel.",
+    "target": "Je choisis la gaufre."
+   },
+   {
+    "source": "Die Waffel ist noch erhältlich.",
+    "target": "La gaufre est encore disponible."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "flan",
+   "gender": "m",
+   "article": "le",
+   "plural": "flans",
+   "mass": false,
+   "forms": "maskulin · Plural · les flans",
+   "term": "le flan",
+   "german": "der Vanillepudding"
+  },
+  "examples": [
+   {
+    "source": "Ich wähle den Vanillepudding.",
+    "target": "Je choisis le flan."
+   },
+   {
+    "source": "Der Vanillepudding ist noch erhältlich.",
+    "target": "Le flan est encore disponible."
+   }
+  ]
+ }
+]

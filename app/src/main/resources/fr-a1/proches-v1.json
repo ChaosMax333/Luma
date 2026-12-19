@@ -1,0 +1,902 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "père",
+   "gender": "m",
+   "article": "le",
+   "plural": "pères",
+   "mass": false,
+   "forms": "maskulin · Plural · les pères",
+   "term": "le père",
+   "german": "der Vater"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Vater von Luc.",
+    "target": "Voici le père de Luc."
+   },
+   {
+    "source": "Kennst du den Vater von Luc?",
+    "target": "Tu connais le père de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "mère",
+   "gender": "f",
+   "article": "la",
+   "plural": "mères",
+   "mass": false,
+   "forms": "feminin · Plural · les mères",
+   "term": "la mère",
+   "german": "die Mutter"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Mutter von Luc.",
+    "target": "Voici la mère de Luc."
+   },
+   {
+    "source": "Kennst du die Mutter von Luc?",
+    "target": "Tu connais la mère de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "frère",
+   "gender": "m",
+   "article": "le",
+   "plural": "frères",
+   "mass": false,
+   "forms": "maskulin · Plural · les frères",
+   "term": "le frère",
+   "german": "der Bruder"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Bruder von Luc.",
+    "target": "Voici le frère de Luc."
+   },
+   {
+    "source": "Kennst du den Bruder von Luc?",
+    "target": "Tu connais le frère de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "sœur",
+   "gender": "f",
+   "article": "la",
+   "plural": "sœurs",
+   "mass": false,
+   "forms": "feminin · Plural · les sœurs",
+   "term": "la sœur",
+   "german": "die Schwester"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Schwester von Luc.",
+    "target": "Voici la sœur de Luc."
+   },
+   {
+    "source": "Kennst du die Schwester von Luc?",
+    "target": "Tu connais la sœur de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "fils",
+   "gender": "m",
+   "article": "le",
+   "plural": "fils",
+   "mass": false,
+   "forms": "maskulin · Plural · les fils",
+   "term": "le fils",
+   "german": "der Sohn"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Sohn von Luc.",
+    "target": "Voici le fils de Luc."
+   },
+   {
+    "source": "Kennst du den Sohn von Luc?",
+    "target": "Tu connais le fils de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "fille",
+   "gender": "f",
+   "article": "la",
+   "plural": "filles",
+   "mass": false,
+   "forms": "feminin · Plural · les filles",
+   "term": "la fille",
+   "german": "die Tochter"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Tochter von Luc.",
+    "target": "Voici la fille de Luc."
+   },
+   {
+    "source": "Kennst du die Tochter von Luc?",
+    "target": "Tu connais la fille de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "grand-père",
+   "gender": "m",
+   "article": "le",
+   "plural": "grands-pères",
+   "mass": false,
+   "forms": "maskulin · Plural · les grands-pères",
+   "term": "le grand-père",
+   "german": "der Großvater"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Großvater von Luc.",
+    "target": "Voici le grand-père de Luc."
+   },
+   {
+    "source": "Kennst du den Großvater von Luc?",
+    "target": "Tu connais le grand-père de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "grand-mère",
+   "gender": "f",
+   "article": "la",
+   "plural": "grands-mères",
+   "mass": false,
+   "forms": "feminin · Plural · les grands-mères",
+   "term": "la grand-mère",
+   "german": "die Großmutter"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Großmutter von Luc.",
+    "target": "Voici la grand-mère de Luc."
+   },
+   {
+    "source": "Kennst du die Großmutter von Luc?",
+    "target": "Tu connais la grand-mère de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "oncle",
+   "gender": "m",
+   "article": "l’",
+   "plural": "oncles",
+   "mass": false,
+   "forms": "maskulin · Plural · les oncles",
+   "term": "l’oncle",
+   "german": "der Onkel"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Onkel von Luc.",
+    "target": "Voici l’oncle de Luc."
+   },
+   {
+    "source": "Kennst du den Onkel von Luc?",
+    "target": "Tu connais l’oncle de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "tante",
+   "gender": "f",
+   "article": "la",
+   "plural": "tantes",
+   "mass": false,
+   "forms": "feminin · Plural · les tantes",
+   "term": "la tante",
+   "german": "die Tante"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Tante von Luc.",
+    "target": "Voici la tante de Luc."
+   },
+   {
+    "source": "Kennst du die Tante von Luc?",
+    "target": "Tu connais la tante de Luc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "cousin",
+   "gender": "m",
+   "article": "le",
+   "plural": "cousins",
+   "mass": false,
+   "forms": "maskulin · Plural · les cousins",
+   "term": "le cousin",
+   "german": "der Cousin"
+  },
+  "examples": [
+   {
+    "source": "Der Cousin kommt morgen an.",
+    "target": "Le cousin arrive demain."
+   },
+   {
+    "source": "Wir laden den Cousin ein.",
+    "target": "Nous invitons le cousin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "cousine",
+   "gender": "f",
+   "article": "la",
+   "plural": "cousines",
+   "mass": false,
+   "forms": "feminin · Plural · les cousines",
+   "term": "la cousine",
+   "german": "die Cousine"
+  },
+  "examples": [
+   {
+    "source": "Die Cousine kommt morgen an.",
+    "target": "La cousine arrive demain."
+   },
+   {
+    "source": "Wir laden die Cousine ein.",
+    "target": "Nous invitons la cousine."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "neveu",
+   "gender": "m",
+   "article": "le",
+   "plural": "neveus",
+   "mass": false,
+   "forms": "maskulin · Plural · les neveus",
+   "term": "le neveu",
+   "german": "der Neffe"
+  },
+  "examples": [
+   {
+    "source": "Der Neffe kommt morgen an.",
+    "target": "Le neveu arrive demain."
+   },
+   {
+    "source": "Wir laden den Neffen ein.",
+    "target": "Nous invitons le neveu."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "nièce",
+   "gender": "f",
+   "article": "la",
+   "plural": "nièces",
+   "mass": false,
+   "forms": "feminin · Plural · les nièces",
+   "term": "la nièce",
+   "german": "die Nichte"
+  },
+  "examples": [
+   {
+    "source": "Die Nichte kommt morgen an.",
+    "target": "La nièce arrive demain."
+   },
+   {
+    "source": "Wir laden die Nichte ein.",
+    "target": "Nous invitons la nièce."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "mari",
+   "gender": "m",
+   "article": "le",
+   "plural": "maris",
+   "mass": false,
+   "forms": "maskulin · Plural · les maris",
+   "term": "le mari",
+   "german": "der Ehemann"
+  },
+  "examples": [
+   {
+    "source": "Der Ehemann kommt morgen an.",
+    "target": "Le mari arrive demain."
+   },
+   {
+    "source": "Wir laden den Ehemann ein.",
+    "target": "Nous invitons le mari."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "femme",
+   "gender": "f",
+   "article": "la",
+   "plural": "femmes",
+   "mass": false,
+   "forms": "feminin · Plural · les femmes",
+   "term": "la femme",
+   "german": "die Frau"
+  },
+  "examples": [
+   {
+    "source": "Die Frau kommt morgen an.",
+    "target": "La femme arrive demain."
+   },
+   {
+    "source": "Wir laden die Frau ein.",
+    "target": "Nous invitons la femme."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "voisin",
+   "gender": "m",
+   "article": "le",
+   "plural": "voisins",
+   "mass": false,
+   "forms": "maskulin · Plural · les voisins",
+   "term": "le voisin",
+   "german": "der Nachbar"
+  },
+  "examples": [
+   {
+    "source": "Der Nachbar kommt morgen an.",
+    "target": "Le voisin arrive demain."
+   },
+   {
+    "source": "Wir laden den Nachbarn ein.",
+    "target": "Nous invitons le voisin."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "voisine",
+   "gender": "f",
+   "article": "la",
+   "plural": "voisines",
+   "mass": false,
+   "forms": "feminin · Plural · les voisines",
+   "term": "la voisine",
+   "german": "die Nachbarin"
+  },
+  "examples": [
+   {
+    "source": "Die Nachbarin kommt morgen an.",
+    "target": "La voisine arrive demain."
+   },
+   {
+    "source": "Wir laden die Nachbarin ein.",
+    "target": "Nous invitons la voisine."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ami",
+   "gender": "m",
+   "article": "l’",
+   "plural": "amis",
+   "mass": false,
+   "forms": "maskulin · Plural · les amis",
+   "term": "l’ami",
+   "german": "der Freund"
+  },
+  "examples": [
+   {
+    "source": "Der Freund kommt morgen an.",
+    "target": "L’ami arrive demain."
+   },
+   {
+    "source": "Wir laden den Freund ein.",
+    "target": "Nous invitons l’ami."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "amie",
+   "gender": "f",
+   "article": "l’",
+   "plural": "amies",
+   "mass": false,
+   "forms": "feminin · Plural · les amies",
+   "term": "l’amie",
+   "german": "die Freundin"
+  },
+  "examples": [
+   {
+    "source": "Die Freundin kommt morgen an.",
+    "target": "L’amie arrive demain."
+   },
+   {
+    "source": "Wir laden die Freundin ein.",
+    "target": "Nous invitons l’amie."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "mangeons ensemble",
+   "german": "essen zusammen"
+  },
+  "examples": [
+   {
+    "source": "Wir essen zusammen.",
+    "target": "Nous mangeons ensemble."
+   },
+   {
+    "source": "Sonntags essen wir zusammen.",
+    "target": "Le dimanche, nous mangeons ensemble."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "jouons aux cartes",
+   "german": "spielen Karten"
+  },
+  "examples": [
+   {
+    "source": "Wir spielen Karten.",
+    "target": "Nous jouons aux cartes."
+   },
+   {
+    "source": "Sonntags spielen wir Karten.",
+    "target": "Le dimanche, nous jouons aux cartes."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "parlons de tout",
+   "german": "reden über alles"
+  },
+  "examples": [
+   {
+    "source": "Wir reden über alles.",
+    "target": "Nous parlons de tout."
+   },
+   {
+    "source": "Sonntags reden wir über alles.",
+    "target": "Le dimanche, nous parlons de tout."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "faisons du sport",
+   "german": "machen Sport"
+  },
+  "examples": [
+   {
+    "source": "Wir machen Sport.",
+    "target": "Nous faisons du sport."
+   },
+   {
+    "source": "Sonntags machen wir Sport.",
+    "target": "Le dimanche, nous faisons du sport."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "regardons un film",
+   "german": "schauen einen Film"
+  },
+  "examples": [
+   {
+    "source": "Wir schauen einen Film.",
+    "target": "Nous regardons un film."
+   },
+   {
+    "source": "Sonntags schauen wir einen Film.",
+    "target": "Le dimanche, nous regardons un film."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "restons à la maison",
+   "german": "bleiben zu Hause"
+  },
+  "examples": [
+   {
+    "source": "Wir bleiben zu Hause.",
+    "target": "Nous restons à la maison."
+   },
+   {
+    "source": "Sonntags bleiben wir zu Hause.",
+    "target": "Le dimanche, nous restons à la maison."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "voyons nos amis",
+   "german": "treffen unsere Freunde"
+  },
+  "examples": [
+   {
+    "source": "Wir treffen unsere Freunde.",
+    "target": "Nous voyons nos amis."
+   },
+   {
+    "source": "Sonntags treffen wir unsere Freunde.",
+    "target": "Le dimanche, nous voyons nos amis."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "allons au parc",
+   "german": "gehen in den Park"
+  },
+  "examples": [
+   {
+    "source": "Wir gehen in den Park.",
+    "target": "Nous allons au parc."
+   },
+   {
+    "source": "Sonntags gehen wir in den Park.",
+    "target": "Le dimanche, nous allons au parc."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "faisons une promenade",
+   "german": "machen einen Spaziergang"
+  },
+  "examples": [
+   {
+    "source": "Wir machen einen Spaziergang.",
+    "target": "Nous faisons une promenade."
+   },
+   {
+    "source": "Sonntags machen wir einen Spaziergang.",
+    "target": "Le dimanche, nous faisons une promenade."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 3,
+  "entry": {
+   "term": "prenons des photos",
+   "german": "machen Fotos"
+  },
+  "examples": [
+   {
+    "source": "Wir machen Fotos.",
+    "target": "Nous prenons des photos."
+   },
+   {
+    "source": "Sonntags machen wir Fotos.",
+    "target": "Le dimanche, nous prenons des photos."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "fête",
+   "gender": "f",
+   "article": "la",
+   "plural": "fêtes",
+   "mass": false,
+   "forms": "feminin · Plural · les fêtes",
+   "term": "la fête",
+   "german": "die Feier"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite die Feier vor.",
+    "target": "Je prépare la fête."
+   },
+   {
+    "source": "Wer organisiert die Feier?",
+    "target": "Qui organise la fête ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "repas",
+   "gender": "m",
+   "article": "le",
+   "plural": "repas",
+   "mass": false,
+   "forms": "maskulin · Plural · les repas",
+   "term": "le repas",
+   "german": "das Essen"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite das Essen vor.",
+    "target": "Je prépare le repas."
+   },
+   {
+    "source": "Wer organisiert das Essen?",
+    "target": "Qui organise le repas ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "voyage",
+   "gender": "m",
+   "article": "le",
+   "plural": "voyages",
+   "mass": false,
+   "forms": "maskulin · Plural · les voyages",
+   "term": "le voyage",
+   "german": "die Reise"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite die Reise vor.",
+    "target": "Je prépare le voyage."
+   },
+   {
+    "source": "Wer organisiert die Reise?",
+    "target": "Qui organise le voyage ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "sortie",
+   "gender": "f",
+   "article": "la",
+   "plural": "sorties",
+   "mass": false,
+   "forms": "feminin · Plural · les sorties",
+   "term": "la sortie",
+   "german": "der Ausflug"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite den Ausflug vor.",
+    "target": "Je prépare la sortie."
+   },
+   {
+    "source": "Wer organisiert den Ausflug?",
+    "target": "Qui organise la sortie ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "mariage",
+   "gender": "m",
+   "article": "le",
+   "plural": "mariages",
+   "mass": false,
+   "forms": "maskulin · Plural · les mariages",
+   "term": "le mariage",
+   "german": "die Hochzeit"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite die Hochzeit vor.",
+    "target": "Je prépare le mariage."
+   },
+   {
+    "source": "Wer organisiert die Hochzeit?",
+    "target": "Qui organise le mariage ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "goûter",
+   "gender": "m",
+   "article": "le",
+   "plural": "goûters",
+   "mass": false,
+   "forms": "maskulin · Plural · les goûters",
+   "term": "le goûter",
+   "german": "der Nachmittagssnack"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite den Nachmittagssnack vor.",
+    "target": "Je prépare le goûter."
+   },
+   {
+    "source": "Wer organisiert den Nachmittagssnack?",
+    "target": "Qui organise le goûter ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "pique-nique",
+   "gender": "m",
+   "article": "le",
+   "plural": "pique-niques",
+   "mass": false,
+   "forms": "maskulin · Plural · les pique-niques",
+   "term": "le pique-nique",
+   "german": "das Picknick"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite das Picknick vor.",
+    "target": "Je prépare le pique-nique."
+   },
+   {
+    "source": "Wer organisiert das Picknick?",
+    "target": "Qui organise le pique-nique ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "surprise",
+   "gender": "f",
+   "article": "la",
+   "plural": "surprises",
+   "mass": false,
+   "forms": "feminin · Plural · les surprises",
+   "term": "la surprise",
+   "german": "die Überraschung"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite die Überraschung vor.",
+    "target": "Je prépare la surprise."
+   },
+   {
+    "source": "Wer organisiert die Überraschung?",
+    "target": "Qui organise la surprise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "réunion",
+   "gender": "f",
+   "article": "la",
+   "plural": "réunions",
+   "mass": false,
+   "forms": "feminin · Plural · les réunions",
+   "term": "la réunion",
+   "german": "die Besprechung"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite die Besprechung vor.",
+    "target": "Je prépare la réunion."
+   },
+   {
+    "source": "Wer organisiert die Besprechung?",
+    "target": "Qui organise la réunion ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "concert",
+   "gender": "m",
+   "article": "le",
+   "plural": "concerts",
+   "mass": false,
+   "forms": "maskulin · Plural · les concerts",
+   "term": "le concert",
+   "german": "das Konzert"
+  },
+  "examples": [
+   {
+    "source": "Ich bereite das Konzert vor.",
+    "target": "Je prépare le concert."
+   },
+   {
+    "source": "Wer organisiert das Konzert?",
+    "target": "Qui organise le concert ?"
+   }
+  ]
+ }
+]

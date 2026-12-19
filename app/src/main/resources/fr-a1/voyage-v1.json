@@ -1,0 +1,853 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "passeport",
+   "gender": "m",
+   "article": "le",
+   "plural": "passeports",
+   "mass": false,
+   "forms": "maskulin · Plural · les passeports",
+   "term": "le passeport",
+   "german": "der Reisepass"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Reisepass.",
+    "target": "Voici le passeport."
+   },
+   {
+    "source": "Ich suche den Reisepass.",
+    "target": "Je cherche le passeport."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "valise",
+   "gender": "f",
+   "article": "la",
+   "plural": "valises",
+   "mass": false,
+   "forms": "feminin · Plural · les valises",
+   "term": "la valise",
+   "german": "der Koffer"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Koffer.",
+    "target": "Voici la valise."
+   },
+   {
+    "source": "Ich suche den Koffer.",
+    "target": "Je cherche la valise."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bagage",
+   "gender": "m",
+   "article": "le",
+   "plural": "bagages",
+   "mass": false,
+   "forms": "maskulin · Plural · les bagages",
+   "term": "le bagage",
+   "german": "das Gepäckstück"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Gepäckstück.",
+    "target": "Voici le bagage."
+   },
+   {
+    "source": "Ich suche das Gepäckstück.",
+    "target": "Je cherche le bagage."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "clé",
+   "gender": "f",
+   "article": "la",
+   "plural": "clés",
+   "mass": false,
+   "forms": "feminin · Plural · les clés",
+   "term": "la clé",
+   "german": "der Schlüssel",
+   "synonyms": [
+    "la clef"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Voici la clef."
+    ],
+    [
+     "Je cherche la clef."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Schlüssel.",
+    "target": "Voici la clé."
+   },
+   {
+    "source": "Ich suche den Schlüssel.",
+    "target": "Je cherche la clé."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "réservation",
+   "gender": "f",
+   "article": "la",
+   "plural": "réservations",
+   "mass": false,
+   "forms": "feminin · Plural · les réservations",
+   "term": "la réservation",
+   "german": "die Reservierung"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Reservierung.",
+    "target": "Voici la réservation."
+   },
+   {
+    "source": "Ich suche die Reservierung.",
+    "target": "Je cherche la réservation."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "plan",
+   "gender": "m",
+   "article": "le",
+   "plural": "plans",
+   "mass": false,
+   "forms": "maskulin · Plural · les plans",
+   "term": "le plan",
+   "german": "der Stadtplan"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Stadtplan.",
+    "target": "Voici le plan."
+   },
+   {
+    "source": "Ich suche den Stadtplan.",
+    "target": "Je cherche le plan."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "carte d’identité",
+   "gender": "f",
+   "article": "la",
+   "plural": "cartes d’identité",
+   "mass": false,
+   "forms": "feminin · Plural · les cartes d’identité",
+   "term": "la carte d’identité",
+   "german": "der Personalausweis"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Personalausweis.",
+    "target": "Voici la carte d’identité."
+   },
+   {
+    "source": "Ich suche den Personalausweis.",
+    "target": "Je cherche la carte d’identité."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "visa",
+   "gender": "m",
+   "article": "le",
+   "plural": "visas",
+   "mass": false,
+   "forms": "maskulin · Plural · les visas",
+   "term": "le visa",
+   "german": "das Visum"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Visum.",
+    "target": "Voici le visa."
+   },
+   {
+    "source": "Ich suche das Visum.",
+    "target": "Je cherche le visa."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "carte d’embarquement",
+   "gender": "f",
+   "article": "la",
+   "plural": "cartes d’embarquement",
+   "mass": false,
+   "forms": "feminin · Plural · les cartes d’embarquement",
+   "term": "la carte d’embarquement",
+   "german": "die Bordkarte"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Bordkarte.",
+    "target": "Voici la carte d’embarquement."
+   },
+   {
+    "source": "Ich suche die Bordkarte.",
+    "target": "Je cherche la carte d’embarquement."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "guide",
+   "gender": "m",
+   "article": "le",
+   "plural": "guides",
+   "mass": false,
+   "forms": "maskulin · Plural · les guides",
+   "term": "le guide",
+   "german": "der Reiseführer"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Reiseführer.",
+    "target": "Voici le guide."
+   },
+   {
+    "source": "Ich suche den Reiseführer.",
+    "target": "Je cherche le guide."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "aéroport",
+   "gender": "m",
+   "article": "l’",
+   "plural": "aéroports",
+   "mass": false,
+   "forms": "maskulin · Plural · les aéroports",
+   "term": "l’aéroport",
+   "german": "der Flughafen"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Flughafen?",
+    "target": "Où est l’aéroport ?"
+   },
+   {
+    "source": "Ich sehe den Flughafen.",
+    "target": "Je vois l’aéroport."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "hôtel",
+   "gender": "m",
+   "article": "l’",
+   "plural": "hôtels",
+   "mass": false,
+   "forms": "maskulin · Plural · les hôtels",
+   "term": "l’hôtel",
+   "german": "das Hotel"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Hotel?",
+    "target": "Où est l’hôtel ?"
+   },
+   {
+    "source": "Ich sehe das Hotel.",
+    "target": "Je vois l’hôtel."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "réception",
+   "gender": "f",
+   "article": "la",
+   "plural": "réceptions",
+   "mass": false,
+   "forms": "feminin · Plural · les réceptions",
+   "term": "la réception",
+   "german": "die Rezeption"
+  },
+  "examples": [
+   {
+    "source": "Wo ist die Rezeption?",
+    "target": "Où est la réception ?"
+   },
+   {
+    "source": "Ich sehe die Rezeption.",
+    "target": "Je vois la réception."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "camping",
+   "gender": "m",
+   "article": "le",
+   "plural": "campings",
+   "mass": false,
+   "forms": "maskulin · Plural · les campings",
+   "term": "le camping",
+   "german": "der Campingplatz"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Campingplatz?",
+    "target": "Où est le camping ?"
+   },
+   {
+    "source": "Ich sehe den Campingplatz.",
+    "target": "Je vois le camping."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "entrée",
+   "gender": "f",
+   "article": "l’",
+   "plural": "entrées",
+   "mass": false,
+   "forms": "feminin · Plural · les entrées",
+   "term": "l’entrée",
+   "german": "der Eingang"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Eingang?",
+    "target": "Où est l’entrée ?"
+   },
+   {
+    "source": "Ich sehe den Eingang.",
+    "target": "Je vois l’entrée."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "sortie de secours",
+   "gender": "f",
+   "article": "la",
+   "plural": "sorties de secours",
+   "mass": false,
+   "forms": "feminin · Plural · les sorties de secours",
+   "term": "la sortie de secours",
+   "german": "der Notausgang"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Notausgang?",
+    "target": "Où est la sortie de secours ?"
+   },
+   {
+    "source": "Ich sehe den Notausgang.",
+    "target": "Je vois la sortie de secours."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "terminal",
+   "gender": "m",
+   "article": "le",
+   "plural": "terminaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les terminaux",
+   "term": "le terminal",
+   "german": "das Terminal"
+  },
+  "examples": [
+   {
+    "source": "Wo ist das Terminal?",
+    "target": "Où est le terminal ?"
+   },
+   {
+    "source": "Ich sehe das Terminal.",
+    "target": "Je vois le terminal."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "porte d’embarquement",
+   "gender": "f",
+   "article": "la",
+   "plural": "portes d’embarquement",
+   "mass": false,
+   "forms": "feminin · Plural · les portes d’embarquement",
+   "term": "la porte d’embarquement",
+   "german": "der Flugsteig"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Flugsteig?",
+    "target": "Où est la porte d’embarquement ?"
+   },
+   {
+    "source": "Ich sehe den Flugsteig.",
+    "target": "Je vois la porte d’embarquement."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "douane",
+   "gender": "f",
+   "article": "la",
+   "plural": "douanes",
+   "mass": false,
+   "forms": "feminin · Plural · les douanes",
+   "term": "la douane",
+   "german": "der Zoll"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Zoll?",
+    "target": "Où est la douane ?"
+   },
+   {
+    "source": "Ich sehe den Zoll.",
+    "target": "Je vois la douane."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "port",
+   "gender": "m",
+   "article": "le",
+   "plural": "ports",
+   "mass": false,
+   "forms": "maskulin · Plural · les ports",
+   "term": "le port",
+   "german": "der Hafen"
+  },
+  "examples": [
+   {
+    "source": "Wo ist der Hafen?",
+    "target": "Où est le port ?"
+   },
+   {
+    "source": "Ich sehe den Hafen.",
+    "target": "Je vois le port."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en France",
+   "german": "nach Frankreich"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Frankreich.",
+    "target": "Je vais en France."
+   },
+   {
+    "source": "Wir wohnen in Frankreich.",
+    "target": "Nous habitons en France."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en Allemagne",
+   "german": "nach Deutschland"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Deutschland.",
+    "target": "Je vais en Allemagne."
+   },
+   {
+    "source": "Wir wohnen in Deutschland.",
+    "target": "Nous habitons en Allemagne."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en Espagne",
+   "german": "nach Spanien"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Spanien.",
+    "target": "Je vais en Espagne."
+   },
+   {
+    "source": "Wir wohnen in Spanien.",
+    "target": "Nous habitons en Espagne."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en Italie",
+   "german": "nach Italien"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Italien.",
+    "target": "Je vais en Italie."
+   },
+   {
+    "source": "Wir wohnen in Italien.",
+    "target": "Nous habitons en Italie."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en Belgique",
+   "german": "nach Belgien"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Belgien.",
+    "target": "Je vais en Belgique."
+   },
+   {
+    "source": "Wir wohnen in Belgien.",
+    "target": "Nous habitons en Belgique."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "en Suisse",
+   "german": "in die Schweiz"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre in die Schweiz.",
+    "target": "Je vais en Suisse."
+   },
+   {
+    "source": "Wir wohnen in der Schweiz.",
+    "target": "Nous habitons en Suisse."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "au Canada",
+   "german": "nach Kanada"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Kanada.",
+    "target": "Je vais au Canada."
+   },
+   {
+    "source": "Wir wohnen in Kanada.",
+    "target": "Nous habitons au Canada."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "au Portugal",
+   "german": "nach Portugal"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Portugal.",
+    "target": "Je vais au Portugal."
+   },
+   {
+    "source": "Wir wohnen in Portugal.",
+    "target": "Nous habitons au Portugal."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "au Maroc",
+   "german": "nach Marokko"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre nach Marokko.",
+    "target": "Je vais au Maroc."
+   },
+   {
+    "source": "Wir wohnen in Marokko.",
+    "target": "Nous habitons au Maroc."
+   }
+  ]
+ },
+ {
+  "part": "Reiseziel",
+  "band": 3,
+  "entry": {
+   "term": "aux Pays-Bas",
+   "german": "in die Niederlande"
+  },
+  "examples": [
+   {
+    "source": "Ich fahre in die Niederlande.",
+    "target": "Je vais aux Pays-Bas."
+   },
+   {
+    "source": "Wir wohnen in den Niederlanden.",
+    "target": "Nous habitons aux Pays-Bas."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "réserver une chambre",
+   "german": "ein Zimmer buchen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde ein Zimmer buchen.",
+    "target": "Je vais réserver une chambre."
+   },
+   {
+    "source": "Ich möchte ein Zimmer buchen.",
+    "target": "Je voudrais réserver une chambre."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "passer la nuit ici",
+   "german": "hier übernachten"
+  },
+  "examples": [
+   {
+    "source": "Ich werde hier übernachten.",
+    "target": "Je vais passer la nuit ici."
+   },
+   {
+    "source": "Ich möchte hier übernachten.",
+    "target": "Je voudrais passer la nuit ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "faire ma valise",
+   "german": "meinen Koffer packen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde meinen Koffer packen.",
+    "target": "Je vais faire ma valise."
+   },
+   {
+    "source": "Ich möchte meinen Koffer packen.",
+    "target": "Je voudrais faire ma valise."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "changer de chambre",
+   "german": "das Zimmer wechseln"
+  },
+  "examples": [
+   {
+    "source": "Ich werde das Zimmer wechseln.",
+    "target": "Je vais changer de chambre."
+   },
+   {
+    "source": "Ich möchte das Zimmer wechseln.",
+    "target": "Je voudrais changer de chambre."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre un taxi",
+   "german": "ein Taxi nehmen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde ein Taxi nehmen.",
+    "target": "Je vais prendre un taxi."
+   },
+   {
+    "source": "Ich möchte ein Taxi nehmen.",
+    "target": "Je voudrais prendre un taxi."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "visiter la ville",
+   "german": "die Stadt besichtigen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde die Stadt besichtigen.",
+    "target": "Je vais visiter la ville."
+   },
+   {
+    "source": "Ich möchte die Stadt besichtigen.",
+    "target": "Je voudrais visiter la ville."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "partir en vacances",
+   "german": "in den Urlaub fahren"
+  },
+  "examples": [
+   {
+    "source": "Ich werde in den Urlaub fahren.",
+    "target": "Je vais partir en vacances."
+   },
+   {
+    "source": "Ich möchte in den Urlaub fahren.",
+    "target": "Je voudrais partir en vacances."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "acheter un souvenir",
+   "german": "ein Andenken kaufen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde ein Andenken kaufen.",
+    "target": "Je vais acheter un souvenir."
+   },
+   {
+    "source": "Ich möchte ein Andenken kaufen.",
+    "target": "Je voudrais acheter un souvenir."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "rester deux jours",
+   "german": "zwei Tage bleiben"
+  },
+  "examples": [
+   {
+    "source": "Ich werde zwei Tage bleiben.",
+    "target": "Je vais rester deux jours."
+   },
+   {
+    "source": "Ich möchte zwei Tage bleiben.",
+    "target": "Je voudrais rester deux jours."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "voyager en famille",
+   "german": "mit der Familie reisen"
+  },
+  "examples": [
+   {
+    "source": "Ich werde mit der Familie reisen.",
+    "target": "Je vais voyager en famille."
+   },
+   {
+    "source": "Ich möchte mit der Familie reisen.",
+    "target": "Je voudrais voyager en famille."
+   }
+  ]
+ }
+]

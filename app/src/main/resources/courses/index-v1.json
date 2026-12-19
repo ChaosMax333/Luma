@@ -1,0 +1,16 @@
+[
+ {
+  "id": "de-en",
+  "name": "Englisch",
+  "locale": "en",
+  "slot": 1,
+  "revision": 1
+ },
+ {
+  "id": "de-fr",
+  "name": "Französisch",
+  "locale": "fr-FR",
+  "slot": 2,
+  "revision": 2
+ }
+]

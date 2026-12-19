@@ -1,0 +1,744 @@
+[
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "sur",
+   "german": "auf"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist auf der Kiste.",
+    "target": "Le chat est sur la boîte."
+   },
+   {
+    "source": "Der Ball ist auf dem Stuhl.",
+    "target": "La balle est sur la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "sous",
+   "german": "unter"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist unter der Kiste.",
+    "target": "Le chat est sous la boîte."
+   },
+   {
+    "source": "Der Ball ist unter dem Stuhl.",
+    "target": "La balle est sous la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "devant",
+   "german": "vor"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist vor der Kiste.",
+    "target": "Le chat est devant la boîte."
+   },
+   {
+    "source": "Der Ball ist vor dem Stuhl.",
+    "target": "La balle est devant la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "derrière",
+   "german": "hinter"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist hinter der Kiste.",
+    "target": "Le chat est derrière la boîte."
+   },
+   {
+    "source": "Der Ball ist hinter dem Stuhl.",
+    "target": "La balle est derrière la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "à côté de",
+   "german": "neben"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist neben der Kiste.",
+    "target": "Le chat est à côté de la boîte."
+   },
+   {
+    "source": "Der Ball ist neben dem Stuhl.",
+    "target": "La balle est à côté de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "près de",
+   "german": "nahe"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist nahe der Kiste.",
+    "target": "Le chat est près de la boîte."
+   },
+   {
+    "source": "Der Ball ist nahe dem Stuhl.",
+    "target": "La balle est près de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "loin de",
+   "german": "weit entfernt von"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist weit entfernt von der Kiste.",
+    "target": "Le chat est loin de la boîte."
+   },
+   {
+    "source": "Der Ball ist weit entfernt von dem Stuhl.",
+    "target": "La balle est loin de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "à gauche de",
+   "german": "links von"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist links von der Kiste.",
+    "target": "Le chat est à gauche de la boîte."
+   },
+   {
+    "source": "Der Ball ist links von dem Stuhl.",
+    "target": "La balle est à gauche de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "à droite de",
+   "german": "rechts von"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist rechts von der Kiste.",
+    "target": "Le chat est à droite de la boîte."
+   },
+   {
+    "source": "Der Ball ist rechts von dem Stuhl.",
+    "target": "La balle est à droite de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Präposition",
+  "band": 1,
+  "entry": {
+   "term": "en face de",
+   "german": "gegenüber"
+  },
+  "examples": [
+   {
+    "source": "Die Katze ist gegenüber der Kiste.",
+    "target": "Le chat est en face de la boîte."
+   },
+   {
+    "source": "Der Ball ist gegenüber dem Stuhl.",
+    "target": "La balle est en face de la chaise."
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "ici",
+   "german": "hier",
+   "synonyms": [
+    "à cet endroit"
+   ],
+   "sentenceAlternatives": [
+    [
+     "La clé est à cet endroit."
+    ],
+    [
+     "Tu as vu mon sac à cet endroit ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist hier.",
+    "target": "La clé est ici."
+   },
+   {
+    "source": "Hast du meine Tasche hier gesehen?",
+    "target": "Tu as vu mon sac ici ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "là-bas",
+   "german": "dort drüben",
+   "synonyms": [
+    "là"
+   ],
+   "sentenceAlternatives": [
+    [
+     "La clé est là."
+    ],
+    [
+     "Tu as vu mon sac là ?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist dort drüben.",
+    "target": "La clé est là-bas."
+   },
+   {
+    "source": "Hast du meine Tasche dort drüben gesehen?",
+    "target": "Tu as vu mon sac là-bas ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "en haut",
+   "german": "oben"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist oben.",
+    "target": "La clé est en haut."
+   },
+   {
+    "source": "Hast du meine Tasche oben gesehen?",
+    "target": "Tu as vu mon sac en haut ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "en bas",
+   "german": "unten"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist unten.",
+    "target": "La clé est en bas."
+   },
+   {
+    "source": "Hast du meine Tasche unten gesehen?",
+    "target": "Tu as vu mon sac en bas ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "dehors",
+   "german": "draußen"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist draußen.",
+    "target": "La clé est dehors."
+   },
+   {
+    "source": "Hast du meine Tasche draußen gesehen?",
+    "target": "Tu as vu mon sac dehors ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "à l’intérieur",
+   "german": "drinnen"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist drinnen.",
+    "target": "La clé est à l’intérieur."
+   },
+   {
+    "source": "Hast du meine Tasche drinnen gesehen?",
+    "target": "Tu as vu mon sac à l’intérieur ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "par terre",
+   "german": "auf dem Boden"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist auf dem Boden.",
+    "target": "La clé est par terre."
+   },
+   {
+    "source": "Hast du meine Tasche auf dem Boden gesehen?",
+    "target": "Tu as vu mon sac par terre ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "dans la voiture",
+   "german": "im Auto"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist im Auto.",
+    "target": "La clé est dans la voiture."
+   },
+   {
+    "source": "Hast du meine Tasche im Auto gesehen?",
+    "target": "Tu as vu mon sac dans la voiture ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "chez moi",
+   "german": "bei mir zu Hause"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist bei mir zu Hause.",
+    "target": "La clé est chez moi."
+   },
+   {
+    "source": "Hast du meine Tasche bei mir zu Hause gesehen?",
+    "target": "Tu as vu mon sac chez moi ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 2,
+  "entry": {
+   "term": "au premier étage",
+   "german": "im ersten Stock"
+  },
+  "examples": [
+   {
+    "source": "Der Schlüssel ist im ersten Stock.",
+    "target": "La clé est au premier étage."
+   },
+   {
+    "source": "Hast du meine Tasche im ersten Stock gesehen?",
+    "target": "Tu as vu mon sac au premier étage ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à la maison",
+   "german": "zu Hause"
+  },
+  "examples": [
+   {
+    "source": "Ich bin zu Hause.",
+    "target": "Je suis à la maison."
+   },
+   {
+    "source": "Treffen wir uns zu Hause?",
+    "target": "On se retrouve à la maison ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au travail",
+   "german": "bei der Arbeit"
+  },
+  "examples": [
+   {
+    "source": "Ich bin bei der Arbeit.",
+    "target": "Je suis au travail."
+   },
+   {
+    "source": "Treffen wir uns bei der Arbeit?",
+    "target": "On se retrouve au travail ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à l’école",
+   "german": "in der Schule"
+  },
+  "examples": [
+   {
+    "source": "Ich bin in der Schule.",
+    "target": "Je suis à l’école."
+   },
+   {
+    "source": "Treffen wir uns in der Schule?",
+    "target": "On se retrouve à l’école ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au bureau",
+   "german": "im Büro"
+  },
+  "examples": [
+   {
+    "source": "Ich bin im Büro.",
+    "target": "Je suis au bureau."
+   },
+   {
+    "source": "Treffen wir uns im Büro?",
+    "target": "On se retrouve au bureau ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à la gare",
+   "german": "am Bahnhof"
+  },
+  "examples": [
+   {
+    "source": "Ich bin am Bahnhof.",
+    "target": "Je suis à la gare."
+   },
+   {
+    "source": "Treffen wir uns am Bahnhof?",
+    "target": "On se retrouve à la gare ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au café",
+   "german": "im Café"
+  },
+  "examples": [
+   {
+    "source": "Ich bin im Café.",
+    "target": "Je suis au café."
+   },
+   {
+    "source": "Treffen wir uns im Café?",
+    "target": "On se retrouve au café ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à l’hôtel",
+   "german": "im Hotel"
+  },
+  "examples": [
+   {
+    "source": "Ich bin im Hotel.",
+    "target": "Je suis à l’hôtel."
+   },
+   {
+    "source": "Treffen wir uns im Hotel?",
+    "target": "On se retrouve à l’hôtel ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "chez Paul",
+   "german": "bei Paul"
+  },
+  "examples": [
+   {
+    "source": "Ich bin bei Paul.",
+    "target": "Je suis chez Paul."
+   },
+   {
+    "source": "Treffen wir uns bei Paul?",
+    "target": "On se retrouve chez Paul ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "au marché",
+   "german": "auf dem Markt"
+  },
+  "examples": [
+   {
+    "source": "Ich bin auf dem Markt.",
+    "target": "Je suis au marché."
+   },
+   {
+    "source": "Treffen wir uns auf dem Markt?",
+    "target": "On se retrouve au marché ?"
+   }
+  ]
+ },
+ {
+  "part": "Ortsangabe",
+  "band": 3,
+  "entry": {
+   "term": "à la plage",
+   "german": "am Strand"
+  },
+  "examples": [
+   {
+    "source": "Ich bin am Strand.",
+    "target": "Je suis à la plage."
+   },
+   {
+    "source": "Treffen wir uns am Strand?",
+    "target": "On se retrouve à la plage ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "vers la sortie",
+   "german": "zum Ausgang"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe zum Ausgang.",
+    "target": "Je marche vers la sortie."
+   },
+   {
+    "source": "Wir laufen zum Ausgang.",
+    "target": "Nous courons vers la sortie."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "le long du canal",
+   "german": "am Kanal entlang"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe am Kanal entlang.",
+    "target": "Je marche le long du canal."
+   },
+   {
+    "source": "Wir laufen am Kanal entlang.",
+    "target": "Nous courons le long du canal."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "à travers le parc",
+   "german": "durch den Park"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe durch den Park.",
+    "target": "Je marche à travers le parc."
+   },
+   {
+    "source": "Wir laufen durch den Park.",
+    "target": "Nous courons à travers le parc."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "jusqu’à la gare",
+   "german": "bis zum Bahnhof"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe bis zum Bahnhof.",
+    "target": "Je marche jusqu’à la gare."
+   },
+   {
+    "source": "Wir laufen bis zum Bahnhof.",
+    "target": "Nous courons jusqu’à la gare."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "entre les arbres",
+   "german": "zwischen den Bäumen"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe zwischen den Bäumen.",
+    "target": "Je marche entre les arbres."
+   },
+   {
+    "source": "Wir laufen zwischen den Bäumen.",
+    "target": "Nous courons entre les arbres."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "autour du lac",
+   "german": "um den See"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe um den See.",
+    "target": "Je marche autour du lac."
+   },
+   {
+    "source": "Wir laufen um den See.",
+    "target": "Nous courons autour du lac."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "avec mes amis",
+   "german": "mit meinen Freunden"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe mit meinen Freunden.",
+    "target": "Je marche avec mes amis."
+   },
+   {
+    "source": "Wir laufen mit meinen Freunden.",
+    "target": "Nous courons avec mes amis."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "sans mon chien",
+   "german": "ohne meinen Hund"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe ohne meinen Hund.",
+    "target": "Je marche sans mon chien."
+   },
+   {
+    "source": "Wir laufen ohne meinen Hund.",
+    "target": "Nous courons sans mon chien."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "dans la forêt",
+   "german": "im Wald"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe im Wald.",
+    "target": "Je marche dans la forêt."
+   },
+   {
+    "source": "Wir laufen im Wald.",
+    "target": "Nous courons dans la forêt."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "en direction du centre",
+   "german": "Richtung Zentrum"
+  },
+  "examples": [
+   {
+    "source": "Ich gehe Richtung Zentrum.",
+    "target": "Je marche en direction du centre."
+   },
+   {
+    "source": "Wir laufen Richtung Zentrum.",
+    "target": "Nous courons en direction du centre."
+   }
+  ]
+ }
+]

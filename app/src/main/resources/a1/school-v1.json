@@ -1,0 +1,237 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I have *.",
+    "de": "Ich habe *.",
+    "more": "Can I borrow * until tomorrow?",
+    "other": "Kann ich mir bis morgen * ausleihen?",
+    "words": [
+      {
+        "term": "a pen",
+        "german": "ein Stift",
+        "translation": "Ich habe einen Stift.",
+        "other": "Kann ich mir bis morgen einen Stift ausleihen?",
+        "forms": "Plural · pens"
+      },
+      {
+        "term": "a pencil",
+        "german": "ein Bleistift",
+        "translation": "Ich habe einen Bleistift.",
+        "other": "Kann ich mir bis morgen einen Bleistift ausleihen?",
+        "forms": "Plural · pencils"
+      },
+      {
+        "term": "a ruler",
+        "german": "ein Lineal",
+        "forms": "Plural · rulers"
+      },
+      {
+        "term": "a notebook",
+        "german": "ein Heft",
+        "forms": "Plural · notebooks"
+      },
+      {
+        "term": "an eraser",
+        "german": "ein Radiergummi",
+        "synonyms": [
+          "a rubber"
+        ],
+        "translation": "Ich habe einen Radiergummi.",
+        "other": "Kann ich mir bis morgen einen Radiergummi ausleihen?",
+        "forms": "Plural · erasers",
+        "sentenceAlternatives": [
+          [
+            "I have a rubber."
+          ],
+          [
+            "Can I borrow a rubber until tomorrow?"
+          ]
+        ]
+      },
+      {
+        "term": "a dictionary",
+        "german": "ein Wörterbuch",
+        "forms": "Plural · dictionaries"
+      },
+      {
+        "term": "a textbook",
+        "german": "ein Lehrbuch",
+        "forms": "Plural · textbooks"
+      },
+      {
+        "term": "a folder",
+        "german": "eine Mappe",
+        "forms": "Plural · folders"
+      },
+      {
+        "term": "a pencil case",
+        "german": "ein Mäppchen",
+        "forms": "Plural · pencil cases"
+      },
+      {
+        "term": "a calculator",
+        "german": "ein Taschenrechner",
+        "translation": "Ich habe einen Taschenrechner.",
+        "other": "Kann ich mir bis morgen einen Taschenrechner ausleihen?",
+        "forms": "Plural · calculators"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I like *.",
+    "de": "Ich mag *.",
+    "more": "We have * on Mondays.",
+    "other": "Montags haben wir *.",
+    "words": [
+      {
+        "term": "geography",
+        "german": "Erdkunde"
+      },
+      {
+        "term": "chemistry",
+        "german": "Chemie"
+      },
+      {
+        "term": "physics",
+        "german": "Physik"
+      },
+      {
+        "term": "science",
+        "german": "Naturwissenschaften"
+      },
+      {
+        "term": "drama",
+        "german": "Theater"
+      },
+      {
+        "term": "Italian",
+        "german": "Italienisch"
+      },
+      {
+        "term": "Chinese",
+        "german": "Chinesisch"
+      },
+      {
+        "term": "Arabic",
+        "german": "Arabisch"
+      },
+      {
+        "term": "Russian",
+        "german": "Russisch"
+      },
+      {
+        "term": "Portuguese",
+        "german": "Portugiesisch"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I can *.",
+    "de": "Ich kann *.",
+    "more": "Can you * without help?",
+    "other": "Kannst du ohne Hilfe *?",
+    "words": [
+      {
+        "term": "read aloud",
+        "german": "laut vorlesen"
+      },
+      {
+        "term": "count to ten",
+        "german": "bis zehn zählen"
+      },
+      {
+        "term": "ask a question",
+        "german": "eine Frage stellen"
+      },
+      {
+        "term": "answer the question",
+        "german": "die Frage beantworten"
+      },
+      {
+        "term": "write a sentence",
+        "german": "einen Satz schreiben"
+      },
+      {
+        "term": "draw a picture",
+        "german": "ein Bild zeichnen"
+      },
+      {
+        "term": "find the answer",
+        "german": "die Antwort finden"
+      },
+      {
+        "term": "do the homework",
+        "german": "die Hausaufgaben machen"
+      },
+      {
+        "term": "use a dictionary",
+        "german": "ein Wörterbuch benutzen"
+      },
+      {
+        "term": "understand the text",
+        "german": "den Text verstehen"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "The * is here.",
+    "de": "* ist hier.",
+    "more": "Where is the *?",
+    "other": "Wo ist *?",
+    "words": [
+      {
+        "term": "classroom",
+        "german": "das Klassenzimmer",
+        "forms": "Plural · classrooms"
+      },
+      {
+        "term": "gym",
+        "german": "die Turnhalle",
+        "forms": "Plural · gyms"
+      },
+      {
+        "term": "playground",
+        "german": "der Spielplatz",
+        "forms": "Plural · playgrounds"
+      },
+      {
+        "term": "school bus",
+        "german": "der Schulbus",
+        "forms": "Plural · school buses"
+      },
+      {
+        "term": "board",
+        "german": "die Tafel",
+        "forms": "Plural · boards"
+      },
+      {
+        "term": "head teacher",
+        "german": "die Schulleiterin",
+        "forms": "Plural · head teachers"
+      },
+      {
+        "term": "student",
+        "german": "der Schüler",
+        "forms": "Plural · students"
+      },
+      {
+        "term": "test",
+        "german": "der Test",
+        "forms": "Plural · tests"
+      },
+      {
+        "term": "lesson",
+        "german": "die Unterrichtsstunde",
+        "forms": "Plural · lessons"
+      },
+      {
+        "term": "homework",
+        "german": "die Hausaufgabe",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      }
+    ]
+  }
+]

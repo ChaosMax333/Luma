@@ -1,0 +1,237 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "The * is late.",
+    "de": "* hat Verspätung.",
+    "more": "When does the * arrive?",
+    "other": "Wann kommt * an?",
+    "words": [
+      {
+        "term": "tram",
+        "german": "die Straßenbahn",
+        "forms": "Plural · trams"
+      },
+      {
+        "term": "coach",
+        "german": "der Reisebus",
+        "forms": "Plural · coaches"
+      },
+      {
+        "term": "plane",
+        "german": "das Flugzeug",
+        "forms": "Plural · planes"
+      },
+      {
+        "term": "ferry",
+        "german": "die Fähre",
+        "forms": "Plural · ferries"
+      },
+      {
+        "term": "taxi",
+        "german": "das Taxi",
+        "forms": "Plural · taxis"
+      },
+      {
+        "term": "underground train",
+        "german": "die U-Bahn",
+        "forms": "Plural · underground trains"
+      },
+      {
+        "term": "night bus",
+        "german": "der Nachtbus",
+        "forms": "Plural · night buses"
+      },
+      {
+        "term": "express train",
+        "german": "der Schnellzug",
+        "forms": "Plural · express trains"
+      },
+      {
+        "term": "flight",
+        "german": "der Flug",
+        "forms": "Plural · flights"
+      },
+      {
+        "term": "last train",
+        "german": "der letzte Zug",
+        "forms": "Plural · last trains"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "Please wait *.",
+    "de": "Bitte warte *!",
+    "more": "I'll meet you * at six.",
+    "other": "Ich treffe dich um sechs *.",
+    "words": [
+      {
+        "term": "on the platform",
+        "german": "am Bahnsteig"
+      },
+      {
+        "term": "at the bus station",
+        "german": "am Busbahnhof"
+      },
+      {
+        "term": "at the ticket office",
+        "german": "am Fahrkartenschalter"
+      },
+      {
+        "term": "near the entrance",
+        "german": "in der Nähe des Eingangs"
+      },
+      {
+        "term": "in the waiting room",
+        "german": "im Warteraum"
+      },
+      {
+        "term": "by the lift",
+        "german": "beim Aufzug"
+      },
+      {
+        "term": "at the next stop",
+        "german": "an der nächsten Haltestelle"
+      },
+      {
+        "term": "at the crossing",
+        "german": "am Übergang"
+      },
+      {
+        "term": "at the harbour",
+        "german": "am Hafen"
+      },
+      {
+        "term": "at the taxi rank",
+        "german": "am Taxistand"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I have to *.",
+    "de": "Ich muss *.",
+    "more": "Where can I *?",
+    "other": "Wo kann ich *?",
+    "words": [
+      {
+        "term": "buy a ticket",
+        "german": "eine Fahrkarte kaufen"
+      },
+      {
+        "term": "change trains",
+        "german": "umsteigen"
+      },
+      {
+        "term": "get off",
+        "german": "aussteigen",
+        "antonyms": [
+          "get on"
+        ],
+        "alternatives": [
+          "absteigen"
+        ]
+      },
+      {
+        "term": "get on",
+        "german": "einsteigen",
+        "antonyms": [
+          "get off"
+        ]
+      },
+      {
+        "term": "show my ticket",
+        "german": "meine Fahrkarte zeigen"
+      },
+      {
+        "term": "catch the bus",
+        "german": "den Bus erwischen"
+      },
+      {
+        "term": "park my car",
+        "german": "mein Auto parken"
+      },
+      {
+        "term": "find a seat",
+        "german": "einen Platz finden"
+      },
+      {
+        "term": "pick up my bags",
+        "german": "mein Gepäck abholen"
+      },
+      {
+        "term": "change money",
+        "german": "Geld wechseln"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "She asks “*?”",
+    "de": "Sie fragt „*?“",
+    "more": "I need to ask “*?”",
+    "other": "Ich muss fragen „*?“",
+    "words": [
+      {
+        "term": "When do we leave",
+        "german": "Wann fahren wir ab",
+        "example": "When do we leave for York?",
+        "translation": "Wann fahren wir nach York ab?"
+      },
+      {
+        "term": "Is this seat free",
+        "german": "Ist dieser Platz frei",
+        "example": "Excuse me, is this seat free?",
+        "translation": "Entschuldigung, ist dieser Platz frei?"
+      },
+      {
+        "term": "Is it far",
+        "german": "Ist es weit",
+        "example": "Is it far to the bus stop?",
+        "translation": "Ist es weit bis zur Bushaltestelle?"
+      },
+      {
+        "term": "How long does it take",
+        "german": "Wie lange dauert es",
+        "example": "How long does it take by train?",
+        "translation": "Wie lange dauert es mit dem Zug?"
+      },
+      {
+        "term": "Which platform",
+        "german": "Welches Gleis",
+        "example": "Which platform do we need?",
+        "translation": "Welches Gleis brauchen wir?"
+      },
+      {
+        "term": "Where do I change",
+        "german": "Wo muss ich umsteigen",
+        "example": "Where do I change trains?",
+        "translation": "Wo muss ich in einen anderen Zug umsteigen?"
+      },
+      {
+        "term": "Is this the right train",
+        "german": "Ist das der richtige Zug",
+        "example": "Is this the right train for Bristol?",
+        "translation": "Ist das der richtige Zug nach Bristol?"
+      },
+      {
+        "term": "Is there a lift",
+        "german": "Gibt es einen Aufzug",
+        "example": "Is there a lift to the platform?",
+        "translation": "Gibt es einen Aufzug zum Bahnsteig?"
+      },
+      {
+        "term": "Are we there yet",
+        "german": "Sind wir schon da",
+        "example": "Dad, are we there yet?",
+        "translation": "Papa, sind wir schon da?"
+      },
+      {
+        "term": "Can I sit here",
+        "german": "Kann ich hier sitzen",
+        "example": "Can I sit here by the window?",
+        "translation": "Kann ich hier am Fenster sitzen?"
+      }
+    ]
+  }
+]

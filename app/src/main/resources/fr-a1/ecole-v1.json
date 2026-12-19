@@ -1,0 +1,853 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "école",
+   "gender": "f",
+   "article": "l’",
+   "plural": "écoles",
+   "mass": false,
+   "forms": "feminin · Plural · les écoles",
+   "term": "l’école",
+   "german": "die Schule"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Schule.",
+    "target": "Je cherche l’école."
+   },
+   {
+    "source": "Die Schule ist links.",
+    "target": "L’école est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "lycée",
+   "gender": "m",
+   "article": "le",
+   "plural": "lycées",
+   "mass": false,
+   "forms": "maskulin · Plural · les lycées",
+   "term": "le lycée",
+   "german": "das Gymnasium"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Gymnasium.",
+    "target": "Je cherche le lycée."
+   },
+   {
+    "source": "Das Gymnasium ist links.",
+    "target": "Le lycée est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "université",
+   "gender": "f",
+   "article": "l’",
+   "plural": "universités",
+   "mass": false,
+   "forms": "feminin · Plural · les universités",
+   "term": "l’université",
+   "german": "die Universität"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Universität.",
+    "target": "Je cherche l’université."
+   },
+   {
+    "source": "Die Universität ist links.",
+    "target": "L’université est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "classe",
+   "gender": "f",
+   "article": "la",
+   "plural": "classes",
+   "mass": false,
+   "forms": "feminin · Plural · les classes",
+   "term": "la classe",
+   "german": "die Klasse"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Klasse.",
+    "target": "Je cherche la classe."
+   },
+   {
+    "source": "Die Klasse ist links.",
+    "target": "La classe est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bibliothèque",
+   "gender": "f",
+   "article": "la",
+   "plural": "bibliothèques",
+   "mass": false,
+   "forms": "feminin · Plural · les bibliothèques",
+   "term": "la bibliothèque",
+   "german": "die Bibliothek"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Bibliothek.",
+    "target": "Je cherche la bibliothèque."
+   },
+   {
+    "source": "Die Bibliothek ist links.",
+    "target": "La bibliothèque est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cantine",
+   "gender": "f",
+   "article": "la",
+   "plural": "cantines",
+   "mass": false,
+   "forms": "feminin · Plural · les cantines",
+   "term": "la cantine",
+   "german": "die Kantine"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Kantine.",
+    "target": "Je cherche la cantine."
+   },
+   {
+    "source": "Die Kantine ist links.",
+    "target": "La cantine est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cour",
+   "gender": "f",
+   "article": "la",
+   "plural": "cours",
+   "mass": false,
+   "forms": "feminin · Plural · les cours",
+   "term": "la cour",
+   "german": "der Schulhof"
+  },
+  "examples": [
+   {
+    "source": "Ich suche den Schulhof.",
+    "target": "Je cherche la cour."
+   },
+   {
+    "source": "Der Schulhof ist links.",
+    "target": "La cour est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "gymnase",
+   "gender": "m",
+   "article": "le",
+   "plural": "gymnases",
+   "mass": false,
+   "forms": "maskulin · Plural · les gymnases",
+   "term": "le gymnase",
+   "german": "die Sporthalle"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Sporthalle.",
+    "target": "Je cherche le gymnase."
+   },
+   {
+    "source": "Die Sporthalle ist links.",
+    "target": "Le gymnase est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "porte de classe",
+   "gender": "f",
+   "article": "la",
+   "plural": "portes de classe",
+   "mass": false,
+   "forms": "feminin · Plural · les portes de classe",
+   "term": "la porte de classe",
+   "german": "die Klassenzimmertür"
+  },
+  "examples": [
+   {
+    "source": "Ich suche die Klassenzimmertür.",
+    "target": "Je cherche la porte de classe."
+   },
+   {
+    "source": "Die Klassenzimmertür ist links.",
+    "target": "La porte de classe est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bureau",
+   "gender": "m",
+   "article": "le",
+   "plural": "bureaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les bureaux",
+   "term": "le bureau",
+   "german": "das Büro"
+  },
+  "examples": [
+   {
+    "source": "Ich suche das Büro.",
+    "target": "Je cherche le bureau."
+   },
+   {
+    "source": "Das Büro ist links.",
+    "target": "Le bureau est à gauche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "livre",
+   "gender": "m",
+   "article": "le",
+   "plural": "livres",
+   "mass": false,
+   "forms": "maskulin · Plural · les livres",
+   "term": "le livre",
+   "german": "das Buch"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Buch.",
+    "target": "Je prends le livre."
+   },
+   {
+    "source": "Hast du das Buch?",
+    "target": "Tu as le livre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "cahier",
+   "gender": "m",
+   "article": "le",
+   "plural": "cahiers",
+   "mass": false,
+   "forms": "maskulin · Plural · les cahiers",
+   "term": "le cahier",
+   "german": "das Heft"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Heft.",
+    "target": "Je prends le cahier."
+   },
+   {
+    "source": "Hast du das Heft?",
+    "target": "Tu as le cahier ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "stylo",
+   "gender": "m",
+   "article": "le",
+   "plural": "stylos",
+   "mass": false,
+   "forms": "maskulin · Plural · les stylos",
+   "term": "le stylo",
+   "german": "der Kugelschreiber"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Kugelschreiber.",
+    "target": "Je prends le stylo."
+   },
+   {
+    "source": "Hast du den Kugelschreiber?",
+    "target": "Tu as le stylo ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "règle",
+   "gender": "f",
+   "article": "la",
+   "plural": "règles",
+   "mass": false,
+   "forms": "feminin · Plural · les règles",
+   "term": "la règle",
+   "german": "das Lineal"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Lineal.",
+    "target": "Je prends la règle."
+   },
+   {
+    "source": "Hast du das Lineal?",
+    "target": "Tu as la règle ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "dictionnaire",
+   "gender": "m",
+   "article": "le",
+   "plural": "dictionnaires",
+   "mass": false,
+   "forms": "maskulin · Plural · les dictionnaires",
+   "term": "le dictionnaire",
+   "german": "das Wörterbuch"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Wörterbuch.",
+    "target": "Je prends le dictionnaire."
+   },
+   {
+    "source": "Hast du das Wörterbuch?",
+    "target": "Tu as le dictionnaire ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "carte",
+   "gender": "f",
+   "article": "la",
+   "plural": "cartes",
+   "mass": false,
+   "forms": "feminin · Plural · les cartes",
+   "term": "la carte",
+   "german": "die Karte"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Karte.",
+    "target": "Je prends la carte."
+   },
+   {
+    "source": "Hast du die Karte?",
+    "target": "Tu as la carte ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "trousse",
+   "gender": "f",
+   "article": "la",
+   "plural": "trousses",
+   "mass": false,
+   "forms": "feminin · Plural · les trousses",
+   "term": "la trousse",
+   "german": "das Federmäppchen"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Federmäppchen.",
+    "target": "Je prends la trousse."
+   },
+   {
+    "source": "Hast du das Federmäppchen?",
+    "target": "Tu as la trousse ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ordinateur",
+   "gender": "m",
+   "article": "l’",
+   "plural": "ordinateurs",
+   "mass": false,
+   "forms": "maskulin · Plural · les ordinateurs",
+   "term": "l’ordinateur",
+   "german": "der Computer"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Computer.",
+    "target": "Je prends l’ordinateur."
+   },
+   {
+    "source": "Hast du den Computer?",
+    "target": "Tu as l’ordinateur ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "calculatrice",
+   "gender": "f",
+   "article": "la",
+   "plural": "calculatrices",
+   "mass": false,
+   "forms": "feminin · Plural · les calculatrices",
+   "term": "la calculatrice",
+   "german": "der Taschenrechner"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Taschenrechner.",
+    "target": "Je prends la calculatrice."
+   },
+   {
+    "source": "Hast du den Taschenrechner?",
+    "target": "Tu as la calculatrice ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "manuel",
+   "gender": "m",
+   "article": "le",
+   "plural": "manuels",
+   "mass": false,
+   "forms": "maskulin · Plural · les manuels",
+   "term": "le manuel",
+   "german": "das Lehrbuch"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme das Lehrbuch.",
+    "target": "Je prends le manuel."
+   },
+   {
+    "source": "Hast du das Lehrbuch?",
+    "target": "Tu as le manuel ?"
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "le français",
+   "german": "Französisch"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Französisch.",
+    "target": "J’aime le français."
+   },
+   {
+    "source": "Wir lernen Französisch.",
+    "target": "On étudie le français."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "l’anglais",
+   "german": "Englisch"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Englisch.",
+    "target": "J’aime l’anglais."
+   },
+   {
+    "source": "Wir lernen Englisch.",
+    "target": "On étudie l’anglais."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "l’allemand",
+   "german": "Deutsch"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Deutsch.",
+    "target": "J’aime l’allemand."
+   },
+   {
+    "source": "Wir lernen Deutsch.",
+    "target": "On étudie l’allemand."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "les maths",
+   "german": "Mathematik",
+   "synonyms": [
+    "les mathématiques"
+   ],
+   "sentenceAlternatives": [
+    [
+     "J’aime les mathématiques."
+    ],
+    [
+     "On étudie les mathématiques."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich mag Mathematik.",
+    "target": "J’aime les maths."
+   },
+   {
+    "source": "Wir lernen Mathematik.",
+    "target": "On étudie les maths."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "la géographie",
+   "german": "Geografie"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Geografie.",
+    "target": "J’aime la géographie."
+   },
+   {
+    "source": "Wir lernen Geografie.",
+    "target": "On étudie la géographie."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "l’histoire",
+   "german": "Geschichte"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Geschichte.",
+    "target": "J’aime l’histoire."
+   },
+   {
+    "source": "Wir lernen Geschichte.",
+    "target": "On étudie l’histoire."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "la biologie",
+   "german": "Biologie"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Biologie.",
+    "target": "J’aime la biologie."
+   },
+   {
+    "source": "Wir lernen Biologie.",
+    "target": "On étudie la biologie."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "la physique",
+   "german": "Physik"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Physik.",
+    "target": "J’aime la physique."
+   },
+   {
+    "source": "Wir lernen Physik.",
+    "target": "On étudie la physique."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "la chimie",
+   "german": "Chemie"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Chemie.",
+    "target": "J’aime la chimie."
+   },
+   {
+    "source": "Wir lernen Chemie.",
+    "target": "On étudie la chimie."
+   }
+  ]
+ },
+ {
+  "part": "Schulfach",
+  "band": 3,
+  "entry": {
+   "term": "l’espagnol",
+   "german": "Spanisch"
+  },
+  "examples": [
+   {
+    "source": "Ich mag Spanisch.",
+    "target": "J’aime l’espagnol."
+   },
+   {
+    "source": "Wir lernen Spanisch.",
+    "target": "On étudie l’espagnol."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "lire un texte",
+   "german": "einen Text lesen"
+  },
+  "examples": [
+   {
+    "source": "Man muss einen Text lesen.",
+    "target": "Il faut lire un texte."
+   },
+   {
+    "source": "Ich werde einen Text lesen.",
+    "target": "Je vais lire un texte."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "écrire une phrase",
+   "german": "einen Satz schreiben"
+  },
+  "examples": [
+   {
+    "source": "Man muss einen Satz schreiben.",
+    "target": "Il faut écrire une phrase."
+   },
+   {
+    "source": "Ich werde einen Satz schreiben.",
+    "target": "Je vais écrire une phrase."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "poser une question",
+   "german": "eine Frage stellen"
+  },
+  "examples": [
+   {
+    "source": "Man muss eine Frage stellen.",
+    "target": "Il faut poser une question."
+   },
+   {
+    "source": "Ich werde eine Frage stellen.",
+    "target": "Je vais poser une question."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "lever la main",
+   "german": "die Hand heben"
+  },
+  "examples": [
+   {
+    "source": "Man muss die Hand heben.",
+    "target": "Il faut lever la main."
+   },
+   {
+    "source": "Ich werde die Hand heben.",
+    "target": "Je vais lever la main."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "faire les devoirs",
+   "german": "Hausaufgaben machen"
+  },
+  "examples": [
+   {
+    "source": "Man muss Hausaufgaben machen.",
+    "target": "Il faut faire les devoirs."
+   },
+   {
+    "source": "Ich werde Hausaufgaben machen.",
+    "target": "Je vais faire les devoirs."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "répondre au professeur",
+   "german": "dem Lehrer antworten"
+  },
+  "examples": [
+   {
+    "source": "Man muss dem Lehrer antworten.",
+    "target": "Il faut répondre au professeur."
+   },
+   {
+    "source": "Ich werde dem Lehrer antworten.",
+    "target": "Je vais répondre au professeur."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "écouter un dialogue",
+   "german": "einen Dialog anhören"
+  },
+  "examples": [
+   {
+    "source": "Man muss einen Dialog anhören.",
+    "target": "Il faut écouter un dialogue."
+   },
+   {
+    "source": "Ich werde einen Dialog anhören.",
+    "target": "Je vais écouter un dialogue."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "apprendre par cœur",
+   "german": "auswendig lernen"
+  },
+  "examples": [
+   {
+    "source": "Man muss auswendig lernen.",
+    "target": "Il faut apprendre par cœur."
+   },
+   {
+    "source": "Ich werde auswendig lernen.",
+    "target": "Je vais apprendre par cœur."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "passer un examen",
+   "german": "eine Prüfung ablegen"
+  },
+  "examples": [
+   {
+    "source": "Man muss eine Prüfung ablegen.",
+    "target": "Il faut passer un examen."
+   },
+   {
+    "source": "Ich werde eine Prüfung ablegen.",
+    "target": "Je vais passer un examen."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre des notes",
+   "german": "Notizen machen"
+  },
+  "examples": [
+   {
+    "source": "Man muss Notizen machen.",
+    "target": "Il faut prendre des notes."
+   },
+   {
+    "source": "Ich werde Notizen machen.",
+    "target": "Je vais prendre des notes."
+   }
+  ]
+ }
+]

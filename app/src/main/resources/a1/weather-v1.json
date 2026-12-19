@@ -1,0 +1,235 @@
+[
+  {
+    "pos": "Adjektiv",
+    "en": "It's *.",
+    "de": "Es ist *.",
+    "more": "Is it often * here in May?",
+    "other": "Ist es hier im Mai oft *?",
+    "words": [
+      {
+        "term": "sunny",
+        "german": "sonnig"
+      },
+      {
+        "term": "windy",
+        "german": "windig"
+      },
+      {
+        "term": "cloudy",
+        "german": "bewölkt"
+      },
+      {
+        "term": "rainy",
+        "german": "regnerisch"
+      },
+      {
+        "term": "foggy",
+        "german": "neblig"
+      },
+      {
+        "term": "snowy",
+        "german": "verschneit"
+      },
+      {
+        "term": "hot",
+        "german": "heiß",
+        "antonyms": [
+          "cold"
+        ]
+      },
+      {
+        "term": "warm",
+        "german": "warm",
+        "antonyms": [
+          "cool"
+        ]
+      },
+      {
+        "term": "cool",
+        "german": "kühl",
+        "antonyms": [
+          "warm"
+        ]
+      },
+      {
+        "term": "cold",
+        "german": "kalt",
+        "antonyms": [
+          "hot"
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Zeitangabe",
+    "en": "We travel *.",
+    "de": "Wir reisen *.",
+    "more": "The school is closed *.",
+    "other": "Die Schule ist * geschlossen.",
+    "words": [
+      {
+        "term": "in spring",
+        "german": "im Frühling"
+      },
+      {
+        "term": "in summer",
+        "german": "im Sommer"
+      },
+      {
+        "term": "in autumn",
+        "german": "im Herbst",
+        "synonyms": [
+          "in fall"
+        ],
+        "sentenceAlternatives": [
+          [
+            "We travel in fall."
+          ],
+          [
+            "The school is closed in fall."
+          ]
+        ]
+      },
+      {
+        "term": "in winter",
+        "german": "im Winter"
+      },
+      {
+        "term": "in January",
+        "german": "im Januar"
+      },
+      {
+        "term": "in February",
+        "german": "im Februar"
+      },
+      {
+        "term": "in March",
+        "german": "im März"
+      },
+      {
+        "term": "in April",
+        "german": "im April"
+      },
+      {
+        "term": "in May",
+        "german": "im Mai"
+      },
+      {
+        "term": "in June",
+        "german": "im Juni"
+      }
+    ]
+  },
+  {
+    "pos": "Zeitangabe",
+    "en": "The course starts *.",
+    "de": "Der Kurs beginnt *.",
+    "more": "Are you coming back *?",
+    "other": "Kommst du * zurück?",
+    "words": [
+      {
+        "term": "in July",
+        "german": "im Juli"
+      },
+      {
+        "term": "in August",
+        "german": "im August"
+      },
+      {
+        "term": "in September",
+        "german": "im September"
+      },
+      {
+        "term": "in October",
+        "german": "im Oktober"
+      },
+      {
+        "term": "in November",
+        "german": "im November"
+      },
+      {
+        "term": "in December",
+        "german": "im Dezember"
+      },
+      {
+        "term": "next year",
+        "german": "nächstes Jahr"
+      },
+      {
+        "term": "next weekend",
+        "german": "nächstes Wochenende"
+      },
+      {
+        "term": "in two weeks",
+        "german": "in zwei Wochen"
+      },
+      {
+        "term": "this week",
+        "german": "diese Woche"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Look at the *!",
+    "de": "Schau dir * an!",
+    "more": "Can you see the * from here?",
+    "other": "Kannst du von hier aus * sehen?",
+    "words": [
+      {
+        "term": "sun",
+        "german": "die Sonne"
+      },
+      {
+        "term": "moon",
+        "german": "der Mond",
+        "translation": "Schau dir den Mond an!",
+        "other": "Kannst du von hier aus den Mond sehen?"
+      },
+      {
+        "term": "sky",
+        "german": "der Himmel",
+        "translation": "Schau dir den Himmel an!",
+        "other": "Kannst du von hier aus den Himmel sehen?"
+      },
+      {
+        "term": "clouds",
+        "german": "die Wolken",
+        "forms": "Singular · cloud"
+      },
+      {
+        "term": "rainbow",
+        "german": "der Regenbogen",
+        "translation": "Schau dir den Regenbogen an!",
+        "other": "Kannst du von hier aus den Regenbogen sehen?"
+      },
+      {
+        "term": "snow",
+        "german": "der Schnee",
+        "translation": "Schau dir den Schnee an!",
+        "other": "Kannst du von hier aus den Schnee sehen?"
+      },
+      {
+        "term": "ice",
+        "german": "das Eis"
+      },
+      {
+        "term": "rain",
+        "german": "der Regen",
+        "translation": "Schau dir den Regen an!",
+        "other": "Kannst du von hier aus den Regen sehen?"
+      },
+      {
+        "term": "fog",
+        "german": "der Nebel",
+        "translation": "Schau dir den Nebel an!",
+        "other": "Kannst du von hier aus den Nebel sehen?"
+      },
+      {
+        "term": "stars",
+        "german": "die Sterne",
+        "forms": "Singular · star"
+      }
+    ]
+  }
+]

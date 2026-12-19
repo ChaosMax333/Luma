@@ -1,0 +1,671 @@
+[
+  {
+    "id": "greet",
+    "title": "Erste Begegnungen",
+    "rule": "be",
+    "scene": "hello",
+    "passage": "Hi, I'm Amy. This is my friend Jay. We live in York but our school is in Leeds.",
+    "question": "Wo wohnen die beiden?",
+    "answer": "York",
+    "choices": [
+      "York",
+      "Leeds",
+      "London"
+    ],
+    "reason": "Live in nennt den Wohnort. School bezieht sich auf Leeds.",
+    "prompt": "Begrüße jemanden und stell dich als Max vor.",
+    "hint": "Ein Gruß und dein Name genügen. Nutze eine Form von be oder name.",
+    "answers": [
+      "Hi, I'm Max.",
+      "Hello, my name is Max.",
+      "Hi, my name is Max.",
+      "Hello, I'm Max.",
+      "Hi, Max here."
+    ],
+    "distractors": [
+      "Hi, I'm Ben.",
+      "Goodbye, Max."
+    ]
+  },
+  {
+    "id": "people",
+    "title": "Familie und Freunde",
+    "rule": "possessive",
+    "scene": "hello",
+    "passage": "Tom and Sara have two children. Lily is six. Her brother Ben is eight. Their grandma lives next door.",
+    "question": "Wer wohnt nebenan?",
+    "answer": "die Großmutter",
+    "choices": [
+      "die Großmutter",
+      "der Bruder",
+      "die Enkelin"
+    ],
+    "reason": "Their grandma steht für die Großmutter der Kinder.",
+    "prompt": "Sag, dass du zwei Brüder hast.",
+    "hint": "Du kannst have oder have got verwenden.",
+    "answers": [
+      "I have two brothers.",
+      "I've got two brothers.",
+      "I have 2 brothers.",
+      "I've got 2 brothers."
+    ],
+    "distractors": [
+      "I have two sisters.",
+      "I have one brother."
+    ]
+  },
+  {
+    "id": "time",
+    "title": "Zahlen und Uhrzeiten",
+    "rule": "plural",
+    "scene": "meeting",
+    "passage": "The lesson starts at nine. Be there ten minutes early. The door opens at half past eight.",
+    "question": "Wann sollst du da sein?",
+    "answer": "8:50",
+    "choices": [
+      "8:50",
+      "9:10",
+      "8:30"
+    ],
+    "reason": "Zehn Minuten vor neun ist 8:50.",
+    "prompt": "Nenne als Uhrzeit halb acht.",
+    "hint": "Im Englischen sind dreißig Minuten nach sieben vergangen.",
+    "answers": [
+      "It's half past seven.",
+      "It is seven thirty.",
+      "Half past seven.",
+      "Seven thirty.",
+      "It's 7:30."
+    ],
+    "distractors": [
+      "It's half past eight.",
+      "It's quarter past seven."
+    ]
+  },
+  {
+    "id": "colours",
+    "title": "Farben und Formen",
+    "rule": "article",
+    "scene": "return",
+    "passage": "I have a yellow bag with a silver star. Sam has a grey bag with a yellow star. We both have black shoes.",
+    "question": "Welche Farbe hat Sams Tasche?",
+    "answer": "grau",
+    "choices": [
+      "grau",
+      "gelb",
+      "schwarz"
+    ],
+    "reason": "Grey bag bezeichnet Sams graue Tasche.",
+    "prompt": "Bitte im Laden um die gelbe Tasche.",
+    "hint": "Du kannst mit einer höflichen Frage oder einer kurzen Bitte bestellen.",
+    "answers": [
+      "I'd like the yellow bag, please.",
+      "Can I have the yellow bag, please?",
+      "The yellow bag, please.",
+      "Could I get the yellow bag, please?"
+    ],
+    "distractors": [
+      "The pink bag, please.",
+      "Can I have the yellow hat?"
+    ]
+  },
+  {
+    "id": "food",
+    "title": "Essen und Trinken",
+    "rule": "countable",
+    "scene": "cafe",
+    "passage": "The café has tea, coffee and apple juice. Our breakfast comes with a hot drink. Juice costs extra.",
+    "question": "Was kostet zusätzlich?",
+    "answer": "Apfelsaft",
+    "choices": [
+      "Apfelsaft",
+      "Tee",
+      "Kaffee"
+    ],
+    "reason": "Juice costs extra nennt den Aufpreis.",
+    "prompt": "Bestelle höflich einen Kaffee.",
+    "hint": "Eine kurze Bestellung mit please oder eine höfliche Frage reicht.",
+    "answers": [
+      "I would like a coffee, please.",
+      "Can I have a coffee, please?",
+      "A coffee, please.",
+      "Could I get a coffee, please?"
+    ],
+    "distractors": [
+      "I'd like a tea, please.",
+      "I don't want any coffee."
+    ]
+  },
+  {
+    "id": "kitchen",
+    "title": "Kochen und Gastronomie",
+    "rule": "imperative",
+    "scene": "lunch",
+    "passage": "Wash the tomatoes first. Then cut them into small pieces. Add salt at the end. You don't need any sugar.",
+    "question": "Was kommt zuletzt dazu?",
+    "answer": "Salz",
+    "choices": [
+      "Salz",
+      "Zucker",
+      "Wasser"
+    ],
+    "reason": "At the end bedeutet am Ende.",
+    "prompt": "Bitte höflich um die Speisekarte.",
+    "hint": "Die Speisekarte heißt menu. Verwende eine Bitte oder Frage.",
+    "answers": [
+      "The menu, please.",
+      "Could I see the menu, please?",
+      "Can I have the menu?",
+      "Could you bring me the menu?",
+      "May I see the menu?"
+    ],
+    "distractors": [
+      "The bill, please.",
+      "Could I have some water?"
+    ]
+  },
+  {
+    "id": "shop",
+    "title": "Einkaufen und Preise",
+    "rule": "someany",
+    "scene": "market",
+    "passage": "A pen costs two pounds and a notebook costs three. You buy two pens and one notebook. You pay with ten pounds.",
+    "question": "Wie viel Wechselgeld bekommst du?",
+    "answer": "drei Pfund",
+    "choices": [
+      "drei Pfund",
+      "vier Pfund",
+      "sieben Pfund"
+    ],
+    "reason": "Zwei Stifte und ein Heft kosten sieben Pfund.",
+    "prompt": "Frage nach dem Preis einer Tasche, auf die du zeigst.",
+    "hint": "Wie viel heißt how much. Du kannst nach dem Preis oder den Kosten fragen.",
+    "answers": [
+      "How much is this bag?",
+      "How much does this bag cost?",
+      "What's the price of this bag?",
+      "How much for this bag?"
+    ],
+    "distractors": [
+      "Where is my bag?",
+      "How much is this hat?"
+    ]
+  },
+  {
+    "id": "clothes",
+    "title": "Kleidung und Größe",
+    "rule": "continuous",
+    "scene": "return",
+    "passage": "I usually wear jeans to school. Today I'm wearing a blue dress for the school concert. My red jacket is in my bag.",
+    "question": "Was trägt die Person heute beim Konzert?",
+    "answer": "ein blaues Kleid",
+    "choices": [
+      "ein blaues Kleid",
+      "eine rote Jacke",
+      "eine Jeans"
+    ],
+    "reason": "Today und die Verlaufsform beschreiben den heutigen Anlass.",
+    "prompt": "Sag, dass du gerade ein weißes T-Shirt trägst.",
+    "hint": "Das geschieht jetzt. Verwende eine Form von be mit der ing-Form von wear.",
+    "answers": [
+      "I'm wearing a white T-shirt.",
+      "I am wearing a white T-shirt right now.",
+      "I'm wearing a white T-shirt now."
+    ],
+    "distractors": [
+      "I'm wearing a blue T-shirt.",
+      "I'm wearing a white skirt."
+    ]
+  },
+  {
+    "id": "weather",
+    "title": "Wetter und Jahreszeiten",
+    "rule": "there",
+    "scene": "trip",
+    "passage": "It is sunny this morning. It usually rains in the afternoon, so take a coat. The evening will be dry.",
+    "question": "Wann regnet es hier oft?",
+    "answer": "nachmittags",
+    "choices": [
+      "nachmittags",
+      "morgens",
+      "abends"
+    ],
+    "reason": "Usually bedeutet normalerweise.",
+    "prompt": "Frage nach dem heutigen Wetter.",
+    "hint": "Du kannst mit What oder How beginnen.",
+    "answers": [
+      "What's the weather like today?",
+      "How's the weather today?",
+      "How is the weather today?",
+      "What is the weather like today?"
+    ],
+    "distractors": [
+      "What's the weather like tomorrow?",
+      "What time is it?"
+    ]
+  },
+  {
+    "id": "home",
+    "title": "Wohnen und Haushalt",
+    "rule": "there",
+    "scene": "checkin",
+    "passage": "Our flat has two bedrooms and a small kitchen. There is a balcony next to the kitchen. The bathroom is opposite my bedroom.",
+    "question": "Was liegt neben der Küche?",
+    "answer": "der Balkon",
+    "choices": [
+      "der Balkon",
+      "das Bad",
+      "das Schlafzimmer"
+    ],
+    "reason": "Next to heißt neben. Opposite bedeutet gegenüber.",
+    "prompt": "Sag mit there is, dass es in der Küche einen Tisch gibt.",
+    "hint": "Nutze die Einzahl und einen unbestimmten Artikel.",
+    "answers": [
+      "There is a table in the kitchen.",
+      "There's a table in the kitchen."
+    ],
+    "distractors": [
+      "There is a table in the garden.",
+      "There are two tables in the kitchen."
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Schule und Lernen",
+    "rule": "can",
+    "scene": "clarify",
+    "passage": "Our first class is at eight. We have maths before lunch. In the afternoon, we have sport and then English.",
+    "question": "Welches Fach kommt direkt nach Sport?",
+    "answer": "Englisch",
+    "choices": [
+      "Englisch",
+      "Mathe",
+      "Kunst"
+    ],
+    "reason": "Then bezeichnet hier die nächste Stunde.",
+    "prompt": "Bitte jemanden höflich, das zu wiederholen.",
+    "hint": "Eine kurze Frage mit can oder could passt gut.",
+    "answers": [
+      "Could you repeat that, please?",
+      "Can you say that again, please?",
+      "Could you say that again?",
+      "Can you repeat that?",
+      "Once more, please."
+    ],
+    "distractors": [
+      "Could you write that down?",
+      "Can I say that again?"
+    ]
+  },
+  {
+    "id": "work",
+    "title": "Arbeit und Beruf",
+    "rule": "present",
+    "scene": "meeting",
+    "passage": "Zoe works in a hotel. She starts at six and finishes at two. Her brother works in a restaurant in the evening.",
+    "question": "Wo arbeitet Zoe?",
+    "answer": "in einem Hotel",
+    "choices": [
+      "in einem Hotel",
+      "in einem Restaurant",
+      "in einer Schule"
+    ],
+    "reason": "Der zweite Arbeitsort gehört zu Zoes Bruder.",
+    "prompt": "Sag, dass deine Schwester in einem Restaurant arbeitet.",
+    "hint": "Bei einer einzelnen Person brauchst du eine besondere Verbendung.",
+    "answers": [
+      "My sister works in a restaurant.",
+      "My sister works at a restaurant."
+    ],
+    "distractors": [
+      "My sister works in a hotel.",
+      "My brother works in a restaurant."
+    ]
+  },
+  {
+    "id": "body",
+    "title": "Körper und Gesundheit",
+    "rule": "have",
+    "scene": "clarify",
+    "passage": "I have a headache and a cold. My doctor is free at ten. My sister has a dentist's appointment at eleven.",
+    "question": "Wann ist ein Arzttermin für mich möglich?",
+    "answer": "um zehn",
+    "choices": [
+      "um zehn",
+      "um elf",
+      "um neun"
+    ],
+    "reason": "My doctor is free heißt, dass mein Arzt Zeit hat.",
+    "prompt": "Sag, dass du Kopfschmerzen hast.",
+    "hint": "Für Kopfschmerzen verwendest du have mit einem unbestimmten Artikel.",
+    "answers": [
+      "I have a headache.",
+      "I've got a headache.",
+      "My head hurts."
+    ],
+    "distractors": [
+      "I have a cold.",
+      "My back hurts."
+    ]
+  },
+  {
+    "id": "fun",
+    "title": "Freizeit und Sport",
+    "rule": "frequency",
+    "scene": "cinema",
+    "passage": "On Fridays we often go to the cinema. This Friday the cinema is closed, so we're playing football in the park.",
+    "question": "Was macht die Gruppe diesen Freitag?",
+    "answer": "Fußball spielen",
+    "choices": [
+      "Fußball spielen",
+      "ins Kino gehen",
+      "schwimmen"
+    ],
+    "reason": "This Friday leitet die Ausnahme ein.",
+    "prompt": "Lade einen Freund für heute Abend ins Kino ein.",
+    "hint": "Schlage eine gemeinsame Aktivität mit einer Frage vor.",
+    "answers": [
+      "Would you like to go to the cinema tonight?",
+      "Shall we go to the cinema tonight?",
+      "Do you want to go to the movies tonight?",
+      "Let's go to the cinema tonight."
+    ],
+    "distractors": [
+      "Let's go to the cinema tomorrow.",
+      "Let's go swimming tonight."
+    ]
+  },
+  {
+    "id": "animals",
+    "title": "Tiere und Natur",
+    "rule": "plural",
+    "scene": "trip",
+    "passage": "On the farm there are six sheep and two horses. A little goat is next to the big tree. The cows are in the field.",
+    "question": "Welches Tier steht beim Baum?",
+    "answer": "eine Ziege",
+    "choices": [
+      "eine Ziege",
+      "ein Pferd",
+      "ein Schaf"
+    ],
+    "reason": "A little goat bedeutet eine kleine Ziege.",
+    "prompt": "Sag, dass es auf dem Bauernhof zwei Pferde gibt.",
+    "hint": "Verwende there are mit einer Zahl und einem Nomen im Plural.",
+    "answers": [
+      "There are two horses on the farm.",
+      "On the farm there are two horses."
+    ],
+    "distractors": [
+      "There are three horses on the farm.",
+      "There are two cows on the farm."
+    ]
+  },
+  {
+    "id": "travel",
+    "title": "Reisen und Urlaub",
+    "rule": "can",
+    "scene": "checkin",
+    "passage": "We arrive at the hotel on Tuesday. Our room is ready after three. We can leave our bags at reception before then.",
+    "question": "Wo dürfen die Taschen vorher bleiben?",
+    "answer": "an der Rezeption",
+    "choices": [
+      "an der Rezeption",
+      "am Strand",
+      "im Zimmer"
+    ],
+    "reason": "At reception gibt den Ort an.",
+    "prompt": "Bitte um ein Zimmer für zwei Personen.",
+    "hint": "Ein Doppelzimmer ist eine mögliche Formulierung.",
+    "answers": [
+      "A room for two, please.",
+      "I'd like a double room, please.",
+      "Can we have a room for two?",
+      "Could we have a double room?"
+    ],
+    "distractors": [
+      "A table for two, please.",
+      "A single room for one, please."
+    ]
+  },
+  {
+    "id": "transport",
+    "title": "Bus und Bahn",
+    "rule": "negative",
+    "scene": "ticket",
+    "passage": "The next train to Bristol leaves from platform five at 9:15. The bus leaves at nine but takes an hour longer.",
+    "question": "Von welchem Gleis fährt der Zug?",
+    "answer": "Gleis fünf",
+    "choices": [
+      "Gleis fünf",
+      "Gleis neun",
+      "Gleis eins"
+    ],
+    "reason": "Platform five bezeichnet das Gleis.",
+    "prompt": "Bitte um eine einfache Fahrkarte nach London.",
+    "hint": "Eine einfache Fahrt heißt single oder one-way.",
+    "answers": [
+      "A single ticket to London, please.",
+      "I'd like a one-way ticket to London.",
+      "Can I have a single to London?",
+      "A one-way ticket to London, please."
+    ],
+    "distractors": [
+      "A return ticket to London, please.",
+      "A single ticket to Oxford, please."
+    ]
+  },
+  {
+    "id": "town",
+    "title": "Wege durch die Stadt",
+    "rule": "preposition",
+    "scene": "way",
+    "passage": "Walk past the bank. Turn left at the traffic lights. The bookshop is next to the cinema, opposite the park.",
+    "question": "Was liegt der Buchhandlung gegenüber?",
+    "answer": "der Park",
+    "choices": [
+      "der Park",
+      "die Bank",
+      "das Kino"
+    ],
+    "reason": "Opposite beschreibt die andere Straßenseite.",
+    "prompt": "Frage höflich nach dem Weg zum Bahnhof.",
+    "hint": "Frage nach dem Ort oder danach, wie du dorthin kommst.",
+    "answers": [
+      "Where is the station, please?",
+      "Can you tell me where the station is?",
+      "How do I get to the station?",
+      "Could you tell me the way to the station?",
+      "Excuse me, where is the station?"
+    ],
+    "distractors": [
+      "Where is the hotel, please?",
+      "What time is the next train?"
+    ]
+  },
+  {
+    "id": "tech",
+    "title": "Computer und Technik",
+    "rule": "imperative",
+    "scene": "setup",
+    "passage": "To join the class, open the email and click the link. You can listen without a camera. Please turn off your microphone first.",
+    "question": "Was sollst du ausschalten?",
+    "answer": "das Mikrofon",
+    "choices": [
+      "das Mikrofon",
+      "den Bildschirm",
+      "die Kamera"
+    ],
+    "reason": "Turn off your microphone ist eine Aufforderung.",
+    "prompt": "Bitte um das WLAN-Passwort.",
+    "hint": "Du kannst nach dem Passwort fragen oder höflich darum bitten.",
+    "answers": [
+      "What's the Wi-Fi password?",
+      "Can I have the Wi-Fi password, please?",
+      "The Wi-Fi password, please.",
+      "Could you tell me the Wi-Fi password?"
+    ],
+    "distractors": [
+      "Is there Wi-Fi here?",
+      "Can I have your phone number?"
+    ]
+  },
+  {
+    "id": "feelings",
+    "title": "Gefühle und Eigenschaften",
+    "rule": "be",
+    "scene": "hello",
+    "passage": "Tom is excited about his first day at school. Jo is worried about the bus. Their dad is calm and offers to walk with them.",
+    "question": "Wer macht sich Sorgen?",
+    "answer": "Jo",
+    "choices": [
+      "Jo",
+      "Tom",
+      "der Vater"
+    ],
+    "reason": "Worried beschreibt die Sorge um den Bus.",
+    "prompt": "Sag, dass du heute sehr müde bist.",
+    "hint": "Nutze be und ein Wort zur Verstärkung.",
+    "answers": [
+      "I'm very tired today.",
+      "Today I am very tired.",
+      "I'm really tired today.",
+      "I feel very tired today."
+    ],
+    "distractors": [
+      "I'm very hungry today.",
+      "I was very tired yesterday."
+    ]
+  },
+  {
+    "id": "routine",
+    "title": "Ein ganz normaler Tag",
+    "rule": "frequency",
+    "scene": "meeting",
+    "passage": "I usually get up at seven. On Fridays I get up at six because my bus leaves at seven. I have breakfast at work.",
+    "question": "Wann stehe ich freitags auf?",
+    "answer": "um sechs",
+    "choices": [
+      "um sechs",
+      "um sieben",
+      "um acht"
+    ],
+    "reason": "On Fridays beschreibt eine Ausnahme vom normalen Tagesablauf.",
+    "prompt": "Sag, dass du normalerweise um sieben aufstehst.",
+    "hint": "Setze usually vor das Hauptverb. Die Uhrzeit steht oft am Ende.",
+    "answers": [
+      "I usually get up at seven.",
+      "I usually get up at seven o'clock.",
+      "Usually I get up at seven.",
+      "I normally get up at seven.",
+      "I usually get up at 7."
+    ],
+    "distractors": [
+      "I usually go to bed at seven.",
+      "I normally get up at eight."
+    ]
+  },
+  {
+    "id": "verbs",
+    "title": "Häufige Verben",
+    "rule": "present",
+    "scene": "play",
+    "passage": "My brother plays tennis on Tuesdays. I don't play tennis. I swim on Tuesdays and run on Saturdays.",
+    "question": "Was mache ich dienstags?",
+    "answer": "schwimmen",
+    "choices": [
+      "schwimmen",
+      "Tennis spielen",
+      "laufen"
+    ],
+    "reason": "I swim on Tuesdays nennt die Tätigkeit des Erzählers.",
+    "prompt": "Sag, dass dein Bruder keinen Kaffee mag.",
+    "hint": "Bei he und my brother brauchst du does in der Verneinung.",
+    "answers": [
+      "My brother doesn't like coffee.",
+      "My brother does not like coffee."
+    ],
+    "distractors": [
+      "My brother likes coffee.",
+      "My sister doesn't like coffee."
+    ]
+  },
+  {
+    "id": "questions",
+    "title": "Fragen und kurze Antworten",
+    "rule": "negative",
+    "scene": "clarify",
+    "passage": "When does the library open? At ten. Where is it? Next to the bank. Who works there? My mother.",
+    "question": "Welche Antwort gibt einen Ort an?",
+    "answer": "Next to the bank.",
+    "choices": [
+      "Next to the bank.",
+      "At ten.",
+      "My mother."
+    ],
+    "reason": "Where fragt nach einem Ort.",
+    "prompt": "Frage dein Gegenüber, wo es wohnt.",
+    "hint": "Beginne mit einem Ortsfragewort. Im Simple Present folgt do.",
+    "answers": [
+      "Where do you live?",
+      "Where do you live now?"
+    ],
+    "distractors": [
+      "Where do you work?",
+      "Where are you from?"
+    ]
+  },
+  {
+    "id": "position",
+    "title": "Orte und Präpositionen",
+    "rule": "preposition",
+    "scene": "way",
+    "passage": "The blue book is on the table. The red book is under the chair. My keys are in the blue bag next to the window.",
+    "question": "Wo sind die Schlüssel?",
+    "answer": "in der blauen Tasche",
+    "choices": [
+      "in der blauen Tasche",
+      "auf dem Tisch",
+      "unter dem Stuhl"
+    ],
+    "reason": "In the blue bag ist die genaue Ortsangabe.",
+    "prompt": "Sag, dass die Katze unter dem Tisch ist.",
+    "hint": "Nenne zuerst die Katze und dann ihre Position.",
+    "answers": [
+      "The cat is under the table.",
+      "The cat's under the table.",
+      "The cat is underneath the table."
+    ],
+    "distractors": [
+      "The cat is on the table.",
+      "The dog is under the table."
+    ]
+  },
+  {
+    "id": "everyday",
+    "title": "Bitten und Absprachen",
+    "rule": "order",
+    "scene": "meeting",
+    "passage": "Let's meet at the café at four. If it is closed, wait for me outside the bookshop. Bring your umbrella because it may rain.",
+    "question": "Wohin gehst du, wenn das Café geschlossen ist?",
+    "answer": "vor die Buchhandlung",
+    "choices": [
+      "vor die Buchhandlung",
+      "in die Bibliothek",
+      "zum Bahnhof"
+    ],
+    "reason": "Outside the bookshop bedeutet vor der Buchhandlung.",
+    "prompt": "Schlage ein Treffen um vier Uhr vor.",
+    "hint": "Nutze einen Vorschlag mit Let’s oder eine kurze Frage.",
+    "answers": [
+      "Let's meet at four.",
+      "How about four?",
+      "Shall we meet at four?",
+      "Can we meet at four o'clock?",
+      "Let's meet at 4."
+    ],
+    "distractors": [
+      "Let's meet at five.",
+      "How about six?"
+    ]
+  }
+]

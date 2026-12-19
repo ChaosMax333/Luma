@@ -1,0 +1,842 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "tête",
+   "gender": "f",
+   "article": "la",
+   "plural": "têtes",
+   "mass": false,
+   "forms": "feminin · Plural · les têtes",
+   "term": "la tête",
+   "german": "der Kopf"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Kopf auf der Zeichnung.",
+    "target": "Montre-moi la tête sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Kopf.",
+    "target": "Je dessine la tête."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "visage",
+   "gender": "m",
+   "article": "le",
+   "plural": "visages",
+   "mass": false,
+   "forms": "maskulin · Plural · les visages",
+   "term": "le visage",
+   "german": "das Gesicht"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir das Gesicht auf der Zeichnung.",
+    "target": "Montre-moi le visage sur le dessin."
+   },
+   {
+    "source": "Ich zeichne das Gesicht.",
+    "target": "Je dessine le visage."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "nez",
+   "gender": "m",
+   "article": "le",
+   "plural": "nez",
+   "mass": false,
+   "forms": "maskulin · Plural · les nez",
+   "term": "le nez",
+   "german": "die Nase"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir die Nase auf der Zeichnung.",
+    "target": "Montre-moi le nez sur le dessin."
+   },
+   {
+    "source": "Ich zeichne die Nase.",
+    "target": "Je dessine le nez."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bouche",
+   "gender": "f",
+   "article": "la",
+   "plural": "bouches",
+   "mass": false,
+   "forms": "feminin · Plural · les bouches",
+   "term": "la bouche",
+   "german": "der Mund"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Mund auf der Zeichnung.",
+    "target": "Montre-moi la bouche sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Mund.",
+    "target": "Je dessine la bouche."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "oreille",
+   "gender": "f",
+   "article": "l’",
+   "plural": "oreilles",
+   "mass": false,
+   "forms": "feminin · Plural · les oreilles",
+   "term": "l’oreille",
+   "german": "das Ohr"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir das Ohr auf der Zeichnung.",
+    "target": "Montre-moi l’oreille sur le dessin."
+   },
+   {
+    "source": "Ich zeichne das Ohr.",
+    "target": "Je dessine l’oreille."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "œil",
+   "gender": "m",
+   "article": "l’",
+   "plural": "yeux",
+   "mass": false,
+   "forms": "maskulin · Plural · les yeux",
+   "term": "l’œil",
+   "german": "das Auge"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir das Auge auf der Zeichnung.",
+    "target": "Montre-moi l’œil sur le dessin."
+   },
+   {
+    "source": "Ich zeichne das Auge.",
+    "target": "Je dessine l’œil."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "dent",
+   "gender": "f",
+   "article": "la",
+   "plural": "dents",
+   "mass": false,
+   "forms": "feminin · Plural · les dents",
+   "term": "la dent",
+   "german": "der Zahn"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Zahn auf der Zeichnung.",
+    "target": "Montre-moi la dent sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Zahn.",
+    "target": "Je dessine la dent."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cou",
+   "gender": "m",
+   "article": "le",
+   "plural": "cous",
+   "mass": false,
+   "forms": "maskulin · Plural · les cous",
+   "term": "le cou",
+   "german": "der Hals"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Hals auf der Zeichnung.",
+    "target": "Montre-moi le cou sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Hals.",
+    "target": "Je dessine le cou."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "dos",
+   "gender": "m",
+   "article": "le",
+   "plural": "dos",
+   "mass": false,
+   "forms": "maskulin · Plural · les dos",
+   "term": "le dos",
+   "german": "der Rücken"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Rücken auf der Zeichnung.",
+    "target": "Montre-moi le dos sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Rücken.",
+    "target": "Je dessine le dos."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "ventre",
+   "gender": "m",
+   "article": "le",
+   "plural": "ventres",
+   "mass": false,
+   "forms": "maskulin · Plural · les ventres",
+   "term": "le ventre",
+   "german": "der Bauch"
+  },
+  "examples": [
+   {
+    "source": "Zeig mir den Bauch auf der Zeichnung.",
+    "target": "Montre-moi le ventre sur le dessin."
+   },
+   {
+    "source": "Ich zeichne den Bauch.",
+    "target": "Je dessine le ventre."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "bras",
+   "gender": "m",
+   "article": "le",
+   "plural": "bras",
+   "mass": false,
+   "forms": "maskulin · Plural · les bras",
+   "term": "le bras",
+   "german": "der Arm"
+  },
+  "examples": [
+   {
+    "source": "Der Arm ist auf dem Foto.",
+    "target": "Le bras est sur la photo."
+   },
+   {
+    "source": "Siehst du den Arm?",
+    "target": "Tu vois le bras ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "main",
+   "gender": "f",
+   "article": "la",
+   "plural": "mains",
+   "mass": false,
+   "forms": "feminin · Plural · les mains",
+   "term": "la main",
+   "german": "die Hand"
+  },
+  "examples": [
+   {
+    "source": "Die Hand ist auf dem Foto.",
+    "target": "La main est sur la photo."
+   },
+   {
+    "source": "Siehst du die Hand?",
+    "target": "Tu vois la main ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "doigt",
+   "gender": "m",
+   "article": "le",
+   "plural": "doigts",
+   "mass": false,
+   "forms": "maskulin · Plural · les doigts",
+   "term": "le doigt",
+   "german": "der Finger"
+  },
+  "examples": [
+   {
+    "source": "Der Finger ist auf dem Foto.",
+    "target": "Le doigt est sur la photo."
+   },
+   {
+    "source": "Siehst du den Finger?",
+    "target": "Tu vois le doigt ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "jambe",
+   "gender": "f",
+   "article": "la",
+   "plural": "jambes",
+   "mass": false,
+   "forms": "feminin · Plural · les jambes",
+   "term": "la jambe",
+   "german": "das Bein"
+  },
+  "examples": [
+   {
+    "source": "Das Bein ist auf dem Foto.",
+    "target": "La jambe est sur la photo."
+   },
+   {
+    "source": "Siehst du das Bein?",
+    "target": "Tu vois la jambe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pied",
+   "gender": "m",
+   "article": "le",
+   "plural": "pieds",
+   "mass": false,
+   "forms": "maskulin · Plural · les pieds",
+   "term": "le pied",
+   "german": "der Fuß"
+  },
+  "examples": [
+   {
+    "source": "Der Fuß ist auf dem Foto.",
+    "target": "Le pied est sur la photo."
+   },
+   {
+    "source": "Siehst du den Fuß?",
+    "target": "Tu vois le pied ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "genou",
+   "gender": "m",
+   "article": "le",
+   "plural": "genoux",
+   "mass": false,
+   "forms": "maskulin · Plural · les genoux",
+   "term": "le genou",
+   "german": "das Knie"
+  },
+  "examples": [
+   {
+    "source": "Das Knie ist auf dem Foto.",
+    "target": "Le genou est sur la photo."
+   },
+   {
+    "source": "Siehst du das Knie?",
+    "target": "Tu vois le genou ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "épaule",
+   "gender": "f",
+   "article": "l’",
+   "plural": "épaules",
+   "mass": false,
+   "forms": "feminin · Plural · les épaules",
+   "term": "l’épaule",
+   "german": "die Schulter"
+  },
+  "examples": [
+   {
+    "source": "Die Schulter ist auf dem Foto.",
+    "target": "L’épaule est sur la photo."
+   },
+   {
+    "source": "Siehst du die Schulter?",
+    "target": "Tu vois l’épaule ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "peau",
+   "gender": "f",
+   "article": "la",
+   "plural": "peaux",
+   "mass": false,
+   "forms": "feminin · Plural · les peaux",
+   "term": "la peau",
+   "german": "die Haut"
+  },
+  "examples": [
+   {
+    "source": "Die Haut ist auf dem Foto.",
+    "target": "La peau est sur la photo."
+   },
+   {
+    "source": "Siehst du die Haut?",
+    "target": "Tu vois la peau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "coude",
+   "gender": "m",
+   "article": "le",
+   "plural": "coudes",
+   "mass": false,
+   "forms": "maskulin · Plural · les coudes",
+   "term": "le coude",
+   "german": "der Ellbogen"
+  },
+  "examples": [
+   {
+    "source": "Der Ellbogen ist auf dem Foto.",
+    "target": "Le coude est sur la photo."
+   },
+   {
+    "source": "Siehst du den Ellbogen?",
+    "target": "Tu vois le coude ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pouce",
+   "gender": "m",
+   "article": "le",
+   "plural": "pouces",
+   "mass": false,
+   "forms": "maskulin · Plural · les pouces",
+   "term": "le pouce",
+   "german": "der Daumen"
+  },
+  "examples": [
+   {
+    "source": "Der Daumen ist auf dem Foto.",
+    "target": "Le pouce est sur la photo."
+   },
+   {
+    "source": "Siehst du den Daumen?",
+    "target": "Tu vois le pouce ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "mal à la tête",
+   "german": "Kopfschmerzen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Kopfschmerzen.",
+    "target": "J’ai mal à la tête."
+   },
+   {
+    "source": "Haben Sie Kopfschmerzen?",
+    "target": "Vous avez mal à la tête ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "mal au ventre",
+   "german": "Bauchschmerzen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Bauchschmerzen.",
+    "target": "J’ai mal au ventre."
+   },
+   {
+    "source": "Haben Sie Bauchschmerzen?",
+    "target": "Vous avez mal au ventre ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "mal au dos",
+   "german": "Rückenschmerzen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Rückenschmerzen.",
+    "target": "J’ai mal au dos."
+   },
+   {
+    "source": "Haben Sie Rückenschmerzen?",
+    "target": "Vous avez mal au dos ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "mal aux dents",
+   "german": "Zahnschmerzen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Zahnschmerzen.",
+    "target": "J’ai mal aux dents."
+   },
+   {
+    "source": "Haben Sie Zahnschmerzen?",
+    "target": "Vous avez mal aux dents ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "mal à la gorge",
+   "german": "Halsschmerzen"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Halsschmerzen.",
+    "target": "J’ai mal à la gorge."
+   },
+   {
+    "source": "Haben Sie Halsschmerzen?",
+    "target": "Vous avez mal à la gorge ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "de la fièvre",
+   "german": "Fieber"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Fieber.",
+    "target": "J’ai de la fièvre."
+   },
+   {
+    "source": "Haben Sie Fieber?",
+    "target": "Vous avez de la fièvre ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "un rhume",
+   "german": "eine Erkältung"
+  },
+  "examples": [
+   {
+    "source": "Ich habe eine Erkältung.",
+    "target": "J’ai un rhume."
+   },
+   {
+    "source": "Haben Sie eine Erkältung?",
+    "target": "Vous avez un rhume ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "une allergie",
+   "german": "eine Allergie"
+  },
+  "examples": [
+   {
+    "source": "Ich habe eine Allergie.",
+    "target": "J’ai une allergie."
+   },
+   {
+    "source": "Haben Sie eine Allergie?",
+    "target": "Vous avez une allergie ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "des vertiges",
+   "german": "Schwindel"
+  },
+  "examples": [
+   {
+    "source": "Ich habe Schwindel.",
+    "target": "J’ai des vertiges."
+   },
+   {
+    "source": "Haben Sie Schwindel?",
+    "target": "Vous avez des vertiges ?"
+   }
+  ]
+ },
+ {
+  "part": "Beschwerde",
+  "band": 3,
+  "entry": {
+   "term": "une toux sèche",
+   "german": "trockenen Husten"
+  },
+  "examples": [
+   {
+    "source": "Ich habe trockenen Husten.",
+    "target": "J’ai une toux sèche."
+   },
+   {
+    "source": "Haben Sie trockenen Husten?",
+    "target": "Vous avez une toux sèche ?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre rendez-vous",
+   "german": "einen Termin vereinbaren"
+  },
+  "examples": [
+   {
+    "source": "Ich muss einen Termin vereinbaren.",
+    "target": "Je dois prendre rendez-vous."
+   },
+   {
+    "source": "Sie können einen Termin vereinbaren.",
+    "target": "Vous pouvez prendre rendez-vous."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "aller chez le médecin",
+   "german": "zum Arzt gehen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss zum Arzt gehen.",
+    "target": "Je dois aller chez le médecin."
+   },
+   {
+    "source": "Sie können zum Arzt gehen.",
+    "target": "Vous pouvez aller chez le médecin."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "aller à la pharmacie",
+   "german": "zur Apotheke gehen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss zur Apotheke gehen.",
+    "target": "Je dois aller à la pharmacie."
+   },
+   {
+    "source": "Sie können zur Apotheke gehen.",
+    "target": "Vous pouvez aller à la pharmacie."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "prendre un médicament",
+   "german": "ein Medikament nehmen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss ein Medikament nehmen.",
+    "target": "Je dois prendre un médicament."
+   },
+   {
+    "source": "Sie können ein Medikament nehmen.",
+    "target": "Vous pouvez prendre un médicament."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "boire de l’eau",
+   "german": "Wasser trinken"
+  },
+  "examples": [
+   {
+    "source": "Ich muss Wasser trinken.",
+    "target": "Je dois boire de l’eau."
+   },
+   {
+    "source": "Sie können Wasser trinken.",
+    "target": "Vous pouvez boire de l’eau."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "rester au lit",
+   "german": "im Bett bleiben"
+  },
+  "examples": [
+   {
+    "source": "Ich muss im Bett bleiben.",
+    "target": "Je dois rester au lit."
+   },
+   {
+    "source": "Sie können im Bett bleiben.",
+    "target": "Vous pouvez rester au lit."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "appeler une ambulance",
+   "german": "einen Krankenwagen rufen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss einen Krankenwagen rufen.",
+    "target": "Je dois appeler une ambulance."
+   },
+   {
+    "source": "Sie können einen Krankenwagen rufen.",
+    "target": "Vous pouvez appeler une ambulance."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "attendre ici",
+   "german": "hier warten"
+  },
+  "examples": [
+   {
+    "source": "Ich muss hier warten.",
+    "target": "Je dois attendre ici."
+   },
+   {
+    "source": "Sie können hier warten.",
+    "target": "Vous pouvez attendre ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "dormir un peu",
+   "german": "etwas schlafen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss etwas schlafen.",
+    "target": "Je dois dormir un peu."
+   },
+   {
+    "source": "Sie können etwas schlafen.",
+    "target": "Vous pouvez dormir un peu."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 4,
+  "entry": {
+   "term": "montrer la carte",
+   "german": "die Karte zeigen"
+  },
+  "examples": [
+   {
+    "source": "Ich muss die Karte zeigen.",
+    "target": "Je dois montrer la carte."
+   },
+   {
+    "source": "Sie können die Karte zeigen.",
+    "target": "Vous pouvez montrer la carte."
+   }
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ -f .tools/env ]]; then source .tools/env; fi
+./gradlew -p tools/language-tool --max-workers=2 --console=plain classes libraries
+exec java -XX:ActiveProcessorCount=2 -Xmx768m -cp 'tools/language-tool/build/classes/java/main:tools/language-tool/build/lib/*' LocalServer

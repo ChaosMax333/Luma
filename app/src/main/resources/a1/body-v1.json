@@ -1,0 +1,274 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "My * hurts.",
+    "de": "Mein * tut weh.",
+    "more": "My * still hurts today.",
+    "other": "Mein * tut heute noch weh.",
+    "words": [
+      {
+        "term": "arm",
+        "german": "Arm",
+        "forms": "Plural · arms"
+      },
+      {
+        "term": "foot",
+        "german": "Fuß",
+        "forms": "Plural · feet"
+      },
+      {
+        "term": "finger",
+        "german": "Finger",
+        "forms": "Plural · fingers"
+      },
+      {
+        "term": "leg",
+        "german": "Bein",
+        "forms": "Plural · legs"
+      },
+      {
+        "term": "head",
+        "german": "Kopf",
+        "forms": "Plural · heads"
+      },
+      {
+        "term": "knee",
+        "german": "Knie",
+        "forms": "Plural · knees"
+      },
+      {
+        "term": "back",
+        "german": "Rücken",
+        "forms": "Plural · backs"
+      },
+      {
+        "term": "neck",
+        "german": "Hals",
+        "forms": "Plural · necks"
+      },
+      {
+        "term": "thumb",
+        "german": "Daumen",
+        "forms": "Plural · thumbs"
+      },
+      {
+        "term": "elbow",
+        "german": "Ellenbogen",
+        "forms": "Plural · elbows"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "Touch your *.",
+    "de": "Berühre *!",
+    "more": "Can you show me your *?",
+    "other": "Kannst du mir * zeigen?",
+    "words": [
+      {
+        "term": "nose",
+        "german": "die Nase",
+        "translation": "Berühre deine Nase!",
+        "other": "Kannst du mir deine Nase zeigen?",
+        "forms": "Plural · noses"
+      },
+      {
+        "term": "ears",
+        "german": "die Ohren",
+        "translation": "Berühre deine Ohren!",
+        "other": "Kannst du mir deine Ohren zeigen?",
+        "forms": "Singular · ear"
+      },
+      {
+        "term": "eyes",
+        "german": "die Augen",
+        "translation": "Berühre deine Augen!",
+        "other": "Kannst du mir deine Augen zeigen?",
+        "forms": "Singular · eye"
+      },
+      {
+        "term": "mouth",
+        "german": "der Mund",
+        "translation": "Berühre deinen Mund!",
+        "other": "Kannst du mir deinen Mund zeigen?",
+        "forms": "Plural · mouths"
+      },
+      {
+        "term": "teeth",
+        "german": "die Zähne",
+        "forms": "Singular · tooth",
+        "translation": "Berühre deine Zähne!",
+        "other": "Kannst du mir deine Zähne zeigen?"
+      },
+      {
+        "term": "hands",
+        "german": "die Hände",
+        "translation": "Berühre deine Hände!",
+        "other": "Kannst du mir deine Hände zeigen?",
+        "forms": "Singular · hand"
+      },
+      {
+        "term": "hair",
+        "german": "die Haare",
+        "translation": "Berühre deine Haare!",
+        "other": "Kannst du mir deine Haare zeigen?",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "shoulders",
+        "german": "die Schultern",
+        "translation": "Berühre deine Schultern!",
+        "other": "Kannst du mir deine Schultern zeigen?",
+        "forms": "Singular · shoulder"
+      },
+      {
+        "term": "toes",
+        "german": "die Zehen",
+        "translation": "Berühre deine Zehen!",
+        "other": "Kannst du mir deine Zehen zeigen?",
+        "forms": "Singular · toe"
+      },
+      {
+        "term": "face",
+        "german": "das Gesicht",
+        "translation": "Berühre dein Gesicht!",
+        "other": "Kannst du mir dein Gesicht zeigen?",
+        "forms": "Plural · faces"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "I have *.",
+    "de": "Ich habe *.",
+    "more": "Do you have * today?",
+    "other": "Hast du heute *?",
+    "words": [
+      {
+        "term": "a cold",
+        "german": "eine Erkältung",
+        "alternatives": [
+          "einen Schnupfen"
+        ],
+        "forms": "Plural · colds"
+      },
+      {
+        "term": "a cough",
+        "german": "Husten",
+        "forms": "Plural · coughs"
+      },
+      {
+        "term": "a headache",
+        "german": "Kopfschmerzen",
+        "forms": "Plural · headaches"
+      },
+      {
+        "term": "a sore throat",
+        "german": "Halsschmerzen"
+      },
+      {
+        "term": "a fever",
+        "german": "Fieber"
+      },
+      {
+        "term": "a stomach ache",
+        "german": "Bauchschmerzen"
+      },
+      {
+        "term": "an appointment",
+        "german": "ein Termin",
+        "translation": "Ich habe einen Termin.",
+        "other": "Hast du heute einen Termin?",
+        "forms": "Plural · appointments"
+      },
+      {
+        "term": "a problem",
+        "german": "ein Problem",
+        "forms": "Plural · problems"
+      },
+      {
+        "term": "back pain",
+        "german": "Rückenschmerzen",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "toothache",
+        "german": "Zahnschmerzen"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "I feel *.",
+    "de": "Ich fühle mich *.",
+    "more": "Do you still feel * today?",
+    "other": "Fühlst du dich heute noch *?",
+    "words": [
+      {
+        "term": "sick",
+        "german": "krank"
+      },
+      {
+        "term": "ill",
+        "german": "unwohl",
+        "synonyms": [
+          "unwell"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I feel unwell."
+          ],
+          [
+            "Do you still feel unwell today?"
+          ]
+        ]
+      },
+      {
+        "term": "weak",
+        "german": "schwach",
+        "antonyms": [
+          "strong"
+        ]
+      },
+      {
+        "term": "strong",
+        "german": "stark",
+        "antonyms": [
+          "weak"
+        ]
+      },
+      {
+        "term": "healthy",
+        "german": "gesund"
+      },
+      {
+        "term": "better",
+        "german": "besser",
+        "antonyms": [
+          "worse"
+        ],
+        "forms": "good – better – best"
+      },
+      {
+        "term": "worse",
+        "german": "schlechter",
+        "antonyms": [
+          "better"
+        ],
+        "forms": "bad – worse – worst"
+      },
+      {
+        "term": "hungry",
+        "german": "hungrig"
+      },
+      {
+        "term": "thirsty",
+        "german": "durstig"
+      },
+      {
+        "term": "sleepy",
+        "german": "schläfrig"
+      }
+    ]
+  }
+]

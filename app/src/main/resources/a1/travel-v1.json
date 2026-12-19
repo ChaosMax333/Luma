@@ -1,0 +1,270 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I pack *.",
+    "de": "Ich packe * ein.",
+    "more": "Do you need * for your trip?",
+    "other": "Brauchst du * für deine Reise?",
+    "words": [
+      {
+        "term": "a towel",
+        "german": "ein Handtuch",
+        "forms": "Plural · towels"
+      },
+      {
+        "term": "a toothbrush",
+        "german": "eine Zahnbürste",
+        "forms": "Plural · toothbrushes"
+      },
+      {
+        "term": "toothpaste",
+        "german": "Zahnpasta",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "soap",
+        "german": "Seife"
+      },
+      {
+        "term": "shampoo",
+        "german": "Shampoo"
+      },
+      {
+        "term": "sun cream",
+        "german": "Sonnencreme",
+        "synonyms": [
+          "sunscreen"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I pack sunscreen."
+          ],
+          [
+            "Do you need sunscreen for your trip?"
+          ]
+        ]
+      },
+      {
+        "term": "sunglasses",
+        "german": "eine Sonnenbrille"
+      },
+      {
+        "term": "an umbrella",
+        "german": "ein Regenschirm",
+        "translation": "Ich packe einen Regenschirm ein.",
+        "other": "Brauchst du einen Regenschirm für deine Reise?",
+        "forms": "Plural · umbrellas"
+      },
+      {
+        "term": "a backpack",
+        "german": "ein Rucksack",
+        "synonyms": [
+          "a rucksack"
+        ],
+        "translation": "Ich packe einen Rucksack ein.",
+        "other": "Brauchst du einen Rucksack für deine Reise?",
+        "forms": "Plural · backpacks",
+        "sentenceAlternatives": [
+          [
+            "I pack a rucksack."
+          ],
+          [
+            "Do you need a rucksack for your trip?"
+          ]
+        ]
+      },
+      {
+        "term": "a travel guide",
+        "german": "ein Reiseführer",
+        "translation": "Ich packe einen Reiseführer ein.",
+        "other": "Brauchst du einen Reiseführer für deine Reise?",
+        "forms": "Plural · travel guides"
+      }
+    ]
+  },
+  {
+    "pos": "Ortsangabe",
+    "en": "We're staying *.",
+    "de": "Wir übernachten *.",
+    "more": "Can we stay * for two nights?",
+    "other": "Können wir zwei Nächte * übernachten?",
+    "words": [
+      {
+        "term": "at a campsite",
+        "german": "auf einem Campingplatz"
+      },
+      {
+        "term": "in a hostel",
+        "german": "in einer Jugendherberge"
+      },
+      {
+        "term": "in a flat",
+        "german": "in einer Wohnung",
+        "synonyms": [
+          "in an apartment"
+        ],
+        "sentenceAlternatives": [
+          [
+            "We're staying in an apartment."
+          ],
+          [
+            "Can we stay in an apartment for two nights?"
+          ]
+        ]
+      },
+      {
+        "term": "in a tent",
+        "german": "in einem Zelt"
+      },
+      {
+        "term": "by the sea",
+        "german": "am Meer"
+      },
+      {
+        "term": "near the centre",
+        "german": "in der Nähe des Zentrums"
+      },
+      {
+        "term": "on an island",
+        "german": "auf einer Insel"
+      },
+      {
+        "term": "in a village",
+        "german": "in einem Dorf"
+      },
+      {
+        "term": "in the mountains",
+        "german": "in den Bergen"
+      },
+      {
+        "term": "by the lake",
+        "german": "am See"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "The * is open.",
+    "de": "* ist geöffnet.",
+    "more": "When does the * close today?",
+    "other": "Wann schließt * heute?",
+    "words": [
+      {
+        "term": "pool",
+        "german": "der Pool",
+        "forms": "Plural · pools"
+      },
+      {
+        "term": "bar",
+        "german": "die Bar",
+        "forms": "Plural · bars"
+      },
+      {
+        "term": "restaurant",
+        "german": "das Restaurant",
+        "forms": "Plural · restaurants"
+      },
+      {
+        "term": "reception desk",
+        "german": "die Rezeption",
+        "forms": "Plural · reception desks"
+      },
+      {
+        "term": "breakfast room",
+        "german": "der Frühstücksraum",
+        "forms": "Plural · breakfast rooms"
+      },
+      {
+        "term": "beach café",
+        "german": "das Strandcafé",
+        "forms": "Plural · beach cafés"
+      },
+      {
+        "term": "tourist office",
+        "german": "die Touristeninformation",
+        "forms": "Plural · tourist offices"
+      },
+      {
+        "term": "gift shop",
+        "german": "der Souvenirladen",
+        "forms": "Plural · gift shops"
+      },
+      {
+        "term": "car park",
+        "german": "der Parkplatz",
+        "synonyms": [
+          "parking lot"
+        ],
+        "forms": "Plural · car parks",
+        "sentenceAlternatives": [
+          [
+            "The parking lot is open."
+          ],
+          [
+            "When does the parking lot close today?"
+          ]
+        ]
+      },
+      {
+        "term": "youth hostel",
+        "german": "die Jugendherberge",
+        "forms": "Plural · youth hostels"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "We want to *.",
+    "de": "Wir möchten *.",
+    "more": "Can we * this afternoon?",
+    "other": "Können wir heute Nachmittag *?",
+    "words": [
+      {
+        "term": "check in",
+        "german": "einchecken",
+        "antonyms": [
+          "check out"
+        ]
+      },
+      {
+        "term": "check out",
+        "german": "auschecken",
+        "antonyms": [
+          "check in"
+        ]
+      },
+      {
+        "term": "rent a car",
+        "german": "ein Auto mieten"
+      },
+      {
+        "term": "visit a castle",
+        "german": "ein Schloss besuchen"
+      },
+      {
+        "term": "go to the beach",
+        "german": "an den Strand gehen"
+      },
+      {
+        "term": "swim in the sea",
+        "german": "im Meer schwimmen"
+      },
+      {
+        "term": "buy a souvenir",
+        "german": "ein Souvenir kaufen"
+      },
+      {
+        "term": "go on a tour",
+        "german": "eine Tour machen"
+      },
+      {
+        "term": "change rooms",
+        "german": "das Zimmer wechseln"
+      },
+      {
+        "term": "book a flight",
+        "german": "einen Flug buchen"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ -f .tools/env ]]; then source .tools/env; fi
+# Use separate Gradle invocations so the desktop dependencies never enter the APK.
+# Always regenerate the TSV, even if Gradle has cached the test result.
+./gradlew --max-workers=2 --console=plain testDebugUnitTest --tests '*GrammarCorpusTest' --rerun
+./gradlew -p tools/language-tool --max-workers=2 --console=plain classes libraries
+exec java -XX:ActiveProcessorCount=2 -Xmx768m -cp 'tools/language-tool/build/classes/java/main:tools/language-tool/build/lib/*' \
+  GrammarContentValidator app/build/reports/grammar/studio.tsv app/build/reports/grammar/studio-review.tsv

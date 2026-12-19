@@ -1,0 +1,902 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "café",
+   "gender": "m",
+   "article": "le",
+   "plural": "cafés",
+   "mass": false,
+   "forms": "maskulin · Plural · les cafés",
+   "term": "le café",
+   "german": "der Kaffee"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Kaffee.",
+    "target": "J’aime le café."
+   },
+   {
+    "source": "Der Kaffee steht auf dem Tisch.",
+    "target": "Le café est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "thé",
+   "gender": "m",
+   "article": "le",
+   "plural": "thés",
+   "mass": false,
+   "forms": "maskulin · Plural · les thés",
+   "term": "le thé",
+   "german": "der Tee"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Tee.",
+    "target": "J’aime le thé."
+   },
+   {
+    "source": "Der Tee steht auf dem Tisch.",
+    "target": "Le thé est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "jus",
+   "gender": "m",
+   "article": "le",
+   "plural": "jus",
+   "mass": false,
+   "forms": "maskulin · Plural · les jus",
+   "term": "le jus",
+   "german": "der Saft"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Saft.",
+    "target": "J’aime le jus."
+   },
+   {
+    "source": "Der Saft steht auf dem Tisch.",
+    "target": "Le jus est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "limonade",
+   "gender": "f",
+   "article": "la",
+   "plural": "limonades",
+   "mass": false,
+   "forms": "feminin · Plural · les limonades",
+   "term": "la limonade",
+   "german": "die Limonade"
+  },
+  "examples": [
+   {
+    "source": "Ich mag die Limonade.",
+    "target": "J’aime la limonade."
+   },
+   {
+    "source": "Die Limonade steht auf dem Tisch.",
+    "target": "La limonade est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "eau",
+   "gender": "f",
+   "article": "l’",
+   "plural": "eaux",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "l’eau",
+   "german": "das Wasser"
+  },
+  "examples": [
+   {
+    "source": "Ich mag das Wasser.",
+    "target": "J’aime l’eau."
+   },
+   {
+    "source": "Das Wasser steht auf dem Tisch.",
+    "target": "L’eau est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "bière",
+   "gender": "f",
+   "article": "la",
+   "plural": "bières",
+   "mass": false,
+   "forms": "feminin · Plural · les bières",
+   "term": "la bière",
+   "german": "das Bier"
+  },
+  "examples": [
+   {
+    "source": "Ich mag das Bier.",
+    "target": "J’aime la bière."
+   },
+   {
+    "source": "Das Bier steht auf dem Tisch.",
+    "target": "La bière est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "vin",
+   "gender": "m",
+   "article": "le",
+   "plural": "vins",
+   "mass": false,
+   "forms": "maskulin · Plural · les vins",
+   "term": "le vin",
+   "german": "der Wein"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Wein.",
+    "target": "J’aime le vin."
+   },
+   {
+    "source": "Der Wein steht auf dem Tisch.",
+    "target": "Le vin est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "lait",
+   "gender": "m",
+   "article": "le",
+   "plural": "laits",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le lait",
+   "german": "die Milch"
+  },
+  "examples": [
+   {
+    "source": "Ich mag die Milch.",
+    "target": "J’aime le lait."
+   },
+   {
+    "source": "Die Milch steht auf dem Tisch.",
+    "target": "Le lait est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chocolat chaud",
+   "gender": "m",
+   "article": "le",
+   "plural": "chocolats chauds",
+   "mass": false,
+   "forms": "maskulin · Plural · les chocolats chauds",
+   "term": "le chocolat chaud",
+   "german": "der Kakao"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Kakao.",
+    "target": "J’aime le chocolat chaud."
+   },
+   {
+    "source": "Der Kakao steht auf dem Tisch.",
+    "target": "Le chocolat chaud est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "infusion",
+   "gender": "f",
+   "article": "l’",
+   "plural": "infusions",
+   "mass": false,
+   "forms": "feminin · Plural · les infusions",
+   "term": "l’infusion",
+   "german": "der Kräutertee"
+  },
+  "examples": [
+   {
+    "source": "Ich mag den Kräutertee.",
+    "target": "J’aime l’infusion."
+   },
+   {
+    "source": "Der Kräutertee steht auf dem Tisch.",
+    "target": "L’infusion est sur la table."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pain",
+   "gender": "m",
+   "article": "le",
+   "plural": "pains",
+   "mass": false,
+   "forms": "maskulin · Plural · les pains",
+   "term": "le pain",
+   "german": "das Brot"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge das Brot.",
+    "target": "Je préfère le pain."
+   },
+   {
+    "source": "Magst du das Brot?",
+    "target": "Tu aimes le pain ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "fromage",
+   "gender": "m",
+   "article": "le",
+   "plural": "fromages",
+   "mass": false,
+   "forms": "maskulin · Plural · les fromages",
+   "term": "le fromage",
+   "german": "der Käse"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Käse.",
+    "target": "Je préfère le fromage."
+   },
+   {
+    "source": "Magst du den Käse?",
+    "target": "Tu aimes le fromage ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "riz",
+   "gender": "m",
+   "article": "le",
+   "plural": "riz",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le riz",
+   "german": "der Reis"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Reis.",
+    "target": "Je préfère le riz."
+   },
+   {
+    "source": "Magst du den Reis?",
+    "target": "Tu aimes le riz ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "jambon",
+   "gender": "m",
+   "article": "le",
+   "plural": "jambons",
+   "mass": false,
+   "forms": "maskulin · Plural · les jambons",
+   "term": "le jambon",
+   "german": "der Schinken"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Schinken.",
+    "target": "Je préfère le jambon."
+   },
+   {
+    "source": "Magst du den Schinken?",
+    "target": "Tu aimes le jambon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "beurre",
+   "gender": "m",
+   "article": "le",
+   "plural": "beurres",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le beurre",
+   "german": "die Butter"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Butter.",
+    "target": "Je préfère le beurre."
+   },
+   {
+    "source": "Magst du die Butter?",
+    "target": "Tu aimes le beurre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "confiture",
+   "gender": "f",
+   "article": "la",
+   "plural": "confitures",
+   "mass": false,
+   "forms": "feminin · Plural · les confitures",
+   "term": "la confiture",
+   "german": "die Marmelade"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge die Marmelade.",
+    "target": "Je préfère la confiture."
+   },
+   {
+    "source": "Magst du die Marmelade?",
+    "target": "Tu aimes la confiture ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "miel",
+   "gender": "m",
+   "article": "le",
+   "plural": "miels",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le miel",
+   "german": "der Honig"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Honig.",
+    "target": "Je préfère le miel."
+   },
+   {
+    "source": "Magst du den Honig?",
+    "target": "Tu aimes le miel ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "viande",
+   "gender": "f",
+   "article": "la",
+   "plural": "viandes",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "la viande",
+   "german": "das Fleisch"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge das Fleisch.",
+    "target": "Je préfère la viande."
+   },
+   {
+    "source": "Magst du das Fleisch?",
+    "target": "Tu aimes la viande ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "poisson",
+   "gender": "m",
+   "article": "le",
+   "plural": "poissons",
+   "mass": false,
+   "forms": "maskulin · Plural · les poissons",
+   "term": "le poisson",
+   "german": "der Fisch"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Fisch.",
+    "target": "Je préfère le poisson."
+   },
+   {
+    "source": "Magst du den Fisch?",
+    "target": "Tu aimes le poisson ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "yaourt",
+   "gender": "m",
+   "article": "le",
+   "plural": "yaourts",
+   "mass": false,
+   "forms": "maskulin · Plural · les yaourts",
+   "term": "le yaourt",
+   "german": "der Joghurt"
+  },
+  "examples": [
+   {
+    "source": "Ich bevorzuge den Joghurt.",
+    "target": "Je préfère le yaourt."
+   },
+   {
+    "source": "Magst du den Joghurt?",
+    "target": "Tu aimes le yaourt ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "pizza",
+   "gender": "f",
+   "article": "la",
+   "plural": "pizzas",
+   "mass": false,
+   "forms": "feminin · Plural · les pizzas",
+   "term": "la pizza",
+   "german": "die Pizza"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle die Pizza.",
+    "target": "Je commande la pizza."
+   },
+   {
+    "source": "Möchten Sie die Pizza teilen?",
+    "target": "Vous voulez partager la pizza ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "quiche",
+   "gender": "f",
+   "article": "la",
+   "plural": "quiches",
+   "mass": false,
+   "forms": "feminin · Plural · les quiches",
+   "term": "la quiche",
+   "german": "die Quiche"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle die Quiche.",
+    "target": "Je commande la quiche."
+   },
+   {
+    "source": "Möchten Sie die Quiche teilen?",
+    "target": "Vous voulez partager la quiche ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "omelette",
+   "gender": "f",
+   "article": "l’",
+   "plural": "omelettes",
+   "mass": false,
+   "forms": "feminin · Plural · les omelettes",
+   "term": "l’omelette",
+   "german": "das Omelett"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle das Omelett.",
+    "target": "Je commande l’omelette."
+   },
+   {
+    "source": "Möchten Sie das Omelett teilen?",
+    "target": "Vous voulez partager l’omelette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "soupe",
+   "gender": "f",
+   "article": "la",
+   "plural": "soupes",
+   "mass": false,
+   "forms": "feminin · Plural · les soupes",
+   "term": "la soupe",
+   "german": "die Suppe"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle die Suppe.",
+    "target": "Je commande la soupe."
+   },
+   {
+    "source": "Möchten Sie die Suppe teilen?",
+    "target": "Vous voulez partager la soupe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "poulet",
+   "gender": "m",
+   "article": "le",
+   "plural": "poulets",
+   "mass": false,
+   "forms": "maskulin · Plural · les poulets",
+   "term": "le poulet",
+   "german": "das Hähnchen"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle das Hähnchen.",
+    "target": "Je commande le poulet."
+   },
+   {
+    "source": "Möchten Sie das Hähnchen teilen?",
+    "target": "Vous voulez partager le poulet ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "steak",
+   "gender": "m",
+   "article": "le",
+   "plural": "steaks",
+   "mass": false,
+   "forms": "maskulin · Plural · les steaks",
+   "term": "le steak",
+   "german": "das Steak"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle das Steak.",
+    "target": "Je commande le steak."
+   },
+   {
+    "source": "Möchten Sie das Steak teilen?",
+    "target": "Vous voulez partager le steak ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "gâteau",
+   "gender": "m",
+   "article": "le",
+   "plural": "gâteaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les gâteaux",
+   "term": "le gâteau",
+   "german": "der Kuchen"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle den Kuchen.",
+    "target": "Je commande le gâteau."
+   },
+   {
+    "source": "Möchten Sie den Kuchen teilen?",
+    "target": "Vous voulez partager le gâteau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "glace",
+   "gender": "f",
+   "article": "la",
+   "plural": "glaces",
+   "mass": false,
+   "forms": "feminin · Plural · les glaces",
+   "term": "la glace",
+   "german": "das Eis"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle das Eis.",
+    "target": "Je commande la glace."
+   },
+   {
+    "source": "Möchten Sie das Eis teilen?",
+    "target": "Vous voulez partager la glace ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "sauce",
+   "gender": "f",
+   "article": "la",
+   "plural": "sauces",
+   "mass": false,
+   "forms": "feminin · Plural · les sauces",
+   "term": "la sauce",
+   "german": "die Soße"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle die Soße.",
+    "target": "Je commande la sauce."
+   },
+   {
+    "source": "Möchten Sie die Soße teilen?",
+    "target": "Vous voulez partager la sauce ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "dessert",
+   "gender": "m",
+   "article": "le",
+   "plural": "desserts",
+   "mass": false,
+   "forms": "maskulin · Plural · les desserts",
+   "term": "le dessert",
+   "german": "das Dessert"
+  },
+  "examples": [
+   {
+    "source": "Ich bestelle das Dessert.",
+    "target": "Je commande le dessert."
+   },
+   {
+    "source": "Möchten Sie das Dessert teilen?",
+    "target": "Vous voulez partager le dessert ?"
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "J’ai faim",
+   "german": "Ich habe Hunger"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Ich habe Hunger“.",
+    "target": "La cliente dit « J’ai faim »."
+   },
+   {
+    "source": "Im Café hört man „Ich habe Hunger“.",
+    "target": "Au café, on entend « J’ai faim »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "J’ai soif",
+   "german": "Ich habe Durst"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Ich habe Durst“.",
+    "target": "La cliente dit « J’ai soif »."
+   },
+   {
+    "source": "Im Café hört man „Ich habe Durst“.",
+    "target": "Au café, on entend « J’ai soif »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Sans sucre",
+   "german": "Ohne Zucker"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Ohne Zucker“.",
+    "target": "La cliente dit « Sans sucre »."
+   },
+   {
+    "source": "Im Café hört man „Ohne Zucker“.",
+    "target": "Au café, on entend « Sans sucre »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Avec du lait",
+   "german": "Mit Milch"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Mit Milch“.",
+    "target": "La cliente dit « Avec du lait »."
+   },
+   {
+    "source": "Im Café hört man „Mit Milch“.",
+    "target": "Au café, on entend « Avec du lait »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Sur place",
+   "german": "Hier essen"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Hier essen“.",
+    "target": "La cliente dit « Sur place »."
+   },
+   {
+    "source": "Im Café hört man „Hier essen“.",
+    "target": "Au café, on entend « Sur place »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "À emporter",
+   "german": "Zum Mitnehmen"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Zum Mitnehmen“.",
+    "target": "La cliente dit « À emporter »."
+   },
+   {
+    "source": "Im Café hört man „Zum Mitnehmen“.",
+    "target": "Au café, on entend « À emporter »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "L’addition, s’il vous plaît",
+   "german": "Die Rechnung, bitte"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Die Rechnung, bitte“.",
+    "target": "La cliente dit « L’addition, s’il vous plaît »."
+   },
+   {
+    "source": "Im Café hört man „Die Rechnung, bitte“.",
+    "target": "Au café, on entend « L’addition, s’il vous plaît »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "C’est délicieux",
+   "german": "Das ist köstlich"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Das ist köstlich“.",
+    "target": "La cliente dit « C’est délicieux »."
+   },
+   {
+    "source": "Im Café hört man „Das ist köstlich“.",
+    "target": "Au café, on entend « C’est délicieux »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Encore un peu",
+   "german": "Noch ein bisschen"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Noch ein bisschen“.",
+    "target": "La cliente dit « Encore un peu »."
+   },
+   {
+    "source": "Im Café hört man „Noch ein bisschen“.",
+    "target": "Au café, on entend « Encore un peu »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 4,
+  "entry": {
+   "term": "Ça suffit",
+   "german": "Das reicht"
+  },
+  "examples": [
+   {
+    "source": "Die Kundin sagt „Das reicht“.",
+    "target": "La cliente dit « Ça suffit »."
+   },
+   {
+    "source": "Im Café hört man „Das reicht“.",
+    "target": "Au café, on entend « Ça suffit »."
+   }
+  ]
+ }
+]

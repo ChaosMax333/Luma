@@ -1,0 +1,758 @@
+[
+ {
+  "id": "fr-salutations",
+  "title": "Begrüßen und vorstellen",
+  "rule": "fr-etre",
+  "scene": "salut",
+  "passage": "Je m’appelle Alice. J’habite à Lille, mais je viens de Nantes.",
+  "question": "Wo wohnt Alice?",
+  "answer": "Lille",
+  "choices": [
+   "Lille",
+   "Nantes",
+   "Paris"
+  ],
+  "reason": "Je m’appelle Alice. J’habite à Lille, mais je viens de Nantes.",
+  "prompt": "Begrüße eine Person am Morgen höflich.",
+  "hint": "Beginne zum Beispiel mit „Bonjour …“.",
+  "answers": [
+   "Bonjour !",
+   "Bonjour, madame !"
+  ],
+  "distractors": [
+   "Bonsoir !",
+   "Au revoir !"
+  ]
+ },
+ {
+  "id": "fr-temps",
+  "title": "Zahlen und Uhrzeiten",
+  "rule": "fr-pluriel",
+  "scene": "voyage",
+  "passage": "Le bus part à neuf heures et arrive à midi. Le billet coûte douze euros.",
+  "question": "Wann kommt der Bus an?",
+  "answer": "À midi",
+  "choices": [
+   "À midi",
+   "À neuf heures",
+   "À minuit"
+  ],
+  "reason": "Le bus part à neuf heures et arrive à midi. Le billet coûte douze euros.",
+  "prompt": "Sage, dass es zwölf Uhr mittags ist.",
+  "hint": "Beginne zum Beispiel mit „Il …“.",
+  "answers": [
+   "Il est midi.",
+   "Il est douze heures."
+  ],
+  "distractors": [
+   "Il est minuit.",
+   "À demain !"
+  ]
+ },
+ {
+  "id": "fr-couleurs",
+  "title": "Farben und Formen",
+  "rule": "fr-accord",
+  "scene": "achats",
+  "passage": "Mon sac est bleu. Dans le sac, il y a un crayon vert et un cahier blanc.",
+  "question": "Welche Farbe hat der Stift?",
+  "answer": "Vert",
+  "choices": [
+   "Vert",
+   "Blanc",
+   "Bleu"
+  ],
+  "reason": "Mon sac est bleu. Dans le sac, il y a un crayon vert et un cahier blanc.",
+  "prompt": "Beschreibe eine rote Tasche mit „sac“.",
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "answers": [
+   "Le sac est rouge.",
+   "C’est un sac rouge."
+  ],
+  "distractors": [
+   "Le sac est bleu.",
+   "Le sac est petit."
+  ]
+ },
+ {
+  "id": "fr-proches",
+  "title": "Familie und Freunde",
+  "rule": "fr-possessif",
+  "scene": "salut",
+  "passage": "Lina a deux frères et une sœur. Son frère Paul habite à Lyon.",
+  "question": "Wie viele Brüder hat Lina?",
+  "answer": "Deux",
+  "choices": [
+   "Deux",
+   "Trois",
+   "Un"
+  ],
+  "reason": "Lina a deux frères et une sœur. Son frère Paul habite à Lyon.",
+  "prompt": "Sage, dass du eine Schwester hast.",
+  "hint": "Beginne zum Beispiel mit „J’ai …“.",
+  "answers": [
+   "J’ai une sœur.",
+   "Moi, j’ai une sœur."
+  ],
+  "distractors": [
+   "J’ai un frère.",
+   "Je suis ici."
+  ]
+ },
+ {
+  "id": "fr-marche",
+  "title": "Obst und Gemüse",
+  "rule": "fr-genre",
+  "scene": "achats",
+  "passage": "Au marché, Luc achète trois pommes. Il ne prend pas de bananes.",
+  "question": "Was kauft Luc?",
+  "answer": "Des pommes",
+  "choices": [
+   "Des pommes",
+   "Des bananes",
+   "Des poires"
+  ],
+  "reason": "Au marché, Luc achète trois pommes. Il ne prend pas de bananes.",
+  "prompt": "Bitte höflich um einen Apfel.",
+  "hint": "Beginne zum Beispiel mit „Une …“.",
+  "answers": [
+   "Une pomme, s’il vous plaît.",
+   "Je voudrais une pomme, s’il vous plaît."
+  ],
+  "distractors": [
+   "Une poire, merci.",
+   "Je n’ai pas faim."
+  ]
+ },
+ {
+  "id": "fr-repas",
+  "title": "Essen und Trinken",
+  "rule": "fr-partitif",
+  "scene": "cafe",
+  "passage": "Au café, Léa prend un thé. Son père commande un café sans lait.",
+  "question": "Was bestellt Léas Vater?",
+  "answer": "Un café sans lait",
+  "choices": [
+   "Un café sans lait",
+   "Un café au lait",
+   "Un thé"
+  ],
+  "reason": "Au café, Léa prend un thé. Son père commande un café sans lait.",
+  "prompt": "Bestelle höflich einen Kaffee.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je voudrais un café, s’il vous plaît.",
+   "Un café, s’il vous plaît.",
+   "Est-ce que je peux avoir un café, s’il vous plaît ?",
+   "Puis-je avoir un café, s’il vous plaît ?"
+  ],
+  "distractors": [
+   "Un thé, s’il vous plaît.",
+   "Non merci."
+  ]
+ },
+ {
+  "id": "fr-cuisine",
+  "title": "Kochen und Bäckerei",
+  "rule": "fr-partitif",
+  "scene": "boulangerie",
+  "passage": "Je prépare une soupe. Je coupe les carottes et les pommes de terre. Il manque du sel.",
+  "question": "Was fehlt?",
+  "answer": "Du sel",
+  "choices": [
+   "Du sel",
+   "Du sucre",
+   "Du pain"
+  ],
+  "reason": "Je prépare une soupe. Je coupe les carottes et les pommes de terre. Il manque du sel.",
+  "prompt": "Bitte in der Bäckerei um ein Baguette.",
+  "hint": "Beginne zum Beispiel mit „Une …“.",
+  "answers": [
+   "Une baguette, s’il vous plaît.",
+   "Je voudrais une baguette, s’il vous plaît."
+  ],
+  "distractors": [
+   "Un croissant, merci.",
+   "Du lait, merci."
+  ]
+ },
+ {
+  "id": "fr-achats",
+  "title": "Einkaufen und Bezahlen",
+  "rule": "fr-questions",
+  "scene": "supermarche",
+  "passage": "Le magasin ouvre à huit heures et ferme à dix-neuf heures. Le dimanche, il est fermé.",
+  "question": "Wann ist der Laden geschlossen?",
+  "answer": "Le dimanche",
+  "choices": [
+   "Le dimanche",
+   "Le lundi",
+   "Le mardi"
+  ],
+  "reason": "Le magasin ouvre à huit heures et ferme à dix-neuf heures. Le dimanche, il est fermé.",
+  "prompt": "Frage, ob du mit Karte bezahlen kannst.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je peux payer par carte ?",
+   "Est-ce que je peux payer par carte ?"
+  ],
+  "distractors": [
+   "Je paie en espèces.",
+   "Vous avez un sac ?"
+  ]
+ },
+ {
+  "id": "fr-vetements",
+  "title": "Kleidung und Accessoires",
+  "rule": "fr-accord",
+  "scene": "achats",
+  "passage": "Le pull vert coûte vingt euros. Le pull bleu coûte quinze euros.",
+  "question": "Was kostet der blaue Pullover?",
+  "answer": "Quinze euros",
+  "choices": [
+   "Quinze euros",
+   "Vingt euros",
+   "Cinq euros"
+  ],
+  "reason": "Le pull vert coûte vingt euros. Le pull bleu coûte quinze euros.",
+  "prompt": "Sage, dass die Hose zu groß ist.",
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "answers": [
+   "Le pantalon est trop grand.",
+   "Ce pantalon est trop grand."
+  ],
+  "distractors": [
+   "Il est trop petit.",
+   "Je préfère la robe."
+  ]
+ },
+ {
+  "id": "fr-meteo",
+  "title": "Wetter und Jahreszeiten",
+  "rule": "fr-etre",
+  "scene": "quotidien",
+  "passage": "À Paris, il pleut le matin. L’après-midi, il fait beau. Le soir, il fait froid.",
+  "question": "Wann ist das Wetter schön?",
+  "answer": "L’après-midi",
+  "choices": [
+   "L’après-midi",
+   "Le matin",
+   "Le soir"
+  ],
+  "reason": "À Paris, il pleut le matin. L’après-midi, il fait beau. Le soir, il fait froid.",
+  "prompt": "Sage, dass es heute regnet.",
+  "hint": "Beginne zum Beispiel mit „Il …“.",
+  "answers": [
+   "Il pleut aujourd’hui.",
+   "Aujourd’hui, il pleut."
+  ],
+  "distractors": [
+   "Il neige.",
+   "Il fait beau."
+  ]
+ },
+ {
+  "id": "fr-maison",
+  "title": "Wohnung und Haushalt",
+  "rule": "fr-prepositions",
+  "scene": "hotel",
+  "passage": "Notre maison a une cuisine et deux chambres. La petite chambre est à côté de la salle de bains.",
+  "question": "Wo liegt das kleine Zimmer?",
+  "answer": "À côté de la salle de bains",
+  "choices": [
+   "À côté de la salle de bains",
+   "Dans le jardin",
+   "Au-dessus du garage"
+  ],
+  "reason": "Notre maison a une cuisine et deux chambres. La petite chambre est à côté de la salle de bains.",
+  "prompt": "Frage nach der Küche.",
+  "hint": "Beginne zum Beispiel mit „Où …“.",
+  "answers": [
+   "Où est la cuisine ?",
+   "Où se trouve la cuisine ?"
+  ],
+  "distractors": [
+   "Où est le salon ?",
+   "Voici la porte."
+  ]
+ },
+ {
+  "id": "fr-ecole",
+  "title": "Schule und Ausbildung",
+  "rule": "fr-present",
+  "scene": "ecole",
+  "passage": "Le cours de français est dans la salle trois. Le cours de maths est dans la salle cinq.",
+  "question": "Wo ist Französischunterricht?",
+  "answer": "Salle trois",
+  "choices": [
+   "Salle trois",
+   "Salle cinq",
+   "Salle deux"
+  ],
+  "reason": "Le cours de français est dans la salle trois. Le cours de maths est dans la salle cinq.",
+  "prompt": "Bitte höflich um Wiederholung.",
+  "hint": "Beginne zum Beispiel mit „Vous …“.",
+  "answers": [
+   "Vous pouvez répéter, s’il vous plaît ?",
+   "Pouvez-vous répéter, s’il vous plaît ?"
+  ],
+  "distractors": [
+   "Je comprends.",
+   "Merci beaucoup."
+  ]
+ },
+ {
+  "id": "fr-travail",
+  "title": "Arbeit und Beruf",
+  "rule": "fr-etre",
+  "scene": "travail",
+  "passage": "Ma mère est dentiste. Mon père est professeur et mon frère est encore étudiant.",
+  "question": "Welchen Beruf hat der Vater?",
+  "answer": "Professeur",
+  "choices": [
+   "Professeur",
+   "Dentiste",
+   "Étudiant"
+  ],
+  "reason": "Ma mère est dentiste. Mon père est professeur et mon frère est encore étudiant.",
+  "prompt": "Sage, dass du im Büro arbeitest.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je travaille au bureau.",
+   "Moi, je travaille au bureau."
+  ],
+  "distractors": [
+   "Je suis en vacances.",
+   "Je vais au marché."
+  ]
+ },
+ {
+  "id": "fr-sante",
+  "title": "Körper und Gesundheit",
+  "rule": "fr-avoir",
+  "scene": "medecin",
+  "passage": "Paul a mal à la tête depuis lundi. Il a rendez-vous chez le médecin mardi matin.",
+  "question": "Wann ist der Arzttermin?",
+  "answer": "Mardi matin",
+  "choices": [
+   "Mardi matin",
+   "Lundi matin",
+   "Mardi soir"
+  ],
+  "reason": "Paul a mal à la tête depuis lundi. Il a rendez-vous chez le médecin mardi matin.",
+  "prompt": "Beschreibe deine Kopfschmerzen.",
+  "hint": "Beginne zum Beispiel mit „J’ai …“.",
+  "answers": [
+   "J’ai mal à la tête.",
+   "J’ai un mal de tête."
+  ],
+  "distractors": [
+   "J’ai mal au dos.",
+   "Je vais bien."
+  ]
+ },
+ {
+  "id": "fr-loisirs",
+  "title": "Hobbys und Freizeit",
+  "rule": "fr-irreguliers",
+  "scene": "quotidien",
+  "passage": "Le samedi, je joue au foot. Le dimanche, je fais du vélo avec ma sœur.",
+  "question": "Was mache ich sonntags?",
+  "answer": "Du vélo",
+  "choices": [
+   "Du vélo",
+   "Du foot",
+   "Du yoga"
+  ],
+  "reason": "Le samedi, je joue au foot. Le dimanche, je fais du vélo avec ma sœur.",
+  "prompt": "Schlage einen Kinobesuch vor.",
+  "hint": "Beginne zum Beispiel mit „On …“.",
+  "answers": [
+   "On va au cinéma ?",
+   "Tu veux aller au cinéma ?"
+  ],
+  "distractors": [
+   "On va au parc ?",
+   "Je dors."
+  ]
+ },
+ {
+  "id": "fr-voyage",
+  "title": "Reisen und Urlaub",
+  "rule": "fr-futur",
+  "scene": "aeroport",
+  "passage": "Le vol pour Nice part à onze heures. La porte d’embarquement est la porte six.",
+  "question": "An welchem Flugsteig geht es nach Nizza?",
+  "answer": "Porte six",
+  "choices": [
+   "Porte six",
+   "Porte onze",
+   "Porte deux"
+  ],
+  "reason": "Le vol pour Nice part à onze heures. La porte d’embarquement est la porte six.",
+  "prompt": "Frage nach deinem Koffer.",
+  "hint": "Beginne zum Beispiel mit „Où …“.",
+  "answers": [
+   "Où est ma valise ?",
+   "Où se trouve ma valise ?"
+  ],
+  "distractors": [
+   "Où est mon billet ?",
+   "Voici ma carte."
+  ]
+ },
+ {
+  "id": "fr-transports",
+  "title": "Bus, Bahn und Verkehr",
+  "rule": "fr-prepositions",
+  "scene": "voyage",
+  "passage": "Le train pour Lyon part du quai quatre. Attention, le train pour Paris part du quai deux.",
+  "question": "Wo fährt der Zug nach Lyon ab?",
+  "answer": "Quai quatre",
+  "choices": [
+   "Quai quatre",
+   "Quai deux",
+   "Quai trois"
+  ],
+  "reason": "Le train pour Lyon part du quai quatre. Attention, le train pour Paris part du quai deux.",
+  "prompt": "Kaufe eine Fahrkarte nach Paris.",
+  "hint": "Beginne zum Beispiel mit „Un …“.",
+  "answers": [
+   "Un billet pour Paris, s’il vous plaît.",
+   "Je voudrais un billet pour Paris."
+  ],
+  "distractors": [
+   "Un billet pour Lyon.",
+   "À pied."
+  ]
+ },
+ {
+  "id": "fr-ville",
+  "title": "Wegbeschreibung",
+  "rule": "fr-questions",
+  "scene": "direction",
+  "passage": "Pour aller à la poste, traversez la place. Tournez ensuite à droite. La poste est en face du café.",
+  "question": "Wohin biege ich nach dem Platz ab?",
+  "answer": "À droite",
+  "choices": [
+   "À droite",
+   "À gauche",
+   "Tout droit"
+  ],
+  "reason": "Pour aller à la poste, traversez la place. Tournez ensuite à droite. La poste est en face du café.",
+  "prompt": "Frage nach dem Weg zum Bahnhof.",
+  "hint": "Beginne zum Beispiel mit „Où …“.",
+  "answers": [
+   "Où est la gare ?",
+   "Comment aller à la gare ?"
+  ],
+  "distractors": [
+   "Où est le musée ?",
+   "Je rentre."
+  ]
+ },
+ {
+  "id": "fr-routine",
+  "title": "Mein Tagesablauf",
+  "rule": "fr-present",
+  "scene": "quotidien",
+  "passage": "Je me lève à sept heures. À huit heures, je pars au travail. Je rentre à dix-sept heures.",
+  "question": "Wann stehe ich auf?",
+  "answer": "À sept heures",
+  "choices": [
+   "À sept heures",
+   "À huit heures",
+   "À dix-sept heures"
+  ],
+  "reason": "Je me lève à sept heures. À huit heures, je pars au travail. Je rentre à dix-sept heures.",
+  "prompt": "Sage, dass du morgens arbeitest.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je travaille le matin.",
+   "Le matin, je travaille."
+  ],
+  "distractors": [
+   "Je travaille le soir.",
+   "Je me repose."
+  ]
+ },
+ {
+  "id": "fr-emotions",
+  "title": "Gefühle und Befinden",
+  "rule": "fr-accord",
+  "scene": "medecin",
+  "passage": "Nora est contente de voir son frère. Il est fatigué après le voyage et veut dormir.",
+  "question": "Wie fühlt sich der Bruder?",
+  "answer": "Fatigué",
+  "choices": [
+   "Fatigué",
+   "Fier",
+   "Inquiet"
+  ],
+  "reason": "Nora est contente de voir son frère. Il est fatigué après le voyage et veut dormir.",
+  "prompt": "Sage, dass du müde bist.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je suis fatigué.",
+   "Je suis fatiguée."
+  ],
+  "distractors": [
+   "Je suis en forme.",
+   "Je suis malade."
+  ]
+ },
+ {
+  "id": "fr-verbes",
+  "title": "Häufige Verben",
+  "rule": "fr-irreguliers",
+  "scene": "travail",
+  "passage": "Léo veut apprendre à nager. Il va à la piscine le jeudi, après le travail.",
+  "question": "Was möchte Léo lernen?",
+  "answer": "Nager",
+  "choices": [
+   "Nager",
+   "Lire",
+   "Cuisiner"
+  ],
+  "reason": "Léo veut apprendre à nager. Il va à la piscine le jeudi, après le travail.",
+  "prompt": "Frage eine Person, ob sie schwimmen kann. Duze sie.",
+  "hint": "Beginne zum Beispiel mit „Tu …“.",
+  "answers": [
+   "Tu sais nager ?",
+   "Est-ce que tu sais nager ?"
+  ],
+  "distractors": [
+   "Tu veux lire ?",
+   "Je nage."
+  ]
+ },
+ {
+  "id": "fr-adjectifs",
+  "title": "Eigenschaften und Gegensätze",
+  "rule": "fr-accord",
+  "scene": "achats",
+  "passage": "Cet appartement est petit mais très clair. Le salon est calme et la cuisine est moderne.",
+  "question": "Wie ist das Wohnzimmer?",
+  "answer": "Calme",
+  "choices": [
+   "Calme",
+   "Sombre",
+   "Bruyant"
+  ],
+  "reason": "Cet appartement est petit mais très clair. Le salon est calme et la cuisine est moderne.",
+  "prompt": "Beschreibe einen interessanten Roman.",
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "answers": [
+   "Le roman est intéressant.",
+   "C’est un roman intéressant."
+  ],
+  "distractors": [
+   "Le livre est ennuyeux.",
+   "Il est tard."
+  ]
+ },
+ {
+  "id": "fr-position",
+  "title": "Orte und Präpositionen",
+  "rule": "fr-prepositions",
+  "scene": "direction",
+  "passage": "La clé est sous la chaise. Le sac est sur la table et le chat est dans la boîte.",
+  "question": "Wo ist der Schlüssel?",
+  "answer": "Sous la chaise",
+  "choices": [
+   "Sous la chaise",
+   "Sur la table",
+   "Dans la boîte"
+  ],
+  "reason": "La clé est sous la chaise. Le sac est sur la table et le chat est dans la boîte.",
+  "prompt": "Sage, dass die Katze auf dem Stuhl ist.",
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "answers": [
+   "Le chat est sur la chaise.",
+   "Sur la chaise, il y a le chat."
+  ],
+  "distractors": [
+   "Le chat est sous la chaise.",
+   "La clé est ici."
+  ]
+ },
+ {
+  "id": "fr-expressions",
+  "title": "Alltagsausdrücke",
+  "rule": "fr-negation",
+  "scene": "salut",
+  "passage": "Je ne comprends pas le mot. Je demande à Julie de parler plus lentement.",
+  "question": "Was soll Julie tun?",
+  "answer": "Parler plus lentement",
+  "choices": [
+   "Parler plus lentement",
+   "Écrire son nom",
+   "Partir"
+  ],
+  "reason": "Je ne comprends pas le mot. Je demande à Julie de parler plus lentement.",
+  "prompt": "Sage, dass du es nicht weißt.",
+  "hint": "Beginne zum Beispiel mit „Je …“.",
+  "answers": [
+   "Je ne sais pas.",
+   "Je l’ignore."
+  ],
+  "distractors": [
+   "Bien sûr.",
+   "Je comprends."
+  ]
+ },
+ {
+  "id": "fr-nature",
+  "title": "Tiere und Natur",
+  "rule": "fr-pluriel",
+  "scene": "quotidien",
+  "passage": "À la ferme, il y a trois chevaux et deux vaches. Un chien dort devant la porte.",
+  "question": "Welches Tier schläft?",
+  "answer": "Le chien",
+  "choices": [
+   "Le chien",
+   "Le cheval",
+   "La vache"
+  ],
+  "reason": "À la ferme, il y a trois chevaux et deux vaches. Un chien dort devant la porte.",
+  "prompt": "Sage, dass du einen Hund hast.",
+  "hint": "Beginne zum Beispiel mit „J’ai …“.",
+  "answers": [
+   "J’ai un chien.",
+   "Moi, j’ai un chien."
+  ],
+  "distractors": [
+   "J’ai un chat.",
+   "Je vois un lion."
+  ]
+ },
+ {
+  "id": "fr-numerique",
+  "title": "Telefon und Internet",
+  "rule": "fr-ordre",
+  "scene": "travail",
+  "passage": "Mon téléphone ne marche plus. J’écris un message sur mon ordinateur et je l’envoie à ma sœur.",
+  "question": "Wer bekommt die Nachricht?",
+  "answer": "Ma sœur",
+  "choices": [
+   "Ma sœur",
+   "Mon frère",
+   "Ma mère"
+  ],
+  "reason": "Mon téléphone ne marche plus. J’écris un message sur mon ordinateur et je l’envoie à ma sœur.",
+  "prompt": "Sage, dass das Telefon nicht funktioniert.",
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "answers": [
+   "Le téléphone ne marche pas.",
+   "Le téléphone ne fonctionne pas."
+  ],
+  "distractors": [
+   "Je vois le téléphone.",
+   "Le téléphone est là."
+  ]
+ },
+ {
+  "id": "fr-identite",
+  "title": "Meine Angaben",
+  "rule": "fr-elision",
+  "scene": "coordonnees",
+  "passage": "Je suis belge. Je vis à Dijon et je travaille à Beaune.",
+  "question": "Wo wohnt die Person?",
+  "choices": [
+   "Dijon",
+   "Beaune",
+   "Bruxelles"
+  ],
+  "answer": "Dijon",
+  "reason": "Je suis belge. Je vis à Dijon et je travaille à Beaune.",
+  "prompt": "Sag, dass du in Lyon wohnst.",
+  "answers": [
+   "J’habite à Lyon.",
+   "Je vis à Lyon.",
+   "Moi, j’habite à Lyon."
+  ],
+  "hint": "Beginne zum Beispiel mit „J’habite …“.",
+  "distractors": [
+   "J’habite à Lille.",
+   "Je viens de Lyon."
+  ]
+ },
+ {
+  "id": "fr-service",
+  "title": "Im Restaurant bestellen",
+  "rule": "fr-partitif",
+  "scene": "restaurant",
+  "passage": "Nous sommes trois. Nous avons une table pour dix-neuf heures au nom de Petit.",
+  "question": "Wie viele Personen kommen?",
+  "choices": [
+   "drei",
+   "zwei",
+   "vier"
+  ],
+  "answer": "drei",
+  "reason": "Nous sommes trois. Nous avons une table pour dix-neuf heures au nom de Petit.",
+  "prompt": "Bitte um einen Tisch für zwei Personen.",
+  "answers": [
+   "Une table pour deux, s’il vous plaît.",
+   "Je voudrais une table pour deux.",
+   "Avez-vous une table pour deux ?"
+  ],
+  "hint": "Beginne zum Beispiel mit „Une …“.",
+  "distractors": [
+   "Une table pour quatre.",
+   "Deux menus, merci."
+  ]
+ },
+ {
+  "id": "fr-boissons",
+  "title": "Getränke und kleine Snacks",
+  "rule": "fr-articles",
+  "scene": "cafe",
+  "passage": "Luc commande un thé vert et deux biscuits. Emma préfère un café au lait.",
+  "question": "Was trinkt Emma?",
+  "choices": [
+   "Milchkaffee",
+   "grünen Tee",
+   "Kakao"
+  ],
+  "answer": "Milchkaffee",
+  "reason": "Luc commande un thé vert et deux biscuits. Emma préfère un café au lait.",
+  "prompt": "Bestelle höflich einen grünen Tee.",
+  "answers": [
+   "Un thé vert, s’il vous plaît.",
+   "Je voudrais un thé vert.",
+   "Puis-je avoir un thé vert ?"
+  ],
+  "hint": "Beginne zum Beispiel mit „Un …“.",
+  "distractors": [
+   "Un café au lait.",
+   "Un thé noir."
+  ]
+ },
+ {
+  "id": "fr-sejour",
+  "title": "Übernachten im Hotel",
+  "rule": "fr-questions",
+  "scene": "hotel",
+  "passage": "La chambre coûte soixante euros. Le petit déjeuner coûte huit euros de plus.",
+  "question": "Was kostet das Frühstück?",
+  "choices": [
+   "8 Euro",
+   "60 Euro",
+   "68 Euro"
+  ],
+  "answer": "8 Euro",
+  "reason": "La chambre coûte soixante euros. Le petit déjeuner coûte huit euros de plus.",
+  "prompt": "Frage, ob das Frühstück inbegriffen ist.",
+  "answers": [
+   "Le petit déjeuner est compris ?",
+   "Est-ce que le petit déjeuner est inclus ?",
+   "Le petit déjeuner est-il compris ?"
+  ],
+  "hint": "Beginne zum Beispiel mit „Le …“.",
+  "distractors": [
+   "Le petit déjeuner est servi.",
+   "La chambre est libre."
+  ]
+ }
+]

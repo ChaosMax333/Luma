@@ -1,0 +1,902 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "pomme",
+   "gender": "f",
+   "article": "la",
+   "plural": "pommes",
+   "mass": false,
+   "forms": "feminin · Plural · les pommes",
+   "term": "la pomme",
+   "german": "der Apfel"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche den Apfel.",
+    "target": "Je lave la pomme."
+   },
+   {
+    "source": "Möchtest du den Apfel?",
+    "target": "Tu veux la pomme ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "poire",
+   "gender": "f",
+   "article": "la",
+   "plural": "poires",
+   "mass": false,
+   "forms": "feminin · Plural · les poires",
+   "term": "la poire",
+   "german": "die Birne"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Birne.",
+    "target": "Je lave la poire."
+   },
+   {
+    "source": "Möchtest du die Birne?",
+    "target": "Tu veux la poire ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "banane",
+   "gender": "f",
+   "article": "la",
+   "plural": "bananes",
+   "mass": false,
+   "forms": "feminin · Plural · les bananes",
+   "term": "la banane",
+   "german": "die Banane"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Banane.",
+    "target": "Je lave la banane."
+   },
+   {
+    "source": "Möchtest du die Banane?",
+    "target": "Tu veux la banane ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "orange",
+   "gender": "f",
+   "article": "l’",
+   "plural": "oranges",
+   "mass": false,
+   "forms": "feminin · Plural · les oranges",
+   "term": "l’orange",
+   "german": "die Orange"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Orange.",
+    "target": "Je lave l’orange."
+   },
+   {
+    "source": "Möchtest du die Orange?",
+    "target": "Tu veux l’orange ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "citron",
+   "gender": "m",
+   "article": "le",
+   "plural": "citrons",
+   "mass": false,
+   "forms": "maskulin · Plural · les citrons",
+   "term": "le citron",
+   "german": "die Zitrone"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Zitrone.",
+    "target": "Je lave le citron."
+   },
+   {
+    "source": "Möchtest du die Zitrone?",
+    "target": "Tu veux le citron ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "pêche",
+   "gender": "f",
+   "article": "la",
+   "plural": "pêches",
+   "mass": false,
+   "forms": "feminin · Plural · les pêches",
+   "term": "la pêche",
+   "german": "der Pfirsich"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche den Pfirsich.",
+    "target": "Je lave la pêche."
+   },
+   {
+    "source": "Möchtest du den Pfirsich?",
+    "target": "Tu veux la pêche ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "abricot",
+   "gender": "m",
+   "article": "l’",
+   "plural": "abricots",
+   "mass": false,
+   "forms": "maskulin · Plural · les abricots",
+   "term": "l’abricot",
+   "german": "die Aprikose"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Aprikose.",
+    "target": "Je lave l’abricot."
+   },
+   {
+    "source": "Möchtest du die Aprikose?",
+    "target": "Tu veux l’abricot ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "fraise",
+   "gender": "f",
+   "article": "la",
+   "plural": "fraises",
+   "mass": false,
+   "forms": "feminin · Plural · les fraises",
+   "term": "la fraise",
+   "german": "die Erdbeere"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Erdbeere.",
+    "target": "Je lave la fraise."
+   },
+   {
+    "source": "Möchtest du die Erdbeere?",
+    "target": "Tu veux la fraise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cerise",
+   "gender": "f",
+   "article": "la",
+   "plural": "cerises",
+   "mass": false,
+   "forms": "feminin · Plural · les cerises",
+   "term": "la cerise",
+   "german": "die Kirsche"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Kirsche.",
+    "target": "Je lave la cerise."
+   },
+   {
+    "source": "Möchtest du die Kirsche?",
+    "target": "Tu veux la cerise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "prune",
+   "gender": "f",
+   "article": "la",
+   "plural": "prunes",
+   "mass": false,
+   "forms": "feminin · Plural · les prunes",
+   "term": "la prune",
+   "german": "die Pflaume"
+  },
+  "examples": [
+   {
+    "source": "Ich wasche die Pflaume.",
+    "target": "Je lave la prune."
+   },
+   {
+    "source": "Möchtest du die Pflaume?",
+    "target": "Tu veux la prune ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "tomate",
+   "gender": "f",
+   "article": "la",
+   "plural": "tomates",
+   "mass": false,
+   "forms": "feminin · Plural · les tomates",
+   "term": "la tomate",
+   "german": "die Tomate"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Tomate.",
+    "target": "Je coupe la tomate."
+   },
+   {
+    "source": "Kannst du die Tomate wiegen?",
+    "target": "Tu peux peser la tomate ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "carotte",
+   "gender": "f",
+   "article": "la",
+   "plural": "carottes",
+   "mass": false,
+   "forms": "feminin · Plural · les carottes",
+   "term": "la carotte",
+   "german": "die Karotte"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Karotte.",
+    "target": "Je coupe la carotte."
+   },
+   {
+    "source": "Kannst du die Karotte wiegen?",
+    "target": "Tu peux peser la carotte ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "pomme de terre",
+   "gender": "f",
+   "article": "la",
+   "plural": "pommes de terre",
+   "mass": false,
+   "forms": "feminin · Plural · les pommes de terre",
+   "term": "la pomme de terre",
+   "german": "die Kartoffel"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Kartoffel.",
+    "target": "Je coupe la pomme de terre."
+   },
+   {
+    "source": "Kannst du die Kartoffel wiegen?",
+    "target": "Tu peux peser la pomme de terre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "concombre",
+   "gender": "m",
+   "article": "le",
+   "plural": "concombres",
+   "mass": false,
+   "forms": "maskulin · Plural · les concombres",
+   "term": "le concombre",
+   "german": "die Gurke"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Gurke.",
+    "target": "Je coupe le concombre."
+   },
+   {
+    "source": "Kannst du die Gurke wiegen?",
+    "target": "Tu peux peser le concombre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "courgette",
+   "gender": "f",
+   "article": "la",
+   "plural": "courgettes",
+   "mass": false,
+   "forms": "feminin · Plural · les courgettes",
+   "term": "la courgette",
+   "german": "die Zucchini"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Zucchini.",
+    "target": "Je coupe la courgette."
+   },
+   {
+    "source": "Kannst du die Zucchini wiegen?",
+    "target": "Tu peux peser la courgette ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "oignon",
+   "gender": "m",
+   "article": "l’",
+   "plural": "oignons",
+   "mass": false,
+   "forms": "maskulin · Plural · les oignons",
+   "term": "l’oignon",
+   "german": "die Zwiebel"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Zwiebel.",
+    "target": "Je coupe l’oignon."
+   },
+   {
+    "source": "Kannst du die Zwiebel wiegen?",
+    "target": "Tu peux peser l’oignon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "poivron",
+   "gender": "m",
+   "article": "le",
+   "plural": "poivrons",
+   "mass": false,
+   "forms": "maskulin · Plural · les poivrons",
+   "term": "le poivron",
+   "german": "die Paprika"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Paprika.",
+    "target": "Je coupe le poivron."
+   },
+   {
+    "source": "Kannst du die Paprika wiegen?",
+    "target": "Tu peux peser le poivron ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "salade",
+   "gender": "f",
+   "article": "la",
+   "plural": "salades",
+   "mass": false,
+   "forms": "feminin · Plural · les salades",
+   "term": "la salade",
+   "german": "der Salat"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide den Salat.",
+    "target": "Je coupe la salade."
+   },
+   {
+    "source": "Kannst du den Salat wiegen?",
+    "target": "Tu peux peser la salade ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "champignon",
+   "gender": "m",
+   "article": "le",
+   "plural": "champignons",
+   "mass": false,
+   "forms": "maskulin · Plural · les champignons",
+   "term": "le champignon",
+   "german": "der Pilz"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide den Pilz.",
+    "target": "Je coupe le champignon."
+   },
+   {
+    "source": "Kannst du den Pilz wiegen?",
+    "target": "Tu peux peser le champignon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "aubergine",
+   "gender": "f",
+   "article": "l’",
+   "plural": "aubergines",
+   "mass": false,
+   "forms": "feminin · Plural · les aubergines",
+   "term": "l’aubergine",
+   "german": "die Aubergine"
+  },
+  "examples": [
+   {
+    "source": "Ich schneide die Aubergine.",
+    "target": "Je coupe l’aubergine."
+   },
+   {
+    "source": "Kannst du die Aubergine wiegen?",
+    "target": "Tu peux peser l’aubergine ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "ananas",
+   "gender": "m",
+   "article": "l’",
+   "plural": "ananas",
+   "mass": false,
+   "forms": "maskulin · Plural · les ananas",
+   "term": "l’ananas",
+   "german": "die Ananas"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Ananas.",
+    "target": "Je prends l’ananas."
+   },
+   {
+    "source": "Hast du die Ananas probiert?",
+    "target": "Tu as goûté l’ananas ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "melon",
+   "gender": "m",
+   "article": "le",
+   "plural": "melons",
+   "mass": false,
+   "forms": "maskulin · Plural · les melons",
+   "term": "le melon",
+   "german": "die Melone"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Melone.",
+    "target": "Je prends le melon."
+   },
+   {
+    "source": "Hast du die Melone probiert?",
+    "target": "Tu as goûté le melon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "kiwi",
+   "gender": "m",
+   "article": "le",
+   "plural": "kiwis",
+   "mass": false,
+   "forms": "maskulin · Plural · les kiwis",
+   "term": "le kiwi",
+   "german": "die Kiwi"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Kiwi.",
+    "target": "Je prends le kiwi."
+   },
+   {
+    "source": "Hast du die Kiwi probiert?",
+    "target": "Tu as goûté le kiwi ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "mangue",
+   "gender": "f",
+   "article": "la",
+   "plural": "mangues",
+   "mass": false,
+   "forms": "feminin · Plural · les mangues",
+   "term": "la mangue",
+   "german": "die Mango"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Mango.",
+    "target": "Je prends la mangue."
+   },
+   {
+    "source": "Hast du die Mango probiert?",
+    "target": "Tu as goûté la mangue ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "framboise",
+   "gender": "f",
+   "article": "la",
+   "plural": "framboises",
+   "mass": false,
+   "forms": "feminin · Plural · les framboises",
+   "term": "la framboise",
+   "german": "die Himbeere"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Himbeere.",
+    "target": "Je prends la framboise."
+   },
+   {
+    "source": "Hast du die Himbeere probiert?",
+    "target": "Tu as goûté la framboise ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "pastèque",
+   "gender": "f",
+   "article": "la",
+   "plural": "pastèques",
+   "mass": false,
+   "forms": "feminin · Plural · les pastèques",
+   "term": "la pastèque",
+   "german": "die Wassermelone"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme die Wassermelone.",
+    "target": "Je prends la pastèque."
+   },
+   {
+    "source": "Hast du die Wassermelone probiert?",
+    "target": "Tu as goûté la pastèque ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "chou",
+   "gender": "m",
+   "article": "le",
+   "plural": "choux",
+   "mass": false,
+   "forms": "maskulin · Plural · les choux",
+   "term": "le chou",
+   "german": "der Kohl"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Kohl.",
+    "target": "Je prends le chou."
+   },
+   {
+    "source": "Hast du den Kohl probiert?",
+    "target": "Tu as goûté le chou ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "radis",
+   "gender": "m",
+   "article": "le",
+   "plural": "radis",
+   "mass": false,
+   "forms": "maskulin · Plural · les radis",
+   "term": "le radis",
+   "german": "der Rettich"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Rettich.",
+    "target": "Je prends le radis."
+   },
+   {
+    "source": "Hast du den Rettich probiert?",
+    "target": "Tu as goûté le radis ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "poireau",
+   "gender": "m",
+   "article": "le",
+   "plural": "poireaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les poireaux",
+   "term": "le poireau",
+   "german": "der Lauch"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Lauch.",
+    "target": "Je prends le poireau."
+   },
+   {
+    "source": "Hast du den Lauch probiert?",
+    "target": "Tu as goûté le poireau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "maïs",
+   "gender": "m",
+   "article": "le",
+   "plural": "maïs",
+   "mass": true,
+   "forms": "maskulin · meist als Stoff- oder Sammelbegriff",
+   "term": "le maïs",
+   "german": "der Mais"
+  },
+  "examples": [
+   {
+    "source": "Ich nehme den Mais.",
+    "target": "Je prends le maïs."
+   },
+   {
+    "source": "Hast du den Mais probiert?",
+    "target": "Tu as goûté le maïs ?"
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "un kilo de pommes",
+   "german": "ein Kilo Äpfel"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern ein Kilo Äpfel.",
+    "target": "Je voudrais un kilo de pommes."
+   },
+   {
+    "source": "Wir brauchen ein Kilo Äpfel.",
+    "target": "Il nous faut un kilo de pommes."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "un demi-kilo de poires",
+   "german": "ein halbes Kilo Birnen"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern ein halbes Kilo Birnen.",
+    "target": "Je voudrais un demi-kilo de poires."
+   },
+   {
+    "source": "Wir brauchen ein halbes Kilo Birnen.",
+    "target": "Il nous faut un demi-kilo de poires."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "une livre de fraises",
+   "german": "ein Pfund Erdbeeren"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern ein Pfund Erdbeeren.",
+    "target": "Je voudrais une livre de fraises."
+   },
+   {
+    "source": "Wir brauchen ein Pfund Erdbeeren.",
+    "target": "Il nous faut une livre de fraises."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "un peu de sel",
+   "german": "etwas Salz"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern etwas Salz.",
+    "target": "Je voudrais un peu de sel."
+   },
+   {
+    "source": "Wir brauchen etwas Salz.",
+    "target": "Il nous faut un peu de sel."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "une boîte de tomates",
+   "german": "eine Dose Tomaten"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern eine Dose Tomaten.",
+    "target": "Je voudrais une boîte de tomates."
+   },
+   {
+    "source": "Wir brauchen eine Dose Tomaten.",
+    "target": "Il nous faut une boîte de tomates."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "un sac de riz",
+   "german": "einen Sack Reis"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern einen Sack Reis.",
+    "target": "Je voudrais un sac de riz."
+   },
+   {
+    "source": "Wir brauchen einen Sack Reis.",
+    "target": "Il nous faut un sac de riz."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "une bouteille d’huile",
+   "german": "eine Flasche Öl"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern eine Flasche Öl.",
+    "target": "Je voudrais une bouteille d’huile."
+   },
+   {
+    "source": "Wir brauchen eine Flasche Öl.",
+    "target": "Il nous faut une bouteille d’huile."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "un bouquet de fleurs",
+   "german": "einen Blumenstrauß"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern einen Blumenstrauß.",
+    "target": "Je voudrais un bouquet de fleurs."
+   },
+   {
+    "source": "Wir brauchen einen Blumenstrauß.",
+    "target": "Il nous faut un bouquet de fleurs."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "une douzaine d’œufs",
+   "german": "ein Dutzend Eier"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern ein Dutzend Eier.",
+    "target": "Je voudrais une douzaine d’œufs."
+   },
+   {
+    "source": "Wir brauchen ein Dutzend Eier.",
+    "target": "Il nous faut une douzaine d’œufs."
+   }
+  ]
+ },
+ {
+  "part": "Menge",
+  "band": 4,
+  "entry": {
+   "term": "une tranche de melon",
+   "german": "eine Scheibe Melone"
+  },
+  "examples": [
+   {
+    "source": "Ich hätte gern eine Scheibe Melone.",
+    "target": "Je voudrais une tranche de melon."
+   },
+   {
+    "source": "Wir brauchen eine Scheibe Melone.",
+    "target": "Il nous faut une tranche de melon."
+   }
+  ]
+ }
+]

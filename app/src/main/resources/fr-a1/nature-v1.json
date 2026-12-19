@@ -1,0 +1,962 @@
+[
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chien",
+   "gender": "m",
+   "article": "le",
+   "plural": "chiens",
+   "mass": false,
+   "forms": "maskulin · Plural · les chiens",
+   "term": "le chien",
+   "german": "der Hund"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe den Hund.",
+    "target": "Je vois le chien."
+   },
+   {
+    "source": "Wo ist der Hund?",
+    "target": "Où est le chien ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chat",
+   "gender": "m",
+   "article": "le",
+   "plural": "chats",
+   "mass": false,
+   "forms": "maskulin · Plural · les chats",
+   "term": "le chat",
+   "german": "die Katze"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Katze.",
+    "target": "Je vois le chat."
+   },
+   {
+    "source": "Wo ist die Katze?",
+    "target": "Où est le chat ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cheval",
+   "gender": "m",
+   "article": "le",
+   "plural": "chevaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les chevaux",
+   "term": "le cheval",
+   "german": "das Pferd"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Pferd.",
+    "target": "Je vois le cheval."
+   },
+   {
+    "source": "Wo ist das Pferd?",
+    "target": "Où est le cheval ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "vache",
+   "gender": "f",
+   "article": "la",
+   "plural": "vaches",
+   "mass": false,
+   "forms": "feminin · Plural · les vaches",
+   "term": "la vache",
+   "german": "die Kuh"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Kuh.",
+    "target": "Je vois la vache."
+   },
+   {
+    "source": "Wo ist die Kuh?",
+    "target": "Où est la vache ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "cochon",
+   "gender": "m",
+   "article": "le",
+   "plural": "cochons",
+   "mass": false,
+   "forms": "maskulin · Plural · les cochons",
+   "term": "le cochon",
+   "german": "das Schwein"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Schwein.",
+    "target": "Je vois le cochon."
+   },
+   {
+    "source": "Wo ist das Schwein?",
+    "target": "Où est le cochon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "mouton",
+   "gender": "m",
+   "article": "le",
+   "plural": "moutons",
+   "mass": false,
+   "forms": "maskulin · Plural · les moutons",
+   "term": "le mouton",
+   "german": "das Schaf"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Schaf.",
+    "target": "Je vois le mouton."
+   },
+   {
+    "source": "Wo ist das Schaf?",
+    "target": "Où est le mouton ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "chèvre",
+   "gender": "f",
+   "article": "la",
+   "plural": "chèvres",
+   "mass": false,
+   "forms": "feminin · Plural · les chèvres",
+   "term": "la chèvre",
+   "german": "die Ziege"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Ziege.",
+    "target": "Je vois la chèvre."
+   },
+   {
+    "source": "Wo ist die Ziege?",
+    "target": "Où est la chèvre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "poule",
+   "gender": "f",
+   "article": "la",
+   "plural": "poules",
+   "mass": false,
+   "forms": "feminin · Plural · les poules",
+   "term": "la poule",
+   "german": "die Henne"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Henne.",
+    "target": "Je vois la poule."
+   },
+   {
+    "source": "Wo ist die Henne?",
+    "target": "Où est la poule ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "canard",
+   "gender": "m",
+   "article": "le",
+   "plural": "canards",
+   "mass": false,
+   "forms": "maskulin · Plural · les canards",
+   "term": "le canard",
+   "german": "die Ente"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe die Ente.",
+    "target": "Je vois le canard."
+   },
+   {
+    "source": "Wo ist die Ente?",
+    "target": "Où est le canard ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 1,
+  "entry": {
+   "lemma": "lapin",
+   "gender": "m",
+   "article": "le",
+   "plural": "lapins",
+   "mass": false,
+   "forms": "maskulin · Plural · les lapins",
+   "term": "le lapin",
+   "german": "das Kaninchen"
+  },
+  "examples": [
+   {
+    "source": "Ich sehe das Kaninchen.",
+    "target": "Je vois le lapin."
+   },
+   {
+    "source": "Wo ist das Kaninchen?",
+    "target": "Où est le lapin ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "oiseau",
+   "gender": "m",
+   "article": "l’",
+   "plural": "oiseaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les oiseaux",
+   "term": "l’oiseau",
+   "german": "der Vogel"
+  },
+  "examples": [
+   {
+    "source": "Der Vogel ist da.",
+    "target": "L’oiseau est là."
+   },
+   {
+    "source": "Siehst du den Vogel?",
+    "target": "Tu vois l’oiseau ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "ours",
+   "gender": "m",
+   "article": "l’",
+   "plural": "ours",
+   "mass": false,
+   "forms": "maskulin · Plural · les ours",
+   "term": "l’ours",
+   "german": "der Bär"
+  },
+  "examples": [
+   {
+    "source": "Der Bär ist da.",
+    "target": "L’ours est là."
+   },
+   {
+    "source": "Siehst du den Bären?",
+    "target": "Tu vois l’ours ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "lion",
+   "gender": "m",
+   "article": "le",
+   "plural": "lions",
+   "mass": false,
+   "forms": "maskulin · Plural · les lions",
+   "term": "le lion",
+   "german": "der Löwe"
+  },
+  "examples": [
+   {
+    "source": "Der Löwe ist da.",
+    "target": "Le lion est là."
+   },
+   {
+    "source": "Siehst du den Löwen?",
+    "target": "Tu vois le lion ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "éléphant",
+   "gender": "m",
+   "article": "l’",
+   "plural": "éléphants",
+   "mass": false,
+   "forms": "maskulin · Plural · les éléphants",
+   "term": "l’éléphant",
+   "german": "der Elefant"
+  },
+  "examples": [
+   {
+    "source": "Der Elefant ist da.",
+    "target": "L’éléphant est là."
+   },
+   {
+    "source": "Siehst du den Elefanten?",
+    "target": "Tu vois l’éléphant ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "renard",
+   "gender": "m",
+   "article": "le",
+   "plural": "renards",
+   "mass": false,
+   "forms": "maskulin · Plural · les renards",
+   "term": "le renard",
+   "german": "der Fuchs"
+  },
+  "examples": [
+   {
+    "source": "Der Fuchs ist da.",
+    "target": "Le renard est là."
+   },
+   {
+    "source": "Siehst du den Fuchs?",
+    "target": "Tu vois le renard ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "grenouille",
+   "gender": "f",
+   "article": "la",
+   "plural": "grenouilles",
+   "mass": false,
+   "forms": "feminin · Plural · les grenouilles",
+   "term": "la grenouille",
+   "german": "der Frosch"
+  },
+  "examples": [
+   {
+    "source": "Der Frosch ist da.",
+    "target": "La grenouille est là."
+   },
+   {
+    "source": "Siehst du den Frosch?",
+    "target": "Tu vois la grenouille ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "abeille",
+   "gender": "f",
+   "article": "l’",
+   "plural": "abeilles",
+   "mass": false,
+   "forms": "feminin · Plural · les abeilles",
+   "term": "l’abeille",
+   "german": "die Biene"
+  },
+  "examples": [
+   {
+    "source": "Die Biene ist da.",
+    "target": "L’abeille est là."
+   },
+   {
+    "source": "Siehst du die Biene?",
+    "target": "Tu vois l’abeille ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "papillon",
+   "gender": "m",
+   "article": "le",
+   "plural": "papillons",
+   "mass": false,
+   "forms": "maskulin · Plural · les papillons",
+   "term": "le papillon",
+   "german": "der Schmetterling"
+  },
+  "examples": [
+   {
+    "source": "Der Schmetterling ist da.",
+    "target": "Le papillon est là."
+   },
+   {
+    "source": "Siehst du den Schmetterling?",
+    "target": "Tu vois le papillon ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "araignée",
+   "gender": "f",
+   "article": "l’",
+   "plural": "araignées",
+   "mass": false,
+   "forms": "feminin · Plural · les araignées",
+   "term": "l’araignée",
+   "german": "die Spinne"
+  },
+  "examples": [
+   {
+    "source": "Die Spinne ist da.",
+    "target": "L’araignée est là."
+   },
+   {
+    "source": "Siehst du die Spinne?",
+    "target": "Tu vois l’araignée ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 2,
+  "entry": {
+   "lemma": "mouche",
+   "gender": "f",
+   "article": "la",
+   "plural": "mouches",
+   "mass": false,
+   "forms": "feminin · Plural · les mouches",
+   "term": "la mouche",
+   "german": "die Fliege"
+  },
+  "examples": [
+   {
+    "source": "Die Fliege ist da.",
+    "target": "La mouche est là."
+   },
+   {
+    "source": "Siehst du die Fliege?",
+    "target": "Tu vois la mouche ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "arbre",
+   "gender": "m",
+   "article": "l’",
+   "plural": "arbres",
+   "mass": false,
+   "forms": "maskulin · Plural · les arbres",
+   "term": "l’arbre",
+   "german": "der Baum"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Baum an!",
+    "target": "Regarde l’arbre !"
+   },
+   {
+    "source": "Ich fotografiere den Baum.",
+    "target": "Je photographie l’arbre."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "fleur",
+   "gender": "f",
+   "article": "la",
+   "plural": "fleurs",
+   "mass": false,
+   "forms": "feminin · Plural · les fleurs",
+   "term": "la fleur",
+   "german": "die Blume"
+  },
+  "examples": [
+   {
+    "source": "Schau dir die Blume an!",
+    "target": "Regarde la fleur !"
+   },
+   {
+    "source": "Ich fotografiere die Blume.",
+    "target": "Je photographie la fleur."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "plante",
+   "gender": "f",
+   "article": "la",
+   "plural": "plantes",
+   "mass": false,
+   "forms": "feminin · Plural · les plantes",
+   "term": "la plante",
+   "german": "die Pflanze"
+  },
+  "examples": [
+   {
+    "source": "Schau dir die Pflanze an!",
+    "target": "Regarde la plante !"
+   },
+   {
+    "source": "Ich fotografiere die Pflanze.",
+    "target": "Je photographie la plante."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "herbe",
+   "gender": "f",
+   "article": "l’",
+   "plural": "herbes",
+   "mass": true,
+   "forms": "feminin · meist als Stoff- oder Sammelbegriff",
+   "term": "l’herbe",
+   "german": "das Gras"
+  },
+  "examples": [
+   {
+    "source": "Schau dir das Gras an!",
+    "target": "Regarde l’herbe !"
+   },
+   {
+    "source": "Ich fotografiere das Gras.",
+    "target": "Je photographie l’herbe."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "forêt",
+   "gender": "f",
+   "article": "la",
+   "plural": "forêts",
+   "mass": false,
+   "forms": "feminin · Plural · les forêts",
+   "term": "la forêt",
+   "german": "der Wald"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Wald an!",
+    "target": "Regarde la forêt !"
+   },
+   {
+    "source": "Ich fotografiere den Wald.",
+    "target": "Je photographie la forêt."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "champ",
+   "gender": "m",
+   "article": "le",
+   "plural": "champs",
+   "mass": false,
+   "forms": "maskulin · Plural · les champs",
+   "term": "le champ",
+   "german": "das Feld"
+  },
+  "examples": [
+   {
+    "source": "Schau dir das Feld an!",
+    "target": "Regarde le champ !"
+   },
+   {
+    "source": "Ich fotografiere das Feld.",
+    "target": "Je photographie le champ."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "lac",
+   "gender": "m",
+   "article": "le",
+   "plural": "lacs",
+   "mass": false,
+   "forms": "maskulin · Plural · les lacs",
+   "term": "le lac",
+   "german": "der See"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den See an!",
+    "target": "Regarde le lac !"
+   },
+   {
+    "source": "Ich fotografiere den See.",
+    "target": "Je photographie le lac."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "rivière",
+   "gender": "f",
+   "article": "la",
+   "plural": "rivières",
+   "mass": false,
+   "forms": "feminin · Plural · les rivières",
+   "term": "la rivière",
+   "german": "der Fluss"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Fluss an!",
+    "target": "Regarde la rivière !"
+   },
+   {
+    "source": "Ich fotografiere den Fluss.",
+    "target": "Je photographie la rivière."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "île",
+   "gender": "f",
+   "article": "l’",
+   "plural": "îles",
+   "mass": false,
+   "forms": "feminin · Plural · les îles",
+   "term": "l’île",
+   "german": "die Insel"
+  },
+  "examples": [
+   {
+    "source": "Schau dir die Insel an!",
+    "target": "Regarde l’île !"
+   },
+   {
+    "source": "Ich fotografiere die Insel.",
+    "target": "Je photographie l’île."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "rocher",
+   "gender": "m",
+   "article": "le",
+   "plural": "rochers",
+   "mass": false,
+   "forms": "maskulin · Plural · les rochers",
+   "term": "le rocher",
+   "german": "der Felsen"
+  },
+  "examples": [
+   {
+    "source": "Schau dir den Felsen an!",
+    "target": "Regarde le rocher !"
+   },
+   {
+    "source": "Ich fotografiere den Felsen.",
+    "target": "Je photographie le rocher."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "colline",
+   "gender": "f",
+   "article": "la",
+   "plural": "collines",
+   "mass": false,
+   "forms": "feminin · Plural · les collines",
+   "term": "la colline",
+   "german": "der Hügel"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Hügel.",
+    "target": "Je dessine la colline."
+   },
+   {
+    "source": "Der Hügel ist auf der Karte.",
+    "target": "La colline est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "vallée",
+   "gender": "f",
+   "article": "la",
+   "plural": "vallées",
+   "mass": false,
+   "forms": "feminin · Plural · les vallées",
+   "term": "la vallée",
+   "german": "das Tal"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Tal.",
+    "target": "Je dessine la vallée."
+   },
+   {
+    "source": "Das Tal ist auf der Karte.",
+    "target": "La vallée est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "fleuve",
+   "gender": "m",
+   "article": "le",
+   "plural": "fleuves",
+   "mass": false,
+   "forms": "maskulin · Plural · les fleuves",
+   "term": "le fleuve",
+   "german": "der Strom"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Strom.",
+    "target": "Je dessine le fleuve."
+   },
+   {
+    "source": "Der Strom ist auf der Karte.",
+    "target": "Le fleuve est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "cascade",
+   "gender": "f",
+   "article": "la",
+   "plural": "cascades",
+   "mass": false,
+   "forms": "feminin · Plural · les cascades",
+   "term": "la cascade",
+   "german": "der Wasserfall"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Wasserfall.",
+    "target": "Je dessine la cascade."
+   },
+   {
+    "source": "Der Wasserfall ist auf der Karte.",
+    "target": "La cascade est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "village",
+   "gender": "m",
+   "article": "le",
+   "plural": "villages",
+   "mass": false,
+   "forms": "maskulin · Plural · les villages",
+   "term": "le village",
+   "german": "das Dorf"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Dorf.",
+    "target": "Je dessine le village."
+   },
+   {
+    "source": "Das Dorf ist auf der Karte.",
+    "target": "Le village est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "château",
+   "gender": "m",
+   "article": "le",
+   "plural": "châteaux",
+   "mass": false,
+   "forms": "maskulin · Plural · les châteaux",
+   "term": "le château",
+   "german": "das Schloss"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne das Schloss.",
+    "target": "Je dessine le château."
+   },
+   {
+    "source": "Das Schloss ist auf der Karte.",
+    "target": "Le château est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "ferme",
+   "gender": "f",
+   "article": "la",
+   "plural": "fermes",
+   "mass": false,
+   "forms": "feminin · Plural · les fermes",
+   "term": "la ferme",
+   "german": "der Bauernhof"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Bauernhof.",
+    "target": "Je dessine la ferme."
+   },
+   {
+    "source": "Der Bauernhof ist auf der Karte.",
+    "target": "La ferme est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "zoo",
+   "gender": "m",
+   "article": "le",
+   "plural": "zoos",
+   "mass": false,
+   "forms": "maskulin · Plural · les zoos",
+   "term": "le zoo",
+   "german": "der Zoo"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Zoo.",
+    "target": "Je dessine le zoo."
+   },
+   {
+    "source": "Der Zoo ist auf der Karte.",
+    "target": "Le zoo est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "grotte",
+   "gender": "f",
+   "article": "la",
+   "plural": "grottes",
+   "mass": false,
+   "forms": "feminin · Plural · les grottes",
+   "term": "la grotte",
+   "german": "die Höhle"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne die Höhle.",
+    "target": "Je dessine la grotte."
+   },
+   {
+    "source": "Die Höhle ist auf der Karte.",
+    "target": "La grotte est sur la carte."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "jardin public",
+   "gender": "m",
+   "article": "le",
+   "plural": "jardins publics",
+   "mass": false,
+   "forms": "maskulin · Plural · les jardins publics",
+   "term": "le jardin public",
+   "german": "der Stadtgarten"
+  },
+  "examples": [
+   {
+    "source": "Ich zeichne den Stadtgarten.",
+    "target": "Je dessine le jardin public."
+   },
+   {
+    "source": "Der Stadtgarten ist auf der Karte.",
+    "target": "Le jardin public est sur la carte."
+   }
+  ]
+ }
+]

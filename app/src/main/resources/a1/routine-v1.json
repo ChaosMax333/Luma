@@ -1,0 +1,246 @@
+[
+  {
+    "pos": "Verbgruppe",
+    "en": "I *.",
+    "de": "Ich *.",
+    "more": "I usually * at seven.",
+    "other": "Normalerweise * ich um sieben.",
+    "words": [
+      {
+        "term": "wake up",
+        "german": "aufwachen",
+        "other": "Normalerweise wache ich um sieben auf.",
+        "translation": "Ich wache auf."
+      },
+      {
+        "term": "get dressed",
+        "german": "sich anziehen",
+        "other": "Normalerweise ziehe ich mich um sieben an.",
+        "translation": "Ich ziehe mich an."
+      },
+      {
+        "term": "have a shower",
+        "german": "duschen",
+        "other": "Normalerweise dusche ich um sieben.",
+        "translation": "Ich dusche."
+      },
+      {
+        "term": "brush my teeth",
+        "german": "die Zähne putzen",
+        "other": "Normalerweise putze ich um sieben meine Zähne.",
+        "translation": "Ich putze meine Zähne."
+      },
+      {
+        "term": "wash my face",
+        "german": "das Gesicht waschen",
+        "other": "Normalerweise wasche ich um sieben mein Gesicht.",
+        "translation": "Ich wasche mein Gesicht."
+      },
+      {
+        "term": "have breakfast",
+        "german": "frühstücken",
+        "other": "Normalerweise frühstücke ich um sieben.",
+        "translation": "Ich frühstücke."
+      },
+      {
+        "term": "leave home",
+        "german": "das Haus verlassen",
+        "other": "Normalerweise verlasse ich um sieben das Haus.",
+        "translation": "Ich verlasse das Haus."
+      },
+      {
+        "term": "go to work",
+        "german": "zur Arbeit gehen",
+        "other": "Normalerweise gehe ich um sieben zur Arbeit.",
+        "translation": "Ich gehe zur Arbeit."
+      },
+      {
+        "term": "go to school",
+        "german": "zur Schule gehen",
+        "other": "Normalerweise gehe ich um sieben zur Schule.",
+        "translation": "Ich gehe zur Schule."
+      },
+      {
+        "term": "take the bus",
+        "german": "den Bus nehmen",
+        "other": "Normalerweise nehme ich um sieben den Bus.",
+        "translation": "Ich nehme den Bus."
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "I want to *.",
+    "de": "Ich möchte *.",
+    "more": "After work I can *.",
+    "other": "Nach der Arbeit kann ich *.",
+    "words": [
+      {
+        "term": "have lunch",
+        "german": "zu Mittag essen"
+      },
+      {
+        "term": "go home",
+        "german": "nach Hause gehen"
+      },
+      {
+        "term": "come back",
+        "german": "zurückkommen"
+      },
+      {
+        "term": "do the shopping",
+        "german": "einkaufen"
+      },
+      {
+        "term": "make dinner",
+        "german": "das Abendessen zubereiten"
+      },
+      {
+        "term": "rest",
+        "german": "mich ausruhen"
+      },
+      {
+        "term": "phone a friend",
+        "german": "einen Freund anrufen"
+      },
+      {
+        "term": "read a book",
+        "german": "ein Buch lesen"
+      },
+      {
+        "term": "get ready",
+        "german": "mich fertig machen"
+      },
+      {
+        "term": "go to bed",
+        "german": "ins Bett gehen"
+      }
+    ]
+  },
+  {
+    "pos": "Adverb",
+    "en": "I * walk to work.",
+    "de": "Ich gehe * zu Fuß zur Arbeit.",
+    "more": "We * have breakfast together.",
+    "other": "Wir frühstücken * zusammen.",
+    "words": [
+      {
+        "term": "always",
+        "german": "immer",
+        "antonyms": [
+          "never"
+        ]
+      },
+      {
+        "term": "usually",
+        "german": "normalerweise",
+        "synonyms": [
+          "normally"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I normally walk to work."
+          ],
+          [
+            "We normally have breakfast together."
+          ]
+        ]
+      },
+      {
+        "term": "often",
+        "german": "oft",
+        "synonyms": [
+          "frequently"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I frequently walk to work."
+          ],
+          [
+            "We frequently have breakfast together."
+          ]
+        ]
+      },
+      {
+        "term": "sometimes",
+        "german": "manchmal"
+      },
+      {
+        "term": "never",
+        "german": "nie",
+        "antonyms": [
+          "always"
+        ]
+      },
+      {
+        "term": "hardly ever",
+        "german": "fast nie"
+      },
+      {
+        "term": "normally",
+        "german": "in der Regel"
+      },
+      {
+        "term": "also",
+        "german": "auch"
+      },
+      {
+        "term": "still",
+        "german": "immer noch"
+      },
+      {
+        "term": "rarely",
+        "german": "selten"
+      }
+    ]
+  },
+  {
+    "pos": "Zeitangabe",
+    "en": "I read *.",
+    "de": "Ich lese *.",
+    "more": "Do you listen to music *?",
+    "other": "Hörst du * Musik?",
+    "words": [
+      {
+        "term": "every morning",
+        "german": "jeden Morgen"
+      },
+      {
+        "term": "every evening",
+        "german": "jeden Abend"
+      },
+      {
+        "term": "at night",
+        "german": "nachts"
+      },
+      {
+        "term": "after work",
+        "german": "nach der Arbeit"
+      },
+      {
+        "term": "before school",
+        "german": "vor der Schule"
+      },
+      {
+        "term": "after lunch",
+        "german": "nach dem Mittagessen"
+      },
+      {
+        "term": "before dinner",
+        "german": "vor dem Abendessen"
+      },
+      {
+        "term": "in the afternoon",
+        "german": "nachmittags"
+      },
+      {
+        "term": "once a week",
+        "german": "einmal pro Woche"
+      },
+      {
+        "term": "twice a month",
+        "german": "zweimal im Monat"
+      }
+    ]
+  }
+]

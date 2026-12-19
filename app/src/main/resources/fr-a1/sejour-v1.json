@@ -1,0 +1,733 @@
+[
+ {
+  "entry": {
+   "term": "une chambre à deux lits",
+   "german": "ein Zimmer mit zwei Betten"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre à deux lits.",
+    "source": "Ich suche ein Zimmer mit zwei Betten."
+   },
+   {
+    "target": "Vous avez une chambre à deux lits ?",
+    "source": "Haben Sie ein Zimmer mit zwei Betten?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre avec baignoire",
+   "german": "ein Zimmer mit Badewanne"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre avec baignoire.",
+    "source": "Ich suche ein Zimmer mit Badewanne."
+   },
+   {
+    "target": "Vous avez une chambre avec baignoire ?",
+    "source": "Haben Sie ein Zimmer mit Badewanne?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre familiale",
+   "german": "ein Familienzimmer"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre familiale.",
+    "source": "Ich suche ein Familienzimmer."
+   },
+   {
+    "target": "Vous avez une chambre familiale ?",
+    "source": "Haben Sie ein Familienzimmer?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre calme",
+   "german": "ein ruhiges Zimmer",
+   "synonyms": [
+    "une chambre tranquille"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je cherche une chambre tranquille."
+    ],
+    [
+     "Vous avez une chambre tranquille ?"
+    ]
+   ]
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre calme.",
+    "source": "Ich suche ein ruhiges Zimmer."
+   },
+   {
+    "target": "Vous avez une chambre calme ?",
+    "source": "Haben Sie ein ruhiges Zimmer?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre avec vue",
+   "german": "ein Zimmer mit Aussicht"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre avec vue.",
+    "source": "Ich suche ein Zimmer mit Aussicht."
+   },
+   {
+    "target": "Vous avez une chambre avec vue ?",
+    "source": "Haben Sie ein Zimmer mit Aussicht?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre avec balcon",
+   "german": "ein Zimmer mit Balkon"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre avec balcon.",
+    "source": "Ich suche ein Zimmer mit Balkon."
+   },
+   {
+    "target": "Vous avez une chambre avec balcon ?",
+    "source": "Haben Sie ein Zimmer mit Balkon?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre avec douche",
+   "german": "ein Zimmer mit Dusche"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre avec douche.",
+    "source": "Ich suche ein Zimmer mit Dusche."
+   },
+   {
+    "target": "Vous avez une chambre avec douche ?",
+    "source": "Haben Sie ein Zimmer mit Dusche?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre au rez-de-chaussée",
+   "german": "ein Zimmer im Erdgeschoss"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre au rez-de-chaussée.",
+    "source": "Ich suche ein Zimmer im Erdgeschoss."
+   },
+   {
+    "target": "Vous avez une chambre au rez-de-chaussée ?",
+    "source": "Haben Sie ein Zimmer im Erdgeschoss?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre pour deux",
+   "german": "ein Zimmer für zwei"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre pour deux.",
+    "source": "Ich suche ein Zimmer für zwei."
+   },
+   {
+    "target": "Vous avez une chambre pour deux ?",
+    "source": "Haben Sie ein Zimmer für zwei?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une chambre non-fumeur",
+   "german": "ein Nichtraucherzimmer"
+  },
+  "part": "Zimmerwunsch",
+  "band": 1,
+  "examples": [
+   {
+    "target": "Je cherche une chambre non-fumeur.",
+    "source": "Ich suche ein Nichtraucherzimmer."
+   },
+   {
+    "target": "Vous avez une chambre non-fumeur ?",
+    "source": "Haben Sie ein Nichtraucherzimmer?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour une nuit",
+   "german": "für eine Nacht"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour une nuit.",
+    "source": "Ich buche ein Zimmer für eine Nacht."
+   },
+   {
+    "target": "Vous avez une place pour une nuit ?",
+    "source": "Haben Sie einen Platz für eine Nacht?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour deux nuits",
+   "german": "für zwei Nächte"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour deux nuits.",
+    "source": "Ich buche ein Zimmer für zwei Nächte."
+   },
+   {
+    "target": "Vous avez une place pour deux nuits ?",
+    "source": "Haben Sie einen Platz für zwei Nächte?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour trois jours",
+   "german": "für drei Tage"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour trois jours.",
+    "source": "Ich buche ein Zimmer für drei Tage."
+   },
+   {
+    "target": "Vous avez une place pour trois jours ?",
+    "source": "Haben Sie einen Platz für drei Tage?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour une semaine",
+   "german": "für eine Woche"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour une semaine.",
+    "source": "Ich buche ein Zimmer für eine Woche."
+   },
+   {
+    "target": "Vous avez une place pour une semaine ?",
+    "source": "Haben Sie einen Platz für eine Woche?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour le week-end",
+   "german": "für das Wochenende"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour le week-end.",
+    "source": "Ich buche ein Zimmer für das Wochenende."
+   },
+   {
+    "target": "Vous avez une place pour le week-end ?",
+    "source": "Haben Sie einen Platz für das Wochenende?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour ce soir",
+   "german": "für heute Abend"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour ce soir.",
+    "source": "Ich buche ein Zimmer für heute Abend."
+   },
+   {
+    "target": "Vous avez une place pour ce soir ?",
+    "source": "Haben Sie einen Platz für heute Abend?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour demain soir",
+   "german": "für morgen Abend"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour demain soir.",
+    "source": "Ich buche ein Zimmer für morgen Abend."
+   },
+   {
+    "target": "Vous avez une place pour demain soir ?",
+    "source": "Haben Sie einen Platz für morgen Abend?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour vendredi soir",
+   "german": "für Freitagabend"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour vendredi soir.",
+    "source": "Ich buche ein Zimmer für Freitagabend."
+   },
+   {
+    "target": "Vous avez une place pour vendredi soir ?",
+    "source": "Haben Sie einen Platz für Freitagabend?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour ce mois-ci",
+   "german": "für diesen Monat"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour ce mois-ci.",
+    "source": "Ich buche ein Zimmer für diesen Monat."
+   },
+   {
+    "target": "Vous avez une place pour ce mois-ci ?",
+    "source": "Haben Sie einen Platz für diesen Monat?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "pour les vacances",
+   "german": "für die Ferien"
+  },
+  "part": "Dauer",
+  "band": 2,
+  "examples": [
+   {
+    "target": "Je réserve une chambre pour les vacances.",
+    "source": "Ich buche ein Zimmer für die Ferien."
+   },
+   {
+    "target": "Vous avez une place pour les vacances ?",
+    "source": "Haben Sie einen Platz für die Ferien?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un oreiller supplémentaire",
+   "german": "ein weiteres Kopfkissen"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un oreiller supplémentaire ?",
+    "source": "Kann ich ein weiteres Kopfkissen bekommen?"
+   },
+   {
+    "target": "Je demande un oreiller supplémentaire à la réception.",
+    "source": "Ich bitte an der Rezeption um ein weiteres Kopfkissen."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une couverture",
+   "german": "eine Decke"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir une couverture ?",
+    "source": "Kann ich eine Decke bekommen?"
+   },
+   {
+    "target": "Je demande une couverture à la réception.",
+    "source": "Ich bitte an der Rezeption um eine Decke."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une serviette propre",
+   "german": "ein sauberes Handtuch"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir une serviette propre ?",
+    "source": "Kann ich ein sauberes Handtuch bekommen?"
+   },
+   {
+    "target": "Je demande une serviette propre à la réception.",
+    "source": "Ich bitte an der Rezeption um ein sauberes Handtuch."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un sèche-cheveux",
+   "german": "einen Föhn"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un sèche-cheveux ?",
+    "source": "Kann ich einen Föhn bekommen?"
+   },
+   {
+    "target": "Je demande un sèche-cheveux à la réception.",
+    "source": "Ich bitte an der Rezeption um einen Föhn."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un lit bébé",
+   "german": "ein Babybett"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un lit bébé ?",
+    "source": "Kann ich ein Babybett bekommen?"
+   },
+   {
+    "target": "Je demande un lit bébé à la réception.",
+    "source": "Ich bitte an der Rezeption um ein Babybett."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un adaptateur",
+   "german": "einen Adapter"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un adaptateur ?",
+    "source": "Kann ich einen Adapter bekommen?"
+   },
+   {
+    "target": "Je demande un adaptateur à la réception.",
+    "source": "Ich bitte an der Rezeption um einen Adapter."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "une autre clé",
+   "german": "einen weiteren Schlüssel"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir une autre clé ?",
+    "source": "Kann ich einen weiteren Schlüssel bekommen?"
+   },
+   {
+    "target": "Je demande une autre clé à la réception.",
+    "source": "Ich bitte an der Rezeption um einen weiteren Schlüssel."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un drap propre",
+   "german": "ein sauberes Bettlaken"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un drap propre ?",
+    "source": "Kann ich ein sauberes Bettlaken bekommen?"
+   },
+   {
+    "target": "Je demande un drap propre à la réception.",
+    "source": "Ich bitte an der Rezeption um ein sauberes Bettlaken."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un peignoir",
+   "german": "einen Bademantel"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un peignoir ?",
+    "source": "Kann ich einen Bademantel bekommen?"
+   },
+   {
+    "target": "Je demande un peignoir à la réception.",
+    "source": "Ich bitte an der Rezeption um einen Bademantel."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "un cintre",
+   "german": "einen Kleiderbügel"
+  },
+  "part": "Ausstattung",
+  "band": 3,
+  "examples": [
+   {
+    "target": "Je peux avoir un cintre ?",
+    "source": "Kann ich einen Kleiderbügel bekommen?"
+   },
+   {
+    "target": "Je demande un cintre à la réception.",
+    "source": "Ich bitte an der Rezeption um einen Kleiderbügel."
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "confirmer ma réservation",
+   "german": "meine Buchung bestätigen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore confirmer ma réservation.",
+    "source": "Ich muss noch meine Buchung bestätigen."
+   },
+   {
+    "target": "Je peux confirmer ma réservation maintenant ?",
+    "source": "Kann ich jetzt meine Buchung bestätigen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "annuler ma réservation",
+   "german": "meine Buchung stornieren"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore annuler ma réservation.",
+    "source": "Ich muss noch meine Buchung stornieren."
+   },
+   {
+    "target": "Je peux annuler ma réservation maintenant ?",
+    "source": "Kann ich jetzt meine Buchung stornieren?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "laisser mes bagages",
+   "german": "mein Gepäck abstellen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore laisser mes bagages.",
+    "source": "Ich muss noch mein Gepäck abstellen."
+   },
+   {
+    "target": "Je peux laisser mes bagages maintenant ?",
+    "source": "Kann ich jetzt mein Gepäck abstellen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "prendre l’ascenseur",
+   "german": "den Aufzug nehmen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore prendre l’ascenseur.",
+    "source": "Ich muss noch den Aufzug nehmen."
+   },
+   {
+    "target": "Je peux prendre l’ascenseur maintenant ?",
+    "source": "Kann ich jetzt den Aufzug nehmen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "demander le code wifi",
+   "german": "nach dem WLAN-Code fragen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore demander le code wifi.",
+    "source": "Ich muss noch nach dem WLAN-Code fragen."
+   },
+   {
+    "target": "Je peux demander le code wifi maintenant ?",
+    "source": "Kann ich jetzt nach dem WLAN-Code fragen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "appeler la réception",
+   "german": "die Rezeption anrufen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore appeler la réception.",
+    "source": "Ich muss noch die Rezeption anrufen."
+   },
+   {
+    "target": "Je peux appeler la réception maintenant ?",
+    "source": "Kann ich jetzt die Rezeption anrufen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "prolonger mon séjour",
+   "german": "meinen Aufenthalt verlängern"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore prolonger mon séjour.",
+    "source": "Ich muss noch meinen Aufenthalt verlängern."
+   },
+   {
+    "target": "Je peux prolonger mon séjour maintenant ?",
+    "source": "Kann ich jetzt meinen Aufenthalt verlängern?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "rendre la clé",
+   "german": "den Schlüssel zurückgeben"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore rendre la clé.",
+    "source": "Ich muss noch den Schlüssel zurückgeben."
+   },
+   {
+    "target": "Je peux rendre la clé maintenant ?",
+    "source": "Kann ich jetzt den Schlüssel zurückgeben?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "libérer la chambre",
+   "german": "das Zimmer räumen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore libérer la chambre.",
+    "source": "Ich muss noch das Zimmer räumen."
+   },
+   {
+    "target": "Je peux libérer la chambre maintenant ?",
+    "source": "Kann ich jetzt das Zimmer räumen?"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "term": "payer la facture",
+   "german": "die Rechnung bezahlen"
+  },
+  "part": "Verbgruppe",
+  "band": 4,
+  "examples": [
+   {
+    "target": "Je dois encore payer la facture.",
+    "source": "Ich muss noch die Rechnung bezahlen."
+   },
+   {
+    "target": "Je peux payer la facture maintenant ?",
+    "source": "Kann ich jetzt die Rechnung bezahlen?"
+   }
+  ]
+ }
+]

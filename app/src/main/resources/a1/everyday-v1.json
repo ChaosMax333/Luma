@@ -1,0 +1,267 @@
+[
+  {
+    "pos": "Wendung",
+    "en": "I say “*”.",
+    "de": "Ich sage „*“.",
+    "more": "The visitor says “*”.",
+    "other": "Der Besucher sagt „*“.",
+    "words": [
+      {
+        "term": "Just a moment",
+        "german": "Einen Augenblick",
+        "example": "Just a moment, please.",
+        "translation": "Einen Augenblick bitte."
+      },
+      {
+        "term": "One more time",
+        "german": "Noch einmal",
+        "example": "Can you say that one more time?",
+        "translation": "Kannst du das noch einmal sagen?"
+      },
+      {
+        "term": "After you",
+        "german": "Nach Ihnen",
+        "example": "After you, Mrs Bell.",
+        "translation": "Nach Ihnen, Frau Bell."
+      },
+      {
+        "term": "Here you are",
+        "german": "Bitte sehr",
+        "example": "Here you are! Two tickets to York.",
+        "translation": "Bitte sehr, zwei Fahrkarten nach York."
+      },
+      {
+        "term": "No thanks",
+        "german": "Nein danke",
+        "example": "No thanks. I'm full.",
+        "translation": "Nein danke, ich bin satt."
+      },
+      {
+        "term": "Yes please",
+        "german": "Ja bitte",
+        "example": "Yes please. I'd love some tea.",
+        "translation": "Ja bitte, ich hätte sehr gern etwas Tee."
+      },
+      {
+        "term": "That's enough",
+        "german": "Das reicht",
+        "example": "That's enough for today.",
+        "translation": "Das reicht für heute."
+      },
+      {
+        "term": "Go ahead",
+        "german": "Nur zu",
+        "example": "Go ahead. I'm listening.",
+        "translation": "Nur zu, ich höre zu."
+      },
+      {
+        "term": "Come in",
+        "german": "Komm rein",
+        "example": "Come in and sit down.",
+        "translation": "Komm rein und setz dich."
+      },
+      {
+        "term": "This way please",
+        "german": "Hier entlang bitte",
+        "example": "This way please. Your table is ready.",
+        "translation": "Hier entlang bitte, Ihr Tisch ist bereit."
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "My friend says “*”.",
+    "de": "Meine Freundin sagt „*“.",
+    "more": "I often hear “*”.",
+    "other": "Ich höre oft „*“.",
+    "words": [
+      {
+        "term": "Sounds good",
+        "german": "Klingt gut",
+        "example": "That sounds good to me.",
+        "translation": "Das klingt gut für mich."
+      },
+      {
+        "term": "I agree",
+        "german": "Ich stimme zu",
+        "alternatives": [
+          "Ich bin einverstanden"
+        ],
+        "example": "I agree with you.",
+        "translation": "Ich stimme dir zu."
+      },
+      {
+        "term": "I disagree",
+        "german": "Ich bin anderer Meinung",
+        "example": "I disagree with Tom.",
+        "translation": "Ich bin anderer Meinung als Tom."
+      },
+      {
+        "term": "Why not",
+        "german": "Warum nicht",
+        "example": "My friend asks, “Why not?”",
+        "translation": "Meine Freundin fragt „Warum nicht?“"
+      },
+      {
+        "term": "Me too",
+        "german": "Ich auch",
+        "example": "Me too! I love this song!",
+        "translation": "Ich auch, ich liebe dieses Lied!"
+      },
+      {
+        "term": "Not really",
+        "german": "Nicht wirklich",
+        "example": "I'm not really hungry.",
+        "translation": "Ich bin nicht wirklich hungrig."
+      },
+      {
+        "term": "It depends",
+        "german": "Es kommt darauf an",
+        "example": "It depends on the weather.",
+        "translation": "Es kommt auf das Wetter an."
+      },
+      {
+        "term": "Let's go",
+        "german": "Los geht’s",
+        "example": "Let's go home now.",
+        "translation": "Lass uns jetzt nach Hause gehen."
+      },
+      {
+        "term": "See you then",
+        "german": "Bis dann",
+        "example": "OK, see you then!",
+        "translation": "In Ordnung, bis dann!"
+      },
+      {
+        "term": "I'm on my way",
+        "german": "Ich bin unterwegs",
+        "example": "I'm on my way to work.",
+        "translation": "Ich bin auf dem Weg zur Arbeit."
+      }
+    ]
+  },
+  {
+    "pos": "Adverb",
+    "en": "Please speak *.",
+    "de": "Sprich bitte *!",
+    "more": "She speaks * in class.",
+    "other": "Sie spricht im Unterricht *.",
+    "words": [
+      {
+        "term": "slowly",
+        "german": "langsam",
+        "antonyms": [
+          "quickly"
+        ]
+      },
+      {
+        "term": "quickly",
+        "german": "schnell",
+        "antonyms": [
+          "slowly"
+        ]
+      },
+      {
+        "term": "clearly",
+        "german": "deutlich"
+      },
+      {
+        "term": "quietly",
+        "german": "leise",
+        "antonyms": [
+          "loudly"
+        ]
+      },
+      {
+        "term": "loudly",
+        "german": "laut",
+        "antonyms": [
+          "quietly"
+        ]
+      },
+      {
+        "term": "carefully",
+        "german": "vorsichtig"
+      },
+      {
+        "term": "politely",
+        "german": "höflich",
+        "antonyms": [
+          "rudely"
+        ]
+      },
+      {
+        "term": "softly",
+        "german": "sanft",
+        "synonyms": [
+          "gently"
+        ],
+        "sentenceAlternatives": [
+          [],
+          []
+        ]
+      },
+      {
+        "term": "naturally",
+        "german": "natürlich"
+      },
+      {
+        "term": "calmly",
+        "german": "ruhig"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "Could you *?",
+    "de": "Könntest du *?",
+    "more": "Would you please *?",
+    "other": "Würdest du bitte *?",
+    "words": [
+      {
+        "term": "give me a hand",
+        "german": "mir helfen",
+        "other": "Würdest du mir bitte helfen?"
+      },
+      {
+        "term": "wait for me",
+        "german": "auf mich warten"
+      },
+      {
+        "term": "call me back",
+        "german": "mich zurückrufen",
+        "other": "Würdest du mich bitte zurückrufen?"
+      },
+      {
+        "term": "leave a message",
+        "german": "eine Nachricht hinterlassen"
+      },
+      {
+        "term": "hold the door",
+        "german": "die Tür aufhalten"
+      },
+      {
+        "term": "turn down the music",
+        "german": "die Musik leiser machen"
+      },
+      {
+        "term": "bring a chair",
+        "german": "einen Stuhl bringen"
+      },
+      {
+        "term": "pass the salt",
+        "german": "das Salz reichen"
+      },
+      {
+        "term": "save me a seat",
+        "german": "mir einen Platz freihalten",
+        "other": "Würdest du mir bitte einen Platz freihalten?"
+      },
+      {
+        "term": "send me the address",
+        "german": "mir die Adresse schicken",
+        "other": "Würdest du mir bitte die Adresse schicken?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "Where is the *?",
+    "de": "Wo ist *?",
+    "more": "The * is near the station.",
+    "other": "* ist in der Nähe des Bahnhofs.",
+    "words": [
+      {
+        "term": "supermarket",
+        "german": "der Supermarkt",
+        "other": "Der Supermarkt ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · supermarkets"
+      },
+      {
+        "term": "bakery",
+        "german": "die Bäckerei",
+        "other": "Die Bäckerei ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · bakeries"
+      },
+      {
+        "term": "pharmacy",
+        "german": "die Apotheke",
+        "other": "Die Apotheke ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · pharmacies"
+      },
+      {
+        "term": "bookshop",
+        "german": "die Buchhandlung",
+        "synonyms": [
+          "bookstore"
+        ],
+        "other": "Die Buchhandlung ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · bookshops",
+        "sentenceAlternatives": [
+          [
+            "Where is the bookstore?"
+          ],
+          [
+            "The bookstore is near the station."
+          ]
+        ]
+      },
+      {
+        "term": "shopping centre",
+        "german": "das Einkaufszentrum",
+        "synonyms": [
+          "shopping center",
+          "mall"
+        ],
+        "other": "Das Einkaufszentrum ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · shopping centres",
+        "sentenceAlternatives": [
+          [
+            "Where is the shopping center?",
+            "Where is the mall?"
+          ],
+          [
+            "The shopping center is near the station.",
+            "The mall is near the station."
+          ]
+        ]
+      },
+      {
+        "term": "market",
+        "german": "der Markt",
+        "other": "Der Markt ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · markets"
+      },
+      {
+        "term": "bank",
+        "german": "die Bank",
+        "other": "Die Bank ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · banks"
+      },
+      {
+        "term": "post office",
+        "german": "die Post",
+        "other": "Die Post ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · post offices"
+      },
+      {
+        "term": "toy shop",
+        "german": "der Spielzeugladen",
+        "other": "Der Spielzeugladen ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · toy shops"
+      },
+      {
+        "term": "shoe shop",
+        "german": "das Schuhgeschäft",
+        "other": "Das Schuhgeschäft ist in der Nähe des Bahnhofs.",
+        "forms": "Plural · shoe shops"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I need *.",
+    "de": "Ich brauche *.",
+    "more": "Can I get * here?",
+    "other": "Bekomme ich hier *?",
+    "words": [
+      {
+        "term": "a shopping basket",
+        "german": "ein Einkaufskorb",
+        "translation": "Ich brauche einen Einkaufskorb.",
+        "other": "Bekomme ich hier einen Einkaufskorb?",
+        "forms": "Plural · shopping baskets"
+      },
+      {
+        "term": "a trolley",
+        "german": "ein Einkaufswagen",
+        "synonyms": [
+          "a shopping cart"
+        ],
+        "translation": "Ich brauche einen Einkaufswagen.",
+        "other": "Bekomme ich hier einen Einkaufswagen?",
+        "forms": "Plural · trolleys",
+        "sentenceAlternatives": [
+          [
+            "I need a shopping cart."
+          ],
+          [
+            "Can I get a shopping cart here?"
+          ]
+        ]
+      },
+      {
+        "term": "a paper bag",
+        "german": "eine Papiertüte",
+        "forms": "Plural · paper bags"
+      },
+      {
+        "term": "a receipt",
+        "german": "ein Kassenbon",
+        "alternatives": [
+          "eine Quittung"
+        ],
+        "translation": "Ich brauche einen Kassenbon.",
+        "other": "Bekomme ich hier einen Kassenbon?",
+        "forms": "Plural · receipts"
+      },
+      {
+        "term": "a gift",
+        "german": "ein Geschenk",
+        "forms": "Plural · gifts"
+      },
+      {
+        "term": "a stamp",
+        "german": "eine Briefmarke",
+        "forms": "Plural · stamps"
+      },
+      {
+        "term": "a postcard",
+        "german": "eine Postkarte",
+        "forms": "Plural · postcards"
+      },
+      {
+        "term": "an envelope",
+        "german": "ein Umschlag",
+        "translation": "Ich brauche einen Umschlag.",
+        "other": "Bekomme ich hier einen Umschlag?",
+        "forms": "Plural · envelopes"
+      },
+      {
+        "term": "a box",
+        "german": "eine Schachtel",
+        "forms": "Plural · boxes"
+      },
+      {
+        "term": "a price list",
+        "german": "eine Preisliste",
+        "forms": "Plural · price lists"
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I've got *.",
+    "de": "Ich habe *.",
+    "more": "Do you have * with you?",
+    "other": "Hast du * dabei?",
+    "words": [
+      {
+        "term": "cash",
+        "german": "Bargeld",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "change",
+        "german": "Kleingeld",
+        "forms": "In dieser Bedeutung meist nicht zählbar"
+      },
+      {
+        "term": "a credit card",
+        "german": "eine Kreditkarte",
+        "forms": "Plural · credit cards"
+      },
+      {
+        "term": "a bank card",
+        "german": "eine Bankkarte",
+        "forms": "Plural · bank cards"
+      },
+      {
+        "term": "a coin",
+        "german": "eine Münze",
+        "forms": "Plural · coins"
+      },
+      {
+        "term": "a pound",
+        "german": "ein Pfund",
+        "forms": "Plural · pounds"
+      },
+      {
+        "term": "a euro coin",
+        "german": "eine Euro-Münze",
+        "forms": "Plural · euro coins"
+      },
+      {
+        "term": "a dollar",
+        "german": "ein Dollar",
+        "translation": "Ich habe einen Dollar.",
+        "other": "Hast du einen Dollar dabei?",
+        "forms": "Plural · dollars"
+      },
+      {
+        "term": "a voucher",
+        "german": "ein Gutschein",
+        "translation": "Ich habe einen Gutschein.",
+        "other": "Hast du einen Gutschein dabei?",
+        "forms": "Plural · vouchers"
+      },
+      {
+        "term": "a shopping list",
+        "german": "ein Einkaufszettel",
+        "translation": "Ich habe einen Einkaufszettel.",
+        "other": "Hast du einen Einkaufszettel dabei?",
+        "forms": "Plural · shopping lists"
+      }
+    ]
+  },
+  {
+    "pos": "Wendung",
+    "en": "I ask “*?”",
+    "de": "Ich frage „*?“",
+    "more": "A customer asks “*?”",
+    "other": "Ein Kunde fragt „*?“",
+    "words": [
+      {
+        "term": "How much is it",
+        "german": "Wie viel kostet es",
+        "example": "How much is it with a drink?",
+        "translation": "Wie viel kostet es mit einem Getränk?"
+      },
+      {
+        "term": "Can I try it on",
+        "german": "Kann ich es anprobieren",
+        "example": "Can I try it on here?",
+        "translation": "Kann ich es hier anprobieren?"
+      },
+      {
+        "term": "Is this on sale",
+        "german": "Ist das reduziert",
+        "example": "Is this on sale today?",
+        "translation": "Ist das heute reduziert?"
+      },
+      {
+        "term": "Can you help me",
+        "german": "Können Sie mir helfen",
+        "alternatives": [
+          "Kannst du mir helfen"
+        ],
+        "example": "Can you help me find a jacket?",
+        "translation": "Können Sie mir helfen, eine Jacke zu finden?"
+      },
+      {
+        "term": "Is it open",
+        "german": "Ist es geöffnet",
+        "example": "Is it open on Sundays?",
+        "translation": "Ist es sonntags geöffnet?"
+      },
+      {
+        "term": "Do you have any more",
+        "german": "Haben Sie noch mehr",
+        "example": "Do you have any more of these?",
+        "translation": "Haben Sie noch mehr davon?"
+      },
+      {
+        "term": "Can I pay here",
+        "german": "Kann ich hier bezahlen",
+        "example": "Can I pay here by card?",
+        "translation": "Kann ich hier mit Karte bezahlen?"
+      },
+      {
+        "term": "Where is the till",
+        "german": "Wo ist die Kasse",
+        "example": "Excuse me, where is the till?",
+        "translation": "Entschuldigung, wo ist die Kasse?"
+      },
+      {
+        "term": "Is that all",
+        "german": "Ist das alles",
+        "example": "Is that all for today?",
+        "translation": "Ist das alles für heute?"
+      },
+      {
+        "term": "Can I have a bag",
+        "german": "Kann ich eine Tüte haben",
+        "example": "Can I have a bag for these apples?",
+        "translation": "Kann ich eine Tüte für diese Äpfel haben?"
+      }
+    ]
+  }
+]

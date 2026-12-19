@@ -1,0 +1,300 @@
+[
+  {
+    "pos": "Nomen",
+    "en": "I'm wearing *.",
+    "de": "Ich trage *.",
+    "more": "Do I need * for the party?",
+    "other": "Brauche ich * für die Feier?",
+    "words": [
+      {
+        "term": "a skirt",
+        "german": "ein Rock",
+        "translation": "Ich trage einen Rock.",
+        "other": "Brauche ich einen Rock für die Feier?",
+        "forms": "Plural · skirts"
+      },
+      {
+        "term": "a blouse",
+        "german": "eine Bluse",
+        "forms": "Plural · blouses"
+      },
+      {
+        "term": "a uniform",
+        "german": "eine Uniform",
+        "forms": "Plural · uniforms"
+      },
+      {
+        "term": "a suit",
+        "german": "ein Anzug",
+        "translation": "Ich trage einen Anzug.",
+        "other": "Brauche ich einen Anzug für die Feier?",
+        "forms": "Plural · suits"
+      },
+      {
+        "term": "a tie",
+        "german": "eine Krawatte",
+        "forms": "Plural · ties"
+      },
+      {
+        "term": "a belt",
+        "german": "ein Gürtel",
+        "translation": "Ich trage einen Gürtel.",
+        "other": "Brauche ich einen Gürtel für die Feier?",
+        "forms": "Plural · belts"
+      },
+      {
+        "term": "a cap",
+        "german": "eine Kappe",
+        "forms": "Plural · caps"
+      },
+      {
+        "term": "a raincoat",
+        "german": "ein Regenmantel",
+        "translation": "Ich trage einen Regenmantel.",
+        "other": "Brauche ich einen Regenmantel für die Feier?",
+        "forms": "Plural · raincoats"
+      },
+      {
+        "term": "a T-shirt",
+        "german": "ein T-Shirt",
+        "forms": "Plural · T-shirts"
+      },
+      {
+        "term": "a jumper",
+        "german": "ein Pullover",
+        "synonyms": [
+          "a sweater"
+        ],
+        "translation": "Ich trage einen Pullover.",
+        "other": "Brauche ich einen Pullover für die Feier?",
+        "forms": "Plural · jumpers",
+        "sentenceAlternatives": [
+          [
+            "I'm wearing a sweater."
+          ],
+          [
+            "Do I need a sweater for the party?"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "pos": "Nomen",
+    "en": "I like these *.",
+    "de": "Ich mag diese *.",
+    "more": "These * are too small for me.",
+    "other": "Diese * sind mir zu klein.",
+    "words": [
+      {
+        "term": "jeans",
+        "german": "Jeans",
+        "forms": "Plural"
+      },
+      {
+        "term": "trousers",
+        "german": "Hosen",
+        "synonyms": [
+          "pants"
+        ],
+        "forms": "Plural",
+        "sentenceAlternatives": [
+          [
+            "I like these pants."
+          ],
+          [
+            "These pants are too small for me."
+          ]
+        ]
+      },
+      {
+        "term": "shorts",
+        "german": "Shorts"
+      },
+      {
+        "term": "boots",
+        "german": "Stiefel",
+        "forms": "Singular · boot"
+      },
+      {
+        "term": "trainers",
+        "german": "Turnschuhe",
+        "synonyms": [
+          "sneakers"
+        ],
+        "forms": "Singular · trainer",
+        "sentenceAlternatives": [
+          [
+            "I like these sneakers."
+          ],
+          [
+            "These sneakers are too small for me."
+          ]
+        ]
+      },
+      {
+        "term": "sandals",
+        "german": "Sandalen"
+      },
+      {
+        "term": "gloves",
+        "german": "Handschuhe",
+        "forms": "Singular · glove"
+      },
+      {
+        "term": "slippers",
+        "german": "Hausschuhe"
+      },
+      {
+        "term": "pyjamas",
+        "german": "Schlafanzüge",
+        "synonyms": [
+          "pajamas"
+        ],
+        "sentenceAlternatives": [
+          [
+            "I like these pajamas."
+          ],
+          [
+            "These pajamas are too small for me."
+          ]
+        ]
+      },
+      {
+        "term": "earrings",
+        "german": "Ohrringe",
+        "forms": "Singular · earring"
+      }
+    ]
+  },
+  {
+    "pos": "Adjektiv",
+    "en": "This shirt is *.",
+    "de": "Dieses Hemd ist *.",
+    "more": "I think the shirt is *.",
+    "other": "Ich finde das Hemd *.",
+    "words": [
+      {
+        "term": "cheap",
+        "german": "preiswert",
+        "synonyms": [
+          "inexpensive"
+        ],
+        "antonyms": [
+          "expensive"
+        ],
+        "alternatives": [
+          "billig"
+        ],
+        "sentenceAlternatives": [
+          [
+            "This shirt is inexpensive."
+          ],
+          [
+            "I think the shirt is inexpensive."
+          ]
+        ]
+      },
+      {
+        "term": "expensive",
+        "german": "teuer",
+        "antonyms": [
+          "cheap"
+        ]
+      },
+      {
+        "term": "clean",
+        "german": "sauber",
+        "antonyms": [
+          "dirty"
+        ]
+      },
+      {
+        "term": "dirty",
+        "german": "schmutzig",
+        "antonyms": [
+          "clean"
+        ]
+      },
+      {
+        "term": "wet",
+        "german": "nass",
+        "antonyms": [
+          "dry"
+        ]
+      },
+      {
+        "term": "dry",
+        "german": "trocken",
+        "antonyms": [
+          "wet"
+        ]
+      },
+      {
+        "term": "soft",
+        "german": "weich"
+      },
+      {
+        "term": "comfortable",
+        "german": "bequem"
+      },
+      {
+        "term": "loose",
+        "german": "locker"
+      },
+      {
+        "term": "tight",
+        "german": "eng"
+      }
+    ]
+  },
+  {
+    "pos": "Verbgruppe",
+    "en": "Can I *?",
+    "de": "Kann ich *?",
+    "more": "I would like to * before I leave.",
+    "other": "Ich möchte vor dem Gehen *.",
+    "words": [
+      {
+        "term": "try this on",
+        "german": "das hier anprobieren"
+      },
+      {
+        "term": "change my clothes",
+        "german": "mich umziehen"
+      },
+      {
+        "term": "look in the mirror",
+        "german": "in den Spiegel schauen"
+      },
+      {
+        "term": "check the size",
+        "german": "die Größe prüfen"
+      },
+      {
+        "term": "put on my coat",
+        "german": "meinen Mantel anziehen"
+      },
+      {
+        "term": "take off my shoes",
+        "german": "meine Schuhe ausziehen"
+      },
+      {
+        "term": "hang up my jacket",
+        "german": "meine Jacke aufhängen"
+      },
+      {
+        "term": "borrow a scarf",
+        "german": "einen Schal ausleihen"
+      },
+      {
+        "term": "wear my new dress",
+        "german": "mein neues Kleid tragen"
+      },
+      {
+        "term": "get a refund",
+        "german": "eine Rückerstattung bekommen"
+      }
+    ]
+  }
+]

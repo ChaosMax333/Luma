@@ -1,0 +1,843 @@
+[
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Merci",
+   "german": "Danke",
+   "synonyms": [
+    "Merci beaucoup"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Merci beaucoup »."
+    ],
+    [
+     "Lina répond « Merci beaucoup »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Danke“.",
+    "target": "Je dis « Merci »."
+   },
+   {
+    "source": "Lina antwortet „Danke“.",
+    "target": "Lina répond « Merci »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "De rien",
+   "german": "Gern geschehen",
+   "synonyms": [
+    "Je vous en prie"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Je vous en prie »."
+    ],
+    [
+     "Lina répond « Je vous en prie »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Gern geschehen“.",
+    "target": "Je dis « De rien »."
+   },
+   {
+    "source": "Lina antwortet „Gern geschehen“.",
+    "target": "Lina répond « De rien »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "S’il vous plaît",
+   "german": "Bitte (höflich)"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Bitte (höflich)“.",
+    "target": "Je dis « S’il vous plaît »."
+   },
+   {
+    "source": "Lina antwortet „Bitte (höflich)“.",
+    "target": "Lina répond « S’il vous plaît »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Excusez-moi",
+   "german": "Entschuldigen Sie",
+   "synonyms": [
+    "Pardonnez-moi"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Pardonnez-moi »."
+    ],
+    [
+     "Lina répond « Pardonnez-moi »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Entschuldigen Sie“.",
+    "target": "Je dis « Excusez-moi »."
+   },
+   {
+    "source": "Lina antwortet „Entschuldigen Sie“.",
+    "target": "Lina répond « Excusez-moi »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Pardon",
+   "german": "Verzeihung"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Verzeihung“.",
+    "target": "Je dis « Pardon »."
+   },
+   {
+    "source": "Lina antwortet „Verzeihung“.",
+    "target": "Lina répond « Pardon »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "D’accord",
+   "german": "Einverstanden",
+   "synonyms": [
+    "Entendu"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Entendu »."
+    ],
+    [
+     "Lina répond « Entendu »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Einverstanden“.",
+    "target": "Je dis « D’accord »."
+   },
+   {
+    "source": "Lina antwortet „Einverstanden“.",
+    "target": "Lina répond « D’accord »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Bien sûr",
+   "german": "Natürlich",
+   "synonyms": [
+    "Évidemment"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je dis « Évidemment »."
+    ],
+    [
+     "Lina répond « Évidemment »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Natürlich“.",
+    "target": "Je dis « Bien sûr »."
+   },
+   {
+    "source": "Lina antwortet „Natürlich“.",
+    "target": "Lina répond « Bien sûr »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Non merci",
+   "german": "Nein danke"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Nein danke“.",
+    "target": "Je dis « Non merci »."
+   },
+   {
+    "source": "Lina antwortet „Nein danke“.",
+    "target": "Lina répond « Non merci »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Avec plaisir",
+   "german": "Mit Vergnügen"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Mit Vergnügen“.",
+    "target": "Je dis « Avec plaisir »."
+   },
+   {
+    "source": "Lina antwortet „Mit Vergnügen“.",
+    "target": "Lina répond « Avec plaisir »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 1,
+  "entry": {
+   "term": "Pas du tout",
+   "german": "Überhaupt nicht"
+  },
+  "examples": [
+   {
+    "source": "Ich sage „Überhaupt nicht“.",
+    "target": "Je dis « Pas du tout »."
+   },
+   {
+    "source": "Lina antwortet „Überhaupt nicht“.",
+    "target": "Lina répond « Pas du tout »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je ne sais pas",
+   "german": "Ich weiß es nicht",
+   "synonyms": [
+    "Je l’ignore"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il dit « Je l’ignore »."
+    ],
+    [
+     "Ma sœur écrit « Je l’ignore »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich weiß es nicht“.",
+    "target": "Il dit « Je ne sais pas »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich weiß es nicht“.",
+    "target": "Ma sœur écrit « Je ne sais pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je ne comprends pas",
+   "german": "Ich verstehe nicht",
+   "synonyms": [
+    "Je ne saisis pas"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il dit « Je ne saisis pas »."
+    ],
+    [
+     "Ma sœur écrit « Je ne saisis pas »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich verstehe nicht“.",
+    "target": "Il dit « Je ne comprends pas »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich verstehe nicht“.",
+    "target": "Ma sœur écrit « Je ne comprends pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je suis désolé",
+   "german": "Es tut mir leid (als Mann)"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Es tut mir leid (als Mann)“.",
+    "target": "Il dit « Je suis désolé »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Es tut mir leid (als Mann)“.",
+    "target": "Ma sœur écrit « Je suis désolé »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je ne peux pas",
+   "german": "Ich kann nicht"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich kann nicht“.",
+    "target": "Il dit « Je ne peux pas »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich kann nicht“.",
+    "target": "Ma sœur écrit « Je ne peux pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je ne veux pas",
+   "german": "Ich will nicht"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich will nicht“.",
+    "target": "Il dit « Je ne veux pas »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich will nicht“.",
+    "target": "Ma sœur écrit « Je ne veux pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je suis d’accord",
+   "german": "Ich bin einverstanden",
+   "synonyms": [
+    "Je suis de ton avis"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il dit « Je suis de ton avis »."
+    ],
+    [
+     "Ma sœur écrit « Je suis de ton avis »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich bin einverstanden“.",
+    "target": "Il dit « Je suis d’accord »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich bin einverstanden“.",
+    "target": "Ma sœur écrit « Je suis d’accord »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Je pense que oui",
+   "german": "Ich denke schon"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Ich denke schon“.",
+    "target": "Il dit « Je pense que oui »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Ich denke schon“.",
+    "target": "Ma sœur écrit « Je pense que oui »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Peut-être",
+   "german": "Vielleicht"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Vielleicht“.",
+    "target": "Il dit « Peut-être »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Vielleicht“.",
+    "target": "Ma sœur écrit « Peut-être »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Pourquoi pas",
+   "german": "Warum nicht"
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Warum nicht“.",
+    "target": "Il dit « Pourquoi pas »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Warum nicht“.",
+    "target": "Ma sœur écrit « Pourquoi pas »."
+   }
+  ]
+ },
+ {
+  "part": "Wendung",
+  "band": 2,
+  "entry": {
+   "term": "Volontiers",
+   "german": "Gerne",
+   "synonyms": [
+    "Avec plaisir"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Il dit « Avec plaisir »."
+    ],
+    [
+     "Ma sœur écrit « Avec plaisir »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Er sagt „Gerne“.",
+    "target": "Il dit « Volontiers »."
+   },
+   {
+    "source": "Meine Schwester schreibt „Gerne“.",
+    "target": "Ma sœur écrit « Volontiers »."
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Vous pouvez répéter",
+   "german": "Können Sie das wiederholen"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Können Sie das wiederholen?“",
+    "target": "Je demande « Vous pouvez répéter ? »"
+   },
+   {
+    "source": "Lina fragt „Können Sie das wiederholen?“",
+    "target": "Lina demande « Vous pouvez répéter ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Ça veut dire quoi",
+   "german": "Was bedeutet das"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Was bedeutet das?“",
+    "target": "Je demande « Ça veut dire quoi ? »"
+   },
+   {
+    "source": "Lina fragt „Was bedeutet das?“",
+    "target": "Lina demande « Ça veut dire quoi ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Comment ça s’écrit",
+   "german": "Wie schreibt man das"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Wie schreibt man das?“",
+    "target": "Je demande « Comment ça s’écrit ? »"
+   },
+   {
+    "source": "Lina fragt „Wie schreibt man das?“",
+    "target": "Lina demande « Comment ça s’écrit ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Quelle heure est-il",
+   "german": "Wie spät ist es"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Wie spät ist es?“",
+    "target": "Je demande « Quelle heure est-il ? »"
+   },
+   {
+    "source": "Lina fragt „Wie spät ist es?“",
+    "target": "Lina demande « Quelle heure est-il ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Où sont les toilettes",
+   "german": "Wo sind die Toiletten"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Wo sind die Toiletten?“",
+    "target": "Je demande « Où sont les toilettes ? »"
+   },
+   {
+    "source": "Lina fragt „Wo sind die Toiletten?“",
+    "target": "Lina demande « Où sont les toilettes ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "C’est loin",
+   "german": "Ist das weit"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Ist das weit?“",
+    "target": "Je demande « C’est loin ? »"
+   },
+   {
+    "source": "Lina fragt „Ist das weit?“",
+    "target": "Lina demande « C’est loin ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Tu peux m’aider",
+   "german": "Kannst du mir helfen"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Kannst du mir helfen?“",
+    "target": "Je demande « Tu peux m’aider ? »"
+   },
+   {
+    "source": "Lina fragt „Kannst du mir helfen?“",
+    "target": "Lina demande « Tu peux m’aider ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Tu viens avec moi",
+   "german": "Kommst du mit mir"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Kommst du mit mir?“",
+    "target": "Je demande « Tu viens avec moi ? »"
+   },
+   {
+    "source": "Lina fragt „Kommst du mit mir?“",
+    "target": "Lina demande « Tu viens avec moi ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "C’est vrai",
+   "german": "Stimmt das",
+   "synonyms": [
+    "Vraiment"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Je demande « Vraiment ? »"
+    ],
+    [
+     "Lina demande « Vraiment ? »"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Stimmt das?“",
+    "target": "Je demande « C’est vrai ? »"
+   },
+   {
+    "source": "Lina fragt „Stimmt das?“",
+    "target": "Lina demande « C’est vrai ? »"
+   }
+  ]
+ },
+ {
+  "part": "Frage",
+  "band": 3,
+  "entry": {
+   "term": "Qu’est-ce que c’est",
+   "german": "Was ist das"
+  },
+  "examples": [
+   {
+    "source": "Ich frage „Was ist das?“",
+    "target": "Je demande « Qu’est-ce que c’est ? »"
+   },
+   {
+    "source": "Lina fragt „Was ist das?“",
+    "target": "Lina demande « Qu’est-ce que c’est ? »"
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Un instant",
+   "german": "Einen Augenblick",
+   "synonyms": [
+    "Un moment"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Camille dit « Un moment »."
+    ],
+    [
+     "J’entends « Un moment »."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Einen Augenblick“.",
+    "target": "Camille dit « Un instant »."
+   },
+   {
+    "source": "Ich höre „Einen Augenblick“.",
+    "target": "J’entends « Un instant »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Parlez lentement",
+   "german": "Sprechen Sie langsam"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Sprechen Sie langsam“.",
+    "target": "Camille dit « Parlez lentement »."
+   },
+   {
+    "source": "Ich höre „Sprechen Sie langsam“.",
+    "target": "J’entends « Parlez lentement »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Attendez-moi",
+   "german": "Warten Sie auf mich"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Warten Sie auf mich“.",
+    "target": "Camille dit « Attendez-moi »."
+   },
+   {
+    "source": "Ich höre „Warten Sie auf mich“.",
+    "target": "J’entends « Attendez-moi »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Entrez",
+   "german": "Kommen Sie herein"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Kommen Sie herein“.",
+    "target": "Camille dit « Entrez »."
+   },
+   {
+    "source": "Ich höre „Kommen Sie herein“.",
+    "target": "J’entends « Entrez »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Asseyez-vous",
+   "german": "Setzen Sie sich"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Setzen Sie sich“.",
+    "target": "Camille dit « Asseyez-vous »."
+   },
+   {
+    "source": "Ich höre „Setzen Sie sich“.",
+    "target": "J’entends « Asseyez-vous »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Faites attention",
+   "german": "Passen Sie auf"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Passen Sie auf“.",
+    "target": "Camille dit « Faites attention »."
+   },
+   {
+    "source": "Ich höre „Passen Sie auf“.",
+    "target": "J’entends « Faites attention »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "À l’aide",
+   "german": "Hilfe"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Hilfe“.",
+    "target": "Camille dit « À l’aide »."
+   },
+   {
+    "source": "Ich höre „Hilfe“.",
+    "target": "J’entends « À l’aide »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Viens ici",
+   "german": "Komm her"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Komm her“.",
+    "target": "Camille dit « Viens ici »."
+   },
+   {
+    "source": "Ich höre „Komm her“.",
+    "target": "J’entends « Viens ici »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Allons-y",
+   "german": "Los geht’s"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Los geht’s“.",
+    "target": "Camille dit « Allons-y »."
+   },
+   {
+    "source": "Ich höre „Los geht’s“.",
+    "target": "J’entends « Allons-y »."
+   }
+  ]
+ },
+ {
+  "part": "Bitte",
+  "band": 4,
+  "entry": {
+   "term": "Laisse-moi tranquille",
+   "german": "Lass mich in Ruhe"
+  },
+  "examples": [
+   {
+    "source": "Camille sagt „Lass mich in Ruhe“.",
+    "target": "Camille dit « Laisse-moi tranquille »."
+   },
+   {
+    "source": "Ich höre „Lass mich in Ruhe“.",
+    "target": "J’entends « Laisse-moi tranquille »."
+   }
+  ]
+ }
+]

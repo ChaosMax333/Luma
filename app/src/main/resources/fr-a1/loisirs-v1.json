@@ -1,0 +1,842 @@
+[
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire du sport",
+   "german": "Sport machen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire du sport.",
+    "source": "Ich möchte Sport machen."
+   },
+   {
+    "target": "Tu aimes faire du sport ?",
+    "source": "Machst du gern Sport?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire du yoga",
+   "german": "Yoga machen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire du yoga.",
+    "source": "Ich möchte Yoga machen."
+   },
+   {
+    "target": "Tu aimes faire du yoga ?",
+    "source": "Machst du gern Yoga?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire de la gymnastique",
+   "german": "Gymnastik machen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire de la gymnastique.",
+    "source": "Ich möchte Gymnastik machen."
+   },
+   {
+    "target": "Tu aimes faire de la gymnastique ?",
+    "source": "Machst du gern Gymnastik?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire de la danse",
+   "german": "tanzen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire de la danse.",
+    "source": "Ich möchte tanzen."
+   },
+   {
+    "target": "Tu aimes faire de la danse ?",
+    "source": "Tanzt du gern?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire du ski",
+   "german": "Ski fahren"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire du ski.",
+    "source": "Ich möchte Ski fahren."
+   },
+   {
+    "target": "Tu aimes faire du ski ?",
+    "source": "Fährst du gern Ski?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire du vélo",
+   "german": "Rad fahren"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire du vélo.",
+    "source": "Ich möchte Rad fahren."
+   },
+   {
+    "target": "Tu aimes faire du vélo ?",
+    "source": "Fährst du gern Rad?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire de la natation",
+   "german": "schwimmen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire de la natation.",
+    "source": "Ich möchte schwimmen."
+   },
+   {
+    "target": "Tu aimes faire de la natation ?",
+    "source": "Schwimmst du gern?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire de la boxe",
+   "german": "boxen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire de la boxe.",
+    "source": "Ich möchte boxen."
+   },
+   {
+    "target": "Tu aimes faire de la boxe ?",
+    "source": "Boxt du gern?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire de l’escalade",
+   "german": "klettern"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire de l’escalade.",
+    "source": "Ich möchte klettern."
+   },
+   {
+    "target": "Tu aimes faire de l’escalade ?",
+    "source": "Kletterst du gern?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 1,
+  "entry": {
+   "term": "faire du judo",
+   "german": "Judo machen"
+  },
+  "examples": [
+   {
+    "target": "Je voudrais faire du judo.",
+    "source": "Ich möchte Judo machen."
+   },
+   {
+    "target": "Tu aimes faire du judo ?",
+    "source": "Machst du gern Judo?"
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "jouer au foot",
+   "german": "Fußball spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Fußball spielen.",
+    "target": "Je voudrais jouer au foot."
+   },
+   {
+    "source": "Wir können hier Fußball spielen.",
+    "target": "On peut jouer au foot ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "jouer au tennis",
+   "german": "Tennis spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Tennis spielen.",
+    "target": "Je voudrais jouer au tennis."
+   },
+   {
+    "source": "Wir können hier Tennis spielen.",
+    "target": "On peut jouer au tennis ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "jouer aux échecs",
+   "german": "Schach spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Schach spielen.",
+    "target": "Je voudrais jouer aux échecs."
+   },
+   {
+    "source": "Wir können hier Schach spielen.",
+    "target": "On peut jouer aux échecs ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "jouer du piano",
+   "german": "Klavier spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Klavier spielen.",
+    "target": "Je voudrais jouer du piano."
+   },
+   {
+    "source": "Wir können hier Klavier spielen.",
+    "target": "On peut jouer du piano ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "jouer de la guitare",
+   "german": "Gitarre spielen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Gitarre spielen.",
+    "target": "Je voudrais jouer de la guitare."
+   },
+   {
+    "source": "Wir können hier Gitarre spielen.",
+    "target": "On peut jouer de la guitare ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "regarder la télé",
+   "german": "fernsehen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte fernsehen.",
+    "target": "Je voudrais regarder la télé."
+   },
+   {
+    "source": "Wir können hier fernsehen.",
+    "target": "On peut regarder la télé ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "écouter de la musique",
+   "german": "Musik hören"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte Musik hören.",
+    "target": "Je voudrais écouter de la musique."
+   },
+   {
+    "source": "Wir können hier Musik hören.",
+    "target": "On peut écouter de la musique ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "lire un roman",
+   "german": "einen Roman lesen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte einen Roman lesen.",
+    "target": "Je voudrais lire un roman."
+   },
+   {
+    "source": "Wir können hier einen Roman lesen.",
+    "target": "On peut lire un roman ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "voir un film",
+   "german": "einen Film ansehen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte einen Film ansehen.",
+    "target": "Je voudrais voir un film."
+   },
+   {
+    "source": "Wir können hier einen Film ansehen.",
+    "target": "On peut voir un film ici."
+   }
+  ]
+ },
+ {
+  "part": "Verbgruppe",
+  "band": 2,
+  "entry": {
+   "term": "visiter un musée",
+   "german": "ein Museum besuchen"
+  },
+  "examples": [
+   {
+    "source": "Ich möchte ein Museum besuchen.",
+    "target": "Je voudrais visiter un musée."
+   },
+   {
+    "source": "Wir können hier ein Museum besuchen.",
+    "target": "On peut visiter un musée ici."
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "cinéma",
+   "gender": "m",
+   "article": "le",
+   "plural": "cinémas",
+   "mass": false,
+   "forms": "maskulin · Plural · les cinémas",
+   "term": "le cinéma",
+   "german": "das Kino"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Kino.",
+    "target": "Voici le cinéma."
+   },
+   {
+    "source": "Kennst du das Kino?",
+    "target": "Tu connais le cinéma ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "théâtre",
+   "gender": "m",
+   "article": "le",
+   "plural": "théâtres",
+   "mass": false,
+   "forms": "maskulin · Plural · les théâtres",
+   "term": "le théâtre",
+   "german": "das Theater"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Theater.",
+    "target": "Voici le théâtre."
+   },
+   {
+    "source": "Kennst du das Theater?",
+    "target": "Tu connais le théâtre ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "musée",
+   "gender": "m",
+   "article": "le",
+   "plural": "musées",
+   "mass": false,
+   "forms": "maskulin · Plural · les musées",
+   "term": "le musée",
+   "german": "das Museum"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Museum.",
+    "target": "Voici le musée."
+   },
+   {
+    "source": "Kennst du das Museum?",
+    "target": "Tu connais le musée ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "stade",
+   "gender": "m",
+   "article": "le",
+   "plural": "stades",
+   "mass": false,
+   "forms": "maskulin · Plural · les stades",
+   "term": "le stade",
+   "german": "das Stadion"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Stadion.",
+    "target": "Voici le stade."
+   },
+   {
+    "source": "Kennst du das Stadion?",
+    "target": "Tu connais le stade ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "piscine",
+   "gender": "f",
+   "article": "la",
+   "plural": "piscines",
+   "mass": false,
+   "forms": "feminin · Plural · les piscines",
+   "term": "la piscine",
+   "german": "das Schwimmbad"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Schwimmbad.",
+    "target": "Voici la piscine."
+   },
+   {
+    "source": "Kennst du das Schwimmbad?",
+    "target": "Tu connais la piscine ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "club",
+   "gender": "m",
+   "article": "le",
+   "plural": "clubs",
+   "mass": false,
+   "forms": "maskulin · Plural · les clubs",
+   "term": "le club",
+   "german": "der Verein"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Verein.",
+    "target": "Voici le club."
+   },
+   {
+    "source": "Kennst du den Verein?",
+    "target": "Tu connais le club ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "plage",
+   "gender": "f",
+   "article": "la",
+   "plural": "plages",
+   "mass": false,
+   "forms": "feminin · Plural · les plages",
+   "term": "la plage",
+   "german": "der Strand"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Strand.",
+    "target": "Voici la plage."
+   },
+   {
+    "source": "Kennst du den Strand?",
+    "target": "Tu connais la plage ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "parc",
+   "gender": "m",
+   "article": "le",
+   "plural": "parcs",
+   "mass": false,
+   "forms": "maskulin · Plural · les parcs",
+   "term": "le parc",
+   "german": "der Park"
+  },
+  "examples": [
+   {
+    "source": "Hier ist der Park.",
+    "target": "Voici le parc."
+   },
+   {
+    "source": "Kennst du den Park?",
+    "target": "Tu connais le parc ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "festival",
+   "gender": "m",
+   "article": "le",
+   "plural": "festivals",
+   "mass": false,
+   "forms": "maskulin · Plural · les festivals",
+   "term": "le festival",
+   "german": "das Festival"
+  },
+  "examples": [
+   {
+    "source": "Hier ist das Festival.",
+    "target": "Voici le festival."
+   },
+   {
+    "source": "Kennst du das Festival?",
+    "target": "Tu connais le festival ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 3,
+  "entry": {
+   "lemma": "galerie",
+   "gender": "f",
+   "article": "la",
+   "plural": "galeries",
+   "mass": false,
+   "forms": "feminin · Plural · les galeries",
+   "term": "la galerie",
+   "german": "die Galerie"
+  },
+  "examples": [
+   {
+    "source": "Hier ist die Galerie.",
+    "target": "Voici la galerie."
+   },
+   {
+    "source": "Kennst du die Galerie?",
+    "target": "Tu connais la galerie ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "chanson",
+   "gender": "f",
+   "article": "la",
+   "plural": "chansons",
+   "mass": false,
+   "forms": "feminin · Plural · les chansons",
+   "term": "la chanson",
+   "german": "das Lied"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe das Lied.",
+    "target": "J’adore la chanson."
+   },
+   {
+    "source": "Kennen Sie das Lied?",
+    "target": "Vous connaissez la chanson ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "film",
+   "gender": "m",
+   "article": "le",
+   "plural": "films",
+   "mass": false,
+   "forms": "maskulin · Plural · les films",
+   "term": "le film",
+   "german": "der Film"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe den Film.",
+    "target": "J’adore le film."
+   },
+   {
+    "source": "Kennen Sie den Film?",
+    "target": "Vous connaissez le film ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "roman",
+   "gender": "m",
+   "article": "le",
+   "plural": "romans",
+   "mass": false,
+   "forms": "maskulin · Plural · les romans",
+   "term": "le roman",
+   "german": "der Roman"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe den Roman.",
+    "target": "J’adore le roman."
+   },
+   {
+    "source": "Kennen Sie den Roman?",
+    "target": "Vous connaissez le roman ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "série",
+   "gender": "f",
+   "article": "la",
+   "plural": "séries",
+   "mass": false,
+   "forms": "feminin · Plural · les séries",
+   "term": "la série",
+   "german": "die Serie"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe die Serie.",
+    "target": "J’adore la série."
+   },
+   {
+    "source": "Kennen Sie die Serie?",
+    "target": "Vous connaissez la série ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "jeu",
+   "gender": "m",
+   "article": "le",
+   "plural": "jeux",
+   "mass": false,
+   "forms": "maskulin · Plural · les jeux",
+   "term": "le jeu",
+   "german": "das Spiel"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe das Spiel.",
+    "target": "J’adore le jeu."
+   },
+   {
+    "source": "Kennen Sie das Spiel?",
+    "target": "Vous connaissez le jeu ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "musique",
+   "gender": "f",
+   "article": "la",
+   "plural": "musiques",
+   "mass": false,
+   "forms": "feminin · Plural · les musiques",
+   "term": "la musique",
+   "german": "die Musik"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe die Musik.",
+    "target": "J’adore la musique."
+   },
+   {
+    "source": "Kennen Sie die Musik?",
+    "target": "Vous connaissez la musique ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "danse",
+   "gender": "f",
+   "article": "la",
+   "plural": "danses",
+   "mass": false,
+   "forms": "feminin · Plural · les danses",
+   "term": "la danse",
+   "german": "der Tanz"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe den Tanz.",
+    "target": "J’adore la danse."
+   },
+   {
+    "source": "Kennen Sie den Tanz?",
+    "target": "Vous connaissez la danse ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "bande dessinée",
+   "gender": "f",
+   "article": "la",
+   "plural": "bandes dessinées",
+   "mass": false,
+   "forms": "feminin · Plural · les bandes dessinées",
+   "term": "la bande dessinée",
+   "german": "der Comic"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe den Comic.",
+    "target": "J’adore la bande dessinée."
+   },
+   {
+    "source": "Kennen Sie den Comic?",
+    "target": "Vous connaissez la bande dessinée ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "groupe",
+   "gender": "m",
+   "article": "le",
+   "plural": "groupes",
+   "mass": false,
+   "forms": "maskulin · Plural · les groupes",
+   "term": "le groupe",
+   "german": "die Gruppe"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe die Gruppe.",
+    "target": "J’adore le groupe."
+   },
+   {
+    "source": "Kennen Sie die Gruppe?",
+    "target": "Vous connaissez le groupe ?"
+   }
+  ]
+ },
+ {
+  "part": "Nomen",
+  "band": 4,
+  "entry": {
+   "lemma": "équipe",
+   "gender": "f",
+   "article": "l’",
+   "plural": "équipes",
+   "mass": false,
+   "forms": "feminin · Plural · les équipes",
+   "term": "l’équipe",
+   "german": "die Mannschaft"
+  },
+  "examples": [
+   {
+    "source": "Ich liebe die Mannschaft.",
+    "target": "J’adore l’équipe."
+   },
+   {
+    "source": "Kennen Sie die Mannschaft?",
+    "target": "Vous connaissez l’équipe ?"
+   }
+  ]
+ }
+]

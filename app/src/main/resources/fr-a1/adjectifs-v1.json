@@ -1,0 +1,766 @@
+[
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "grand",
+   "german": "groß"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist groß.",
+    "target": "Le jardin est grand."
+   },
+   {
+    "source": "Der Park wirkt groß.",
+    "target": "Le parc semble grand."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "petit",
+   "german": "klein"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist klein.",
+    "target": "Le jardin est petit."
+   },
+   {
+    "source": "Der Park wirkt klein.",
+    "target": "Le parc semble petit."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "beau",
+   "german": "schön"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist schön.",
+    "target": "Le jardin est beau."
+   },
+   {
+    "source": "Der Park wirkt schön.",
+    "target": "Le parc semble beau."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "joli",
+   "german": "hübsch",
+   "synonyms": [
+    "beau"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Le jardin est beau."
+    ],
+    [
+     "Le parc semble beau."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist hübsch.",
+    "target": "Le jardin est joli."
+   },
+   {
+    "source": "Der Park wirkt hübsch.",
+    "target": "Le parc semble joli."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "magnifique",
+   "german": "wunderschön"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist wunderschön.",
+    "target": "Le jardin est magnifique."
+   },
+   {
+    "source": "Der Park wirkt wunderschön.",
+    "target": "Le parc semble magnifique."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "tranquille",
+   "german": "still"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist still.",
+    "target": "Le jardin est tranquille."
+   },
+   {
+    "source": "Der Park wirkt still.",
+    "target": "Le parc semble tranquille."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "vide",
+   "german": "leer"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist leer.",
+    "target": "Le jardin est vide."
+   },
+   {
+    "source": "Der Park wirkt leer.",
+    "target": "Le parc semble vide."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "plein",
+   "german": "voll"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist voll.",
+    "target": "Le jardin est plein."
+   },
+   {
+    "source": "Der Park wirkt voll.",
+    "target": "Le parc semble plein."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "ouvert",
+   "german": "geöffnet"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist geöffnet.",
+    "target": "Le jardin est ouvert."
+   },
+   {
+    "source": "Der Park wirkt geöffnet.",
+    "target": "Le parc semble ouvert."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 1,
+  "entry": {
+   "term": "fermé",
+   "german": "geschlossen"
+  },
+  "examples": [
+   {
+    "source": "Der Garten ist geschlossen.",
+    "target": "Le jardin est fermé."
+   },
+   {
+    "source": "Der Park wirkt geschlossen.",
+    "target": "Le parc semble fermé."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "intéressant",
+   "german": "interessant"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist interessant.",
+    "target": "Le livre est intéressant."
+   },
+   {
+    "source": "Ich finde diesen Text interessant.",
+    "target": "Je trouve ce texte intéressant."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "ennuyeux",
+   "german": "langweilig"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist langweilig.",
+    "target": "Le livre est ennuyeux."
+   },
+   {
+    "source": "Ich finde diesen Text langweilig.",
+    "target": "Je trouve ce texte ennuyeux."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "facile",
+   "german": "einfach",
+   "synonyms": [
+    "simple"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Le livre est simple."
+    ],
+    [
+     "Je trouve ce texte simple."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist einfach.",
+    "target": "Le livre est facile."
+   },
+   {
+    "source": "Ich finde diesen Text einfach.",
+    "target": "Je trouve ce texte facile."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "difficile",
+   "german": "schwierig",
+   "synonyms": [
+    "compliqué"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Le livre est compliqué."
+    ],
+    [
+     "Je trouve ce texte compliqué."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist schwierig.",
+    "target": "Le livre est difficile."
+   },
+   {
+    "source": "Ich finde diesen Text schwierig.",
+    "target": "Je trouve ce texte difficile."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "long",
+   "german": "lang"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist lang.",
+    "target": "Le livre est long."
+   },
+   {
+    "source": "Ich finde diesen Text lang.",
+    "target": "Je trouve ce texte long."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "court",
+   "german": "kurz"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist kurz.",
+    "target": "Le livre est court."
+   },
+   {
+    "source": "Ich finde diesen Text kurz.",
+    "target": "Je trouve ce texte court."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "utile",
+   "german": "nützlich"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist nützlich.",
+    "target": "Le livre est utile."
+   },
+   {
+    "source": "Ich finde diesen Text nützlich.",
+    "target": "Je trouve ce texte utile."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "amusant",
+   "german": "unterhaltsam",
+   "synonyms": [
+    "drôle"
+   ],
+   "sentenceAlternatives": [
+    [
+     "Le livre est drôle."
+    ],
+    [
+     "Je trouve ce texte drôle."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist unterhaltsam.",
+    "target": "Le livre est amusant."
+   },
+   {
+    "source": "Ich finde diesen Text unterhaltsam.",
+    "target": "Je trouve ce texte amusant."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "important",
+   "german": "wichtig"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist wichtig.",
+    "target": "Le livre est important."
+   },
+   {
+    "source": "Ich finde diesen Text wichtig.",
+    "target": "Je trouve ce texte important."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 2,
+  "entry": {
+   "term": "bizarre",
+   "german": "seltsam"
+  },
+  "examples": [
+   {
+    "source": "Das Buch ist seltsam.",
+    "target": "Le livre est bizarre."
+   },
+   {
+    "source": "Ich finde diesen Text seltsam.",
+    "target": "Je trouve ce texte bizarre."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "lourd",
+   "german": "schwer"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist schwer.",
+    "target": "Ce sac est lourd."
+   },
+   {
+    "source": "Der Rucksack ist auch schwer.",
+    "target": "Le sac à dos est lourd aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "léger",
+   "german": "leicht"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist leicht.",
+    "target": "Ce sac est léger."
+   },
+   {
+    "source": "Der Rucksack ist auch leicht.",
+    "target": "Le sac à dos est léger aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "solide",
+   "german": "stabil"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist stabil.",
+    "target": "Ce sac est solide."
+   },
+   {
+    "source": "Der Rucksack ist auch stabil.",
+    "target": "Le sac à dos est solide aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "fragile",
+   "german": "zerbrechlich"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist zerbrechlich.",
+    "target": "Ce sac est fragile."
+   },
+   {
+    "source": "Der Rucksack ist auch zerbrechlich.",
+    "target": "Le sac à dos est fragile aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "imperméable",
+   "german": "wasserdicht"
+  },
+  "examples": [
+   {
+    "target": "Ce sac est imperméable.",
+    "source": "Diese Tasche ist wasserdicht."
+   },
+   {
+    "target": "Le sac à dos est imperméable aussi.",
+    "source": "Der Rucksack ist auch wasserdicht."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "vieux",
+   "german": "alt"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist alt.",
+    "target": "Ce sac est vieux."
+   },
+   {
+    "source": "Der Rucksack ist auch alt.",
+    "target": "Le sac à dos est vieux aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "sec",
+   "german": "trocken"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist trocken.",
+    "target": "Ce sac est sec."
+   },
+   {
+    "source": "Der Rucksack ist auch trocken.",
+    "target": "Le sac à dos est sec aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "mouillé",
+   "german": "nass"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist nass.",
+    "target": "Ce sac est mouillé."
+   },
+   {
+    "source": "Der Rucksack ist auch nass.",
+    "target": "Le sac à dos est mouillé aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "pratique",
+   "german": "praktisch"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist praktisch.",
+    "target": "Ce sac est pratique."
+   },
+   {
+    "source": "Der Rucksack ist auch praktisch.",
+    "target": "Le sac à dos est pratique aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 3,
+  "entry": {
+   "term": "abîmé",
+   "german": "beschädigt"
+  },
+  "examples": [
+   {
+    "source": "Diese Tasche ist beschädigt.",
+    "target": "Ce sac est abîmé."
+   },
+   {
+    "source": "Der Rucksack ist auch beschädigt.",
+    "target": "Le sac à dos est abîmé aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "chaud",
+   "german": "warm"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist warm.",
+    "target": "Ce plat est chaud."
+   },
+   {
+    "source": "Das Dessert ist auch warm.",
+    "target": "Le dessert est chaud aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "froid",
+   "german": "kalt"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist kalt.",
+    "target": "Ce plat est froid."
+   },
+   {
+    "source": "Das Dessert ist auch kalt.",
+    "target": "Le dessert est froid aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "bon",
+   "german": "gut"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist gut.",
+    "target": "Ce plat est bon."
+   },
+   {
+    "source": "Das Dessert ist auch gut.",
+    "target": "Le dessert est bon aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "mauvais",
+   "german": "schlecht"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist schlecht.",
+    "target": "Ce plat est mauvais."
+   },
+   {
+    "source": "Das Dessert ist auch schlecht.",
+    "target": "Le dessert est mauvais aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "sucré",
+   "german": "süß"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist süß.",
+    "target": "Ce plat est sucré."
+   },
+   {
+    "source": "Das Dessert ist auch süß.",
+    "target": "Le dessert est sucré aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "salé",
+   "german": "salzig"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist salzig.",
+    "target": "Ce plat est salé."
+   },
+   {
+    "source": "Das Dessert ist auch salzig.",
+    "target": "Le dessert est salé aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "épicé",
+   "german": "würzig"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist würzig.",
+    "target": "Ce plat est épicé."
+   },
+   {
+    "source": "Das Dessert ist auch würzig.",
+    "target": "Le dessert est épicé aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "délicieux",
+   "german": "köstlich"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist köstlich.",
+    "target": "Ce plat est délicieux."
+   },
+   {
+    "source": "Das Dessert ist auch köstlich.",
+    "target": "Le dessert est délicieux aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "frais",
+   "german": "frisch"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist frisch.",
+    "target": "Ce plat est frais."
+   },
+   {
+    "source": "Das Dessert ist auch frisch.",
+    "target": "Le dessert est frais aussi."
+   }
+  ]
+ },
+ {
+  "part": "Adjektiv",
+  "band": 4,
+  "entry": {
+   "term": "excellent",
+   "german": "ausgezeichnet"
+  },
+  "examples": [
+   {
+    "source": "Dieses Gericht ist ausgezeichnet.",
+    "target": "Ce plat est excellent."
+   },
+   {
+    "source": "Das Dessert ist auch ausgezeichnet.",
+    "target": "Le dessert est excellent aussi."
+   }
+  ]
+ }
+]
